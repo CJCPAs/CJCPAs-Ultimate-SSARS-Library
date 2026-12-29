@@ -106,7 +106,7 @@ Whether an AI vendor is a "third-party service provider" is not settled in anyth
 
 ## Protecting Client Data
 
-The FTC's [Safeguards Rule](https://www.ftc.gov/business-guidance/resources/safeguards-rule-what-your-business-needs-know) applies to non-bank "financial institutions." The IRS says that term [includes accountants and others in the business of completing income tax returns](https://irs.gov/pub/opr-taxpros/2023-10-careful-wisp(er)-professional-responsibility-and-data-security.pdf). The IRS also publishes a sample security plan (Publication 5708). Points from the rule and FTC guidance:
+The FTC's [Safeguards Rule](https://www.ftc.gov/business-guidance/resources/safeguards-rule-what-your-business-needs-know) applies to non-bank "financial institutions." The IRS says that term [includes accountants and others in the business of completing income tax returns](https://www.irs.gov/pub/opr-taxpros/2023-10-careful-wisp%28er%29-professional-responsibility-and-data-security.pdf). The IRS also publishes a sample security plan (Publication 5708). Points from the rule and FTC guidance:
 
 - Name a qualified person to run the security program. It can be an outside provider, but you stay responsible
 - Keep a written security program that fits your firm
