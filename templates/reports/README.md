@@ -2,7 +2,7 @@
 
 ## Overview
 
-This directory contains comprehensive report templates for compilation and review engagements. Each template includes the required language per professional standards and guidance on when to use each variation.
+This directory contains report templates for compilation and review engagements, with guidance on when to use each variation. They are educational templates written to cover the elements AR-C 80 and AR-C 90 require. They are not AICPA text. Compare them with the illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) before issuing a report.
 
 ---
 
@@ -17,13 +17,21 @@ This directory contains comprehensive report templates for compilation and revie
 
 ---
 
+## Preparation Disclaimer (AR-C 70)
+
+A preparation engagement has no report. If the no-assurance statement cannot go on every page, use the [disclaimer](preparation-disclaimer.md), perform a compilation, or withdraw.
+
+---
+
 ## Review Report Templates (AR-C 90)
 
 | Template | Situation | Conclusion Type |
 |----------|-----------|-----------------|
 | [Standard Review](review-standard.md) | Normal engagement | Unmodified |
-| [Known Departure](review-departure.md) | Material departure from framework | Qualified |
+| [Known Departure](review-departure.md) | Material departure from framework | Qualified, or adverse if also pervasive |
 | [Emphasis of Matter](review-emphasis.md) | Matter requiring emphasis | Unmodified with emphasis |
+| [Going Concern Section](review-emphasis.md#going-concern-example-expanded) | Substantial doubt remains; disclosure adequate | Unmodified with separate going concern section |
+| [None: withdraw](review-scope-limitation.md) (guidance and letter) | Insufficient review evidence, no representation letter, or not independent | No report |
 
 ---
 
@@ -44,10 +52,12 @@ START: Are you independent?
 │   └── NO (Disclosures Omitted):
 │       │
 │       └── Use DISCLOSURES OMITTED REPORT
+│           (COMBINED MODIFICATIONS if there are other known departures)
 │
 └── NO (Not Independent): Are substantially all disclosures included?
     │
     ├── YES → Use NOT INDEPENDENT REPORT
+    │         (COMBINED MODIFICATIONS if there are known departures)
     │
     └── NO  → Use COMBINED MODIFICATIONS REPORT
               (Disclosures Omitted + Not Independent)
@@ -56,19 +66,27 @@ START: Are you independent?
 ### Which Review Report?
 
 ```
-START: Is there a known departure from the framework?
+START: Are you independent, with sufficient review evidence and a
+signed representation letter?
 │
-├── NO: Is there a matter requiring emphasis?
-│   │
-│   ├── NO  → Use STANDARD REVIEW REPORT
-│   │
-│   └── YES → Use EMPHASIS OF MATTER REPORT
+├── NO  → WITHDRAW. No review report.
 │
-└── YES: Is the departure pervasive?
-    │
-    ├── NO  → Use QUALIFIED CONCLUSION (Known Departure)
-    │
-    └── YES → Use ADVERSE CONCLUSION
+└── YES: Is there a material departure from the framework
+    (including inadequate disclosure)?
+
+NO MATERIAL DEPARTURE:
+│
+├── Substantial doubt about going concern remains?
+│   └── YES → Add separate GOING CONCERN SECTION
+├── Another disclosed matter fundamental to users?
+│   └── YES → Add EMPHASIS OF MATTER
+└── Neither → Use STANDARD REVIEW REPORT
+
+MATERIAL DEPARTURE: Are the effects also pervasive?
+│
+├── NO  → Use QUALIFIED CONCLUSION (Known Departure)
+│
+└── YES → Use ADVERSE CONCLUSION
 ```
 
 ---
@@ -79,6 +97,7 @@ START: Is there a known departure from the framework?
 
 | Element | Standard | Not Independent | Disclosures Omitted |
 |---------|----------|-----------------|---------------------|
+| Title and addressee | Optional | Optional | Optional |
 | Management responsible | Yes | Yes | Yes |
 | SSARS reference | Yes | Yes | Yes |
 | No audit/review performed | Yes | Yes | Yes |
@@ -91,8 +110,10 @@ START: Is there a known departure from the framework?
 
 | Element | Standard | Qualified | Emphasis |
 |---------|----------|-----------|----------|
-| Three-section format | Yes | Yes | Yes |
-| Independence statement | Yes | Yes | Yes |
+| Title with "Independent," and addressee | Yes | Yes | Yes |
+| Nature of a review; substantially less in scope than an audit; no opinion | Yes | Yes | Yes |
+| Management's Responsibility and Accountant's Responsibility sections | Yes | Yes | Yes |
+| Statement that accountant is required to be independent | Yes | Yes | Yes |
 | Limited assurance | Yes | Yes | Yes |
 | Basis for Qualified Conclusion | No | **Yes** | No |
 | "Except for" language | No | **Yes** | No |
@@ -117,9 +138,10 @@ START: Is there a known departure from the framework?
 
 1. **Wrong report for situation** - Match modifications to circumstances
 2. **Missing independence disclosure** - Required when not independent
-3. **Disclosing reason for lack of independence** - Not permitted
+3. **Giving only some reasons for lack of independence** - Reasons are optional, but if any are given all must be
 4. **Old report language** - Use current SSARS wording
 5. **Incomplete disclosure omission language** - Include all required elements
+6. **Stating that the financial statements are "not in accordance with" the framework** - Prohibited in a compilation report; describe the departure instead
 
 ### Review Reports
 
@@ -127,7 +149,10 @@ START: Is there a known departure from the framework?
 2. **Wrong conclusion type** - Match to severity of issue
 3. **Missing "not modified" statement** - Required for emphasis paragraphs
 4. **Omitting independence statement** - Required in all review reports
-5. **Effects not addressed in departure** - Must quantify or state undetermined
+5. **Effects not addressed in departure** - Quantify, or state that management has not determined them
+6. **Emphasis paragraph for substantial doubt that remains** - Use the separate going concern section
+7. **Qualifying for a scope limitation** - Not available in a review; obtain the evidence or withdraw
+8. **Leaving out the "substantially less in scope than an audit" statement** - Required in the introductory paragraph
 
 ---
 
@@ -138,21 +163,20 @@ START: Is there a known departure from the framework?
 The report should be dated **no earlier than** the date on which:
 
 **Compilation:**
-- Signed engagement letter obtained
-- Understanding of entity obtained
+- Understanding of framework and accounting policies obtained
 - Financial statements read
 - Compilation procedures completed
 
 **Review:**
 - All review procedures completed
-- Signed management representation letter obtained
+- Sufficient appropriate review evidence obtained
+- Signed management representation letter obtained (dated as of the report date)
 - Final evaluations made
 
 ### Dating Format
 
 Use consistent date format: [Month Day, Year]
-- Example: December 31, 2024
-- Example: January 15, 2025
+- Example: March 12, 2027 (report on statements as of December 31, 2026)
 
 ---
 

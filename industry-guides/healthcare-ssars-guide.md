@@ -39,13 +39,13 @@ Healthcare revenue recognition is highly complex due to:
 │       ↓                                                      │
 │  Charges Recorded (Gross Charges)                            │
 │       ↓                                                      │
-│  Contractual Adjustments Applied                             │
+│  Contractual Adjustments and Implicit Price Concessions     │
 │       ↓                                                      │
 │  Net Patient Service Revenue                                 │
 │       ↓                                                      │
 │  Collections/Payments                                        │
 │       ↓                                                      │
-│  Bad Debt/Charity Care Adjustments                          │
+│  True-ups; Credit Losses (after the first estimate only)    │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -56,14 +56,15 @@ Healthcare revenue recognition is highly complex due to:
 | **Gross charges** | Standard charge master rates | Not typically reported as revenue |
 | **Contractual adjustments** | Difference between charges and expected payment | Reduce gross revenue to net |
 | **Net patient revenue** | Expected collectible amount | Reported as revenue |
-| **Bad debt** | Amounts deemed uncollectible | Operating expense (per ASC 606) |
-| **Charity care** | Services provided free | Disclosure only, not revenue |
+| **Implicit price concessions** | Amounts you did not expect to collect when the service was given (much of self-pay, copays, deductibles) | Reduce revenue; *not* bad debt expense |
+| **Credit losses (bad debt)** | A payer or patient's ability to pay worsens *after* the first estimate, for example bankruptcy | Operating expense (ASC 326) |
+| **Charity care** | Services provided free under the entity's policy | Disclosure only (measured at cost), not revenue |
 
 #### ASC 606 Considerations
 
 Under ASC 606, healthcare entities must:
 - Estimate **variable consideration** (contractual adjustments)
-- Assess **collectibility** at patient level
+- Assess **collectibility**; grouping similar patients and payers into portfolios is allowed if the result would not differ materially
 - Report **implicit price concessions** as reduction of revenue
 - Consider **constraint on variable consideration**
 
@@ -87,7 +88,8 @@ Allowance Estimation Factors:
 [ ] Historical collection rates by payer
 [ ] Aging analysis by payer category
 [ ] Contractual adjustment rates
-[ ] Bad debt trends
+[ ] Implicit price concessions (self-pay collection history)
+[ ] Credit losses under ASC 326, and any ASU 2025-05 election
 [ ] Economic conditions affecting patient pay
 [ ] Changes in reimbursement rates
 ```
@@ -133,6 +135,8 @@ Allowance Estimation Factors:
 
 #### Key Ratios
 
+The ranges below are rough rules of thumb with no single published source. Compare with the client's own history and current MGMA or HFMA data for the specialty.
+
 | Ratio | Formula | Benchmark Range |
 |-------|---------|-----------------|
 | **Days in A/R** | (Net A/R ÷ Net Revenue) × 365 | 30-50 days typical |
@@ -155,7 +159,8 @@ Allowance Estimation Factors:
 ### Inquiry Areas for Healthcare
 
 ```
-Required Healthcare-Specific Inquiries:
+Suggested Healthcare-Specific Inquiries (in addition to those
+AR-C 90 requires):
 
 [ ] Changes in payer contracts or rates
 [ ] New service lines or discontinued services
@@ -164,7 +169,7 @@ Required Healthcare-Specific Inquiries:
 [ ] Malpractice claims or settlements
 [ ] Changes in coding practices
 [ ] RAC or MAC audit activity
-[ ] Meaningful use/MIPS compliance
+[ ] MIPS / Promoting Interoperability reporting
 [ ] HIPAA compliance issues
 [ ] Stark/Anti-kickback compliance
 [ ] Changes in referral patterns
@@ -186,7 +191,7 @@ Healthcare entities may present financial statements differently:
 |-------------------|----------------|
 | **Revenue presentation** | Gross vs. net; contractual adjustments |
 | **Charity care disclosure** | Policy and amounts |
-| **Bad debt classification** | Operating expense per ASC 606 |
+| **Bad debt classification** | Amounts not expected at the start reduce revenue; only later credit losses are an operating expense |
 | **Provider compensation** | May be shown separately |
 | **Concentration disclosure** | Medicare/Medicaid as % of revenue |
 | **Malpractice disclosure** | Claims-made policy, tail liability |
@@ -195,9 +200,10 @@ Healthcare entities may present financial statements differently:
 
 | Departure | Issue |
 |-----------|-------|
-| **Cash basis revenue** | Not recognizing A/R or allowances |
+| **Cash basis revenue** | A departure if the statements are labeled GAAP. Many practices instead present cash or income tax basis statements, a special purpose framework, with the required framework paragraph in the report |
 | **No contractual adjustments** | Recording gross charges as revenue |
-| **Inadequate allowance** | Understating bad debt allowance |
+| **Inadequate estimates** | Understating price concessions or the credit loss allowance |
+| **Reporting all uncollected self-pay as bad debt expense** | Overstates both revenue and expense |
 | **Missing charity care disclosure** | Required disclosure omitted |
 | **Improper expense classification** | Provider compensation as draw |
 | **Missing malpractice disclosure** | Claims-made implications |
@@ -225,13 +231,15 @@ Healthcare entities may present financial statements differently:
 |----------------|--------------------------|
 | Overpayment refunds | Liability, revenue adjustment |
 | RAC/MAC audit recoveries | Contingent liability |
-| Malpractice claims | Liability, insurance receivable |
+| Malpractice claims | Liability shown gross; insurance recovery shown as a separate asset, not netted. Includes incurred-but-not-reported claims under claims-made coverage |
 | False Claims Act exposure | Contingent liability |
 | HIPAA breach penalties | Contingent liability |
 
 ---
 
-## Common Peer Review Deficiencies - Healthcare
+## Issues to Watch For in Peer Review - Healthcare
+
+These are practice observations, not a published AICPA list or ranking.
 
 | Deficiency | Prevention |
 |------------|------------|
@@ -286,8 +294,9 @@ Healthcare-Specific Representations:
 • Revenue has been recognized in accordance with GAAP, net of estimated
   contractual adjustments, implicit price concessions, and other discounts.
 
-• The allowance for doubtful accounts is adequate based on historical
-  collection experience and current collection trends.
+• The allowance for credit losses is adequate based on historical
+  collection experience, current conditions, and reasonable and
+  supportable forecasts [or the ASU 2025-05 expedient elected].
 
 • All significant third-party payer contracts have been disclosed, and
   reimbursement rates used in estimating contractual adjustments reflect
@@ -299,8 +308,10 @@ Healthcare-Specific Representations:
 • There are no pending or threatened Medicare/Medicaid audits, RAC audits,
   or other governmental investigations, except as disclosed.
 
-• The practice is in compliance with Stark Law, Anti-Kickback Statute,
-  and other applicable healthcare regulations.
+• We have disclosed to you all known instances of noncompliance or
+  suspected noncompliance with the Stark Law, Anti-Kickback Statute,
+  and other healthcare laws whose effects should be considered when
+  preparing the financial statements.
 
 • All known malpractice claims have been disclosed and appropriately
   accrued or disclosed in the financial statements.
@@ -321,7 +332,8 @@ Statement of Operations
 For the Year Ended December 31, 20XX
 
 Net patient service revenue                    $2,450,000
-  (Net of contractual adjustments of $1,200,000)
+  (Net of contractual adjustments and implicit
+   price concessions of $1,200,000)
 Other operating revenue                            50,000
                                                ----------
 Total operating revenue                         2,500,000
@@ -347,15 +359,23 @@ Net income                                      $ 195,000
                                                ==========
 ```
 
+This example assumes a pass-through entity with no income tax expense.
+
 ### Balance Sheet Considerations
 
 ```
-Patient accounts receivable                    $  450,000
-Less: Allowance for contractual adjustments      (125,000)
-Less: Allowance for doubtful accounts            (50,000)
+WORKPAPER RECONCILIATION
+Open accounts at gross charges                 $  450,000
+Less: Estimated contractual adjustments          (125,000)
+Less: Estimated implicit price concessions        (45,000)
+                                               ----------
+Receivable at amount expected                     280,000
+Less: Allowance for credit losses                  (5,000)
                                                ----------
 Patient accounts receivable, net               $  275,000
 ```
+
+Contractual adjustments and price concessions are part of measuring revenue, so they are not shown on the balance sheet as an allowance. The balance sheet shows $275,000, net of an allowance for credit losses of $5,000.
 
 ---
 
@@ -366,7 +386,7 @@ Patient accounts receivable, net               $  275,000
 3. **Regulatory environment matters** - Consider compliance and contingent liabilities
 4. **Industry-specific disclosures required** - Charity care, concentrations, malpractice
 5. **Analytical procedures must be tailored** - Use healthcare-specific metrics
-6. **ASC 606 changed bad debt treatment** - Now an operating expense
+6. **ASC 606 changed bad debt treatment** - Most uncollected self-pay now reduces revenue; only later credit losses are an expense
 7. **Documentation must reflect healthcare complexity** - More extensive than typical entities
 
 ---

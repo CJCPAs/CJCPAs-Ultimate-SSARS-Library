@@ -12,12 +12,12 @@ This section provides detailed guidance on complex scenarios and advanced topics
 |-------|-------------|
 | [Going Concern Evaluations](going-concern-guidance.md) | Evaluating and reporting on going concern |
 | [Related Party Transactions](related-party-guidance.md) | Identification, disclosure, and evaluation |
-| [Subsequent Events](subsequent-events-guidance.md) | Types, evaluation, and disclosure requirements |
-| [Fraud Considerations](fraud-guidance.md) | Fraud risk in SSARS engagements |
+| [Subsequent Events](subsequent-events-guidance.md) | Recognized and nonrecognized events, debt classification, and facts learned after the report date |
+| [Fraud Considerations](fraud-guidance.md) | What each service requires, warning signs, and what to do when you suspect fraud |
 | [Materiality in SSARS](materiality-guidance.md) | Materiality determination and application |
-| [Quality Management](quality-management-guidance.md) | SSARS 26 and QM requirements |
-| [Technology Considerations](technology-guidance.md) | Remote engagements and digital considerations |
-| [Ethics and Independence Deep Dive](ethics-independence-guide.md) | Comprehensive ethics guidance |
+| [Quality Management](quality-management-integration.md) | SQMS 1-3, SSARS 26 and QM requirements |
+| [Technology Considerations](technology-guidance.md) | Remote work, e-signatures, cloud accounting, AI tools, and client data |
+| [Ethics and Independence](ethics-independence-guide.md) | Who must be independent, bookkeeping, fees, and a decision path |
 
 ---
 
@@ -33,3 +33,7 @@ Use these advanced topic guides when:
 ---
 
 *These guides supplement the standard AR-C sections and provide practical application guidance for complex scenarios.*
+
+---
+
+**Return to:** [Main Library](../README.md)

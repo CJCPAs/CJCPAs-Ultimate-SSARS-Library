@@ -25,9 +25,10 @@ Management representation letters document management's acknowledgment of their 
 
 Key Requirements:
 - Must be dated the same date as the review report
-- Must include all required representations per AR-C 90.32-.33
+- Must cover all financial statements and all periods in the report, including prior periods presented comparatively
+- Must include all representations AR-C 90 requires (listed below)
 - Must be signed by appropriate members of management
-- If management refuses to sign, withdraw from engagement
+- If management refuses to sign, or you doubt its integrity so that the representations may not be reliable, discuss it and, if not resolved, withdraw
 
 ### Compilation Engagements (AR-C 80)
 
@@ -47,19 +48,24 @@ Recommended situations:
 
 ## Required Representations for Reviews
 
-The management representation letter for a review engagement must include acknowledgments that management:
+The management representation letter for a review engagement must include representations (in paraphrase) that management:
 
-1. **Is responsible for** the financial statements
-2. **Is responsible for** internal control over financial reporting
-3. **Has provided** all relevant information and access
-4. **Has disclosed** all known:
-   - Related party transactions
-   - Fraud or suspected fraud
-   - Noncompliance with laws and regulations
-   - Litigation, claims, and assessments
-   - Subsequent events
-5. **Believes** all significant estimates are reasonable
-6. **Has no knowledge** of undisclosed matters
+1. **Has fulfilled its responsibility** for preparing and fairly presenting the financial statements
+2. **Acknowledges responsibility for** internal control over financial reporting, including preventing and detecting fraud
+3. **Has recorded** all transactions and reflected them in the statements
+4. **Has provided** all relevant information and access
+5. **Has responded fully and truthfully** to all of the accountant's inquiries
+6. **Has disclosed** all known:
+   - Related parties and related party transactions, which are also appropriately accounted for and disclosed
+   - Fraud or suspected fraud, and allegations of either
+   - Actual or possible noncompliance with laws and regulations
+   - Actual or possible litigation and claims, which are also appropriately accounted for and disclosed
+   - **Information relevant to the use of the going concern assumption** (always required, not only when doubt exists)
+7. **Has accounted for and disclosed** subsequent events as the framework requires
+8. **States whether it believes** the effects of uncorrected misstatements are immaterial, individually and in the aggregate, **with a summary of them in or attached to the letter**
+9. **States whether it believes** significant assumptions used in estimates are reasonable
+
+Add other representations when you need them to support other review evidence.
 
 ---
 
@@ -86,11 +92,11 @@ The representation letter should be signed by:
 ### Review Engagement
 
 If management refuses to provide written representations:
-1. **Cannot issue review report**
-2. Consider whether compilation is appropriate
-3. Evaluate relationship with client
+1. Discuss the refusal with management and those charged with governance
+2. If the letter is still not provided, **withdraw. You cannot issue a review report**
+3. Do not substitute a compilation. AR-C 80 and 90 (2021 text) do not address this switch directly, but [practice guidance (2022)](https://www.tcvscpa.com/wp-content/uploads/2022/08/Handout-5.pdf) says the accountant is ordinarily precluded from issuing a compilation report on the same statements
 4. Document the refusal and your response
-5. Consider withdrawal from engagement
+5. Evaluate the relationship with the client, and consider legal advice
 
 ### Compilation Engagement
 
@@ -105,7 +111,7 @@ Since the letter is not required:
 ## Common Mistakes to Avoid
 
 1. **Wrong date** - Review rep letters must match report date
-2. **Missing representations** - Include all required elements
+2. **Missing representations** - Include all required elements, especially the uncorrected misstatement summary and going concern
 3. **Wrong signers** - Ensure appropriate management signs
 4. **Generic language** - Tailor to specific entity circumstances
 5. **Unsigned letter** - Get actual signatures before issuing report
@@ -120,7 +126,7 @@ Add representations for:
 - Complex accounting estimates
 - Unusual transactions
 - Known departures from framework
-- Going concern considerations
+- Going concern plans, when conditions raise doubt (the basic going concern representation is always required)
 - Specific matters identified during engagement
 
 ---

@@ -1,60 +1,68 @@
 {
   "metadata": {
     "title": "CJCPAs SSARS Library Database",
-    "version": "4.0",
-    "lastUpdated": "2025-12-05",
+    "version": "4.1",
+    "lastUpdated": "2026-12-29",
     "ssarsVersion": "SSARS No. 21-27",
-    "description": "A comprehensive, community-driven database of SSARS standards, requirements, and guidance. For educational purposes only - always verify with current AICPA Professional Standards."
+    "description": "A database of SSARS requirements and guidance. For educational purposes only - always verify with current AICPA Professional Standards.",
+    "citationNote": "Text in this file paraphrases the standards; it is not quoted AICPA text. Entries are identified by section and topic only, because paragraph numbers changed when later SSARSs were codified.",
+    "sectionList": "The AR-C codification has six sections: 60, 70, 80, 90, 100 and 120. AR-C 100 (Special Considerations - International Reporting Issues, created by SSARS 24) is not detailed in this file. There is no AR-C 110."
   },
   "sections": {
     "AR-C-60": {
       "number": 60,
       "title": "General Principles for Engagements Performed in Accordance With SSARS",
       "shortTitle": "General Principles",
-      "effectiveDate": "2015-01-01",
-      "lastAmended": "2021-06-15",
+      "effectiveDate": "Periods ending on or after 2015-12-15 (SSARS 21)",
+      "lastAmendedBy": "SSARS 26 (engagements for periods beginning on or after 2025-12-15)",
       "scope": "All SSARS engagements",
       "objective": "The objective of the accountant is to apply the requirements relevant to the engagement in accordance with this section.",
       "applicability": ["preparation", "compilation", "review", "proforma"],
       "independence": {
         "required": false,
-        "notes": "Independence requirements vary by engagement type - see specific sections"
+        "notes": "Independence requirements vary by engagement type - see specific sections. The accountant must determine whether the accountant is independent of the entity."
       },
       "keyRequirements": [
         {
-          "id": "AR-C-60.06",
+          "id": "AR-C-60-ethical-requirements",
           "title": "Ethical Requirements",
           "requirement": "The accountant should comply with relevant ethical requirements, including those pertaining to independence, when applicable.",
           "category": "Ethics"
         },
         {
-          "id": "AR-C-60.07",
+          "id": "AR-C-60-professional-judgment",
           "title": "Professional Judgment",
           "requirement": "The accountant should exercise professional judgment in planning and performing an engagement performed in accordance with SSARS.",
           "category": "Judgment"
         },
         {
-          "id": "AR-C-60.08",
+          "id": "AR-C-60-conduct-of-engagement",
           "title": "Conduct of Engagement",
           "requirement": "The accountant should plan the engagement so that it will be performed effectively, perform the engagement with professional competence, and comply with the requirements of the applicable section.",
           "category": "Performance"
         },
         {
-          "id": "AR-C-60.12",
+          "id": "AR-C-60-documentation",
           "title": "Documentation",
-          "requirement": "The accountant should prepare documentation sufficient to enable an experienced accountant, having no previous connection with the engagement, to understand the nature, timing, and extent of the procedures performed.",
+          "requirement": "Documentation requirements are set by the section for the service performed (AR-C 70, 80, 90, 120). A file that an experienced accountant with no previous connection could follow is the standard for reviews and a sound goal for every engagement.",
           "category": "Documentation"
         },
         {
-          "id": "AR-C-60.13",
+          "id": "AR-C-60-documentation-assembly",
           "title": "Documentation Assembly",
-          "requirement": "The accountant should assemble the documentation in an engagement file and complete the administrative process of assembling the final engagement file on a timely basis after the date of the report.",
+          "requirement": "The firm's quality management policies should require timely assembly of the final engagement file after the report date (SQMS No. 1).",
           "category": "Documentation"
+        },
+        {
+          "id": "AR-C-60-engagement-partner-quality",
+          "title": "Engagement Partner Responsibility for Quality",
+          "requirement": "The engagement partner has overall responsibility for managing and achieving quality on the engagement and determines, before dating the report, whether relevant ethical requirements, including independence, have been met (SSARS 26).",
+          "category": "Quality"
         }
       ],
       "documentation": {
-        "assemblyDeadline": "60 days after report date",
-        "retentionPeriod": "5 years minimum",
+        "assemblyDeadline": "Ordinarily not more than 60 days after the report date (SQMS No. 1 application guidance)",
+        "retentionPeriod": "Set by law, state board and firm policy; 5 years is a common convention, not an AICPA rule",
         "requiredElements": [
           "Engagement letter",
           "Procedures performed",
@@ -68,9 +76,10 @@
       "number": 70,
       "title": "Preparation of Financial Statements",
       "shortTitle": "Preparation Engagements",
-      "effectiveDate": "2015-01-01",
-      "lastAmended": "2021-06-15",
+      "effectiveDate": "Periods ending on or after 2015-12-15 (SSARS 21)",
+      "lastAmendedBy": "SSARS 27 (financial statements for periods ending on or after 2026-12-15; early application permitted)",
       "scope": "Engagements to prepare financial statements",
+      "scopeNote": "SSARS 27: not required when the statements are prepared as part of a CS section 100 consulting engagement and preparing them is not the primary objective.",
       "objective": "The objective of the accountant in a preparation engagement is to prepare financial statements in accordance with an applicable financial reporting framework based upon information provided by management.",
       "applicability": ["preparation"],
       "assuranceLevel": "none",
@@ -81,45 +90,49 @@
       },
       "reportRequired": false,
       "legendRequired": true,
+      "legendAlternative": "If the statement cannot be put on each page, issue a disclaimer, perform a compilation, or withdraw and tell management why.",
       "legendOptions": [
         "No assurance is provided on these financial statements.",
-        "These financial statements have not been subjected to an audit, review, or compilation engagement, and no assurance is provided on them."
+        "These financial statements have not been subjected to an audit or review or compilation engagement, and no assurance is provided on them."
       ],
       "keyRequirements": [
         {
-          "id": "AR-C-70.06",
+          "id": "AR-C-70-engagement-letter",
           "title": "Engagement Letter",
-          "requirement": "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate, and document such agreed-upon terms in an engagement letter or other suitable written agreement.",
+          "requirement": "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate, and document such agreed-upon terms in an engagement letter or other suitable written agreement signed by the accountant and management. It must say whether the statements will contain known departures or omit substantially all disclosures.",
           "category": "Agreement"
         },
         {
-          "id": "AR-C-70.07",
+          "id": "AR-C-70-understanding-framework",
           "title": "Understanding Framework",
           "requirement": "The accountant should possess an understanding of the applicable financial reporting framework and the significant accounting policies intended to be used in the preparation of the financial statements.",
           "category": "Knowledge"
         },
         {
-          "id": "AR-C-70.10",
+          "id": "AR-C-70-legend-requirement",
           "title": "Legend Requirement",
           "requirement": "The accountant should include a legend on each page of the financial statements indicating that 'no assurance is provided' on the financial statements.",
           "category": "Reporting"
         },
         {
-          "id": "AR-C-70.11",
+          "id": "AR-C-70-documentation",
           "title": "Documentation",
-          "requirement": "The accountant should prepare documentation in connection with each preparation engagement that provides a sufficient record to document the engagement.",
+          "requirement": "The accountant should prepare documentation for each preparation engagement, at a minimum the engagement letter and a copy of the financial statements.",
           "category": "Documentation"
         }
       ],
       "disclosureOptions": {
         "fullDisclosures": true,
         "omitSubstantiallyAll": true,
-        "disclosureOfOmission": false
+        "disclosureOfOmission": true,
+        "notes": "Disclose the omission in the financial statements or an accompanying disclaimer. Known material departures must be disclosed in the financial statements themselves (face or note). Not allowed if the statements would be misleading."
       },
       "documentation": {
         "requiredElements": [
           "Engagement letter",
-          "Financial statements with legend",
+          "Financial statements with legend"
+        ],
+        "goodPractice": [
           "Framework used",
           "Significant matters",
           "Understanding obtained"
@@ -134,8 +147,8 @@
       "number": 80,
       "title": "Compilation Engagements",
       "shortTitle": "Compilation Engagements",
-      "effectiveDate": "2015-01-01",
-      "lastAmended": "2021-06-15",
+      "effectiveDate": "Periods ending on or after 2015-12-15 (SSARS 21)",
+      "lastAmendedBy": "SSARS 23 and 24 made the main later changes; check the AICPA codification for conforming amendments",
       "scope": "Engagements to compile financial statements",
       "objective": "The objective of the accountant in a compilation engagement is to apply accounting and financial reporting expertise to assist management in the presentation of financial statements and report in accordance with this section without undertaking to obtain or provide any assurance.",
       "applicability": ["compilation"],
@@ -143,58 +156,59 @@
       "independence": {
         "required": false,
         "disclosureRequired": true,
-        "disclosureReasonProhibited": true,
-        "notes": "Independence is not required, but lack of independence must be disclosed in the report. The reason for lack of independence cannot be disclosed.",
+        "disclosureReasonOptional": true,
+        "allReasonsRequiredIfAnyGiven": true,
+        "notes": "Independence is not required, but lack of independence must be disclosed in the report. Giving the reason is optional; if any reason is given, all reasons must be included.",
         "disclosureLanguage": "I am (We are) not independent with respect to XYZ Company."
       },
       "reportRequired": true,
       "keyRequirements": [
         {
-          "id": "AR-C-80.07",
+          "id": "AR-C-80-engagement-letter",
           "title": "Engagement Letter",
           "requirement": "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate. The agreed-upon terms of the engagement should be documented in an engagement letter or other suitable written agreement.",
           "category": "Agreement"
         },
         {
-          "id": "AR-C-80.10",
-          "title": "Understanding of Entity",
-          "requirement": "Prior to the issuance of the compilation report, the accountant should obtain an understanding of the entity sufficient to enable the accountant to apply accounting and financial reporting expertise.",
+          "id": "AR-C-80-understanding-of-framework",
+          "title": "Understanding of Framework and Policies",
+          "requirement": "The accountant should obtain an understanding of the applicable financial reporting framework and the significant accounting policies used in the financial statements.",
           "category": "Knowledge"
         },
         {
-          "id": "AR-C-80.11",
+          "id": "AR-C-80-reading-financial-statements",
           "title": "Reading Financial Statements",
           "requirement": "Prior to the issuance of the compilation report, the accountant should read the financial statements and consider whether such financial statements appear to be appropriate in form and free from obvious material errors.",
           "category": "Performance"
         },
         {
-          "id": "AR-C-80.14",
+          "id": "AR-C-80-independence-not-required",
           "title": "Independence Not Required",
           "requirement": "When performing compilation engagements, the accountant is not required to be independent of the entity for which the accountant is reporting.",
           "category": "Independence"
         },
         {
-          "id": "AR-C-80.18",
+          "id": "AR-C-80-substantially-all-disclosures-omitted",
           "title": "Substantially All Disclosures Omitted",
           "requirement": "If management elects to omit substantially all disclosures required by the applicable financial reporting framework, the accountant should modify the compilation report.",
           "category": "Reporting"
         },
         {
-          "id": "AR-C-80.19",
+          "id": "AR-C-80-known-departures",
           "title": "Known Departures",
-          "requirement": "If the accountant becomes aware that the financial statements are materially misstated, the accountant should propose appropriate revisions to management.",
+          "requirement": "If the accountant becomes aware that the financial statements are materially misstated, the accountant should propose appropriate revisions to management. If they are not made, disclose the departure (and its effects, if determined) in the report, or withdraw if that would not be adequate.",
           "category": "Departures"
         },
         {
-          "id": "AR-C-80.21",
+          "id": "AR-C-80-independence-disclosure",
           "title": "Independence Disclosure",
           "requirement": "When the accountant is not independent, the accountant's compilation report should specifically disclose that the accountant is not independent.",
           "category": "Independence"
         },
         {
-          "id": "AR-C-80.24",
+          "id": "AR-C-80-documentation",
           "title": "Documentation",
-          "requirement": "The accountant should prepare documentation in connection with each compilation engagement that provides a sufficient record to document the engagement, including the procedures performed.",
+          "requirement": "The accountant should prepare documentation for each compilation engagement, at a minimum the engagement letter, a copy of the financial statements and a copy of the report.",
           "category": "Documentation"
         }
       ],
@@ -231,7 +245,9 @@
         "requiredElements": [
           "Engagement letter",
           "Financial statements",
-          "Compilation report",
+          "Compilation report"
+        ],
+        "goodPractice": [
           "Understanding obtained",
           "Reading procedures evidence",
           "Significant matters",
@@ -240,15 +256,15 @@
       },
       "managementRepresentationLetter": {
         "required": false,
-        "recommended": true
+        "recommended": false
       }
     },
     "AR-C-90": {
       "number": 90,
       "title": "Review of Financial Statements",
       "shortTitle": "Review Engagements",
-      "effectiveDate": "2015-01-01",
-      "lastAmended": "2021-06-15",
+      "effectiveDate": "Periods ending on or after 2015-12-15 (SSARS 21)",
+      "lastAmendedBy": "SSARS 25 (periods ending on or after 2021-12-15) and SSARS 26 (periods beginning on or after 2025-12-15)",
       "scope": "Engagements to review financial statements",
       "objective": "The objective of the accountant when performing a review of financial statements is to obtain limited assurance as a basis for reporting whether the accountant is aware of any material modifications that should be made to the financial statements.",
       "applicability": ["review"],
@@ -263,49 +279,61 @@
       "inquiriesRequired": true,
       "keyRequirements": [
         {
-          "id": "AR-C-90.10",
+          "id": "AR-C-90-engagement-letter",
           "title": "Engagement Letter",
           "requirement": "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate. The agreed-upon terms of the engagement should be documented in an engagement letter or other suitable written agreement.",
           "category": "Agreement"
         },
         {
-          "id": "AR-C-90.18",
+          "id": "AR-C-90-independence-required",
           "title": "Independence Required",
           "requirement": "The accountant should be independent when performing a review engagement.",
           "category": "Independence"
         },
         {
-          "id": "AR-C-90.19",
+          "id": "AR-C-90-cannot-report-if-not-independent",
           "title": "Cannot Report If Not Independent",
           "requirement": "If the accountant is not independent, the accountant should not report on the financial statements in accordance with this section.",
           "category": "Independence"
         },
         {
-          "id": "AR-C-90.24",
+          "id": "AR-C-90-materiality",
+          "title": "Materiality",
+          "requirement": "The accountant should determine materiality for the financial statements as a whole, apply it in designing procedures and evaluating results, and revise it if new information would have led to a different amount (SSARS 25).",
+          "category": "Planning"
+        },
+        {
+          "id": "AR-C-90-going-concern",
+          "title": "Going Concern Section",
+          "requirement": "If substantial doubt remains after considering management's plans, the report must include a separate section headed 'Substantial Doubt About the Entity's Ability to Continue as a Going Concern'.",
+          "category": "Reporting"
+        },
+        {
+          "id": "AR-C-90-understanding-of-entity",
           "title": "Understanding of Entity",
-          "requirement": "The accountant should obtain an understanding of the entity and its environment, including the entity's internal control, and the applicable financial reporting framework and the entity's accounting policies and practices.",
+          "requirement": "The accountant should obtain an understanding of the industry in which the entity operates and knowledge of the entity, and of the applicable financial reporting framework and the entity's accounting policies and practices.",
           "category": "Knowledge"
         },
         {
-          "id": "AR-C-90.25",
+          "id": "AR-C-90-analytical-procedures",
           "title": "Analytical Procedures",
           "requirement": "The accountant should apply analytical procedures to the financial statements. The analytical procedures should be designed to identify relationships and individual items that appear to be unusual.",
           "category": "Procedures"
         },
         {
-          "id": "AR-C-90.26",
+          "id": "AR-C-90-inquiries",
           "title": "Inquiries",
-          "requirement": "The accountant should make inquiries of management about financial statement preparation, changes in business activities, subsequent events, fraud, noncompliance, related parties, litigation, and other matters.",
+          "requirement": "The accountant should make inquiries of management about financial statement preparation, changes in business activities, subsequent events, fraud, noncompliance, related parties, litigation, going concern, commitments and contingencies, owner and board actions, and other matters.",
           "category": "Procedures"
         },
         {
-          "id": "AR-C-90.32",
+          "id": "AR-C-90-management-representation-letter",
           "title": "Management Representation Letter",
-          "requirement": "The accountant should request a written representation from management for all financial statements and periods covered by the accountant's review report.",
+          "requirement": "The accountant should obtain written representations from management, dated as of the date of the review report, for all financial statements and periods covered by the report. If they are refused, withdraw.",
           "category": "Representations"
         },
         {
-          "id": "AR-C-90.37",
+          "id": "AR-C-90-documentation",
           "title": "Documentation",
           "requirement": "The accountant should prepare documentation that is sufficient to enable an experienced accountant, having no previous connection with the engagement, to understand the work performed, the significant judgments made, and the basis for the accountant's conclusion.",
           "category": "Documentation"
@@ -326,7 +354,11 @@
         "Noncompliance with laws and regulations",
         "Related party transactions",
         "Litigation, claims, and assessments",
-        "Going concern considerations"
+        "Going concern considerations",
+        "Significant transactions near period end or outside the normal course of business",
+        "Status of uncorrected misstatements from earlier engagements",
+        "Actions at owner and board meetings",
+        "Commitments and contingencies"
       ],
       "analyticalProcedures": {
         "types": [
@@ -353,19 +385,18 @@
         {
           "type": "qualified",
           "title": "Review Report - Qualified Conclusion",
-          "conditions": "Known departure from framework"
+          "conditions": "Material but not pervasive departure from framework"
         },
         {
           "type": "adverse",
           "title": "Review Report - Adverse Conclusion",
-          "conditions": "Pervasive departures from framework"
-        },
-        {
-          "type": "scope-limitation",
-          "title": "Review Report - Scope Limitation",
-          "conditions": "Unable to perform necessary procedures"
+          "conditions": "Material and pervasive departures from framework (permitted since SSARS 25)"
         }
       ],
+      "scopeLimitation": {
+        "reportIssued": false,
+        "action": "If sufficient appropriate review evidence cannot be obtained, withdraw. Qualified and adverse conclusions are for framework departures only."
+      },
       "documentation": {
         "requiredElements": [
           "Engagement letter",
@@ -383,13 +414,20 @@
         "required": true,
         "timing": "Dated same as review report",
         "requiredRepresentations": [
-          "Responsibility for financial statements",
-          "Fair presentation",
-          "Completeness of information",
-          "Related party disclosure",
-          "Subsequent events",
-          "Fraud knowledge",
-          "No uncorrected misstatements"
+          "Responsibility for preparation and fair presentation of the financial statements",
+          "Internal control responsibility, including controls to prevent and detect fraud",
+          "All transactions recorded and reflected in the financial statements",
+          "All relevant information and access provided",
+          "Full and truthful responses to all inquiries",
+          "Related party identities, relationships and transactions disclosed and properly accounted for",
+          "Fraud or suspected fraud known to management",
+          "Allegations of fraud or suspected fraud communicated by employees, regulators or others",
+          "Noncompliance with laws and regulations",
+          "Going concern information",
+          "Subsequent events properly accounted for and disclosed",
+          "Litigation and claims disclosed and properly accounted for",
+          "Belief that significant assumptions in accounting estimates are reasonable",
+          "Belief that effects of uncorrected misstatements are immaterial, individually and in aggregate, with a summary included or attached"
         ]
       }
     },
@@ -397,8 +435,8 @@
       "number": 120,
       "title": "Compilation of Pro Forma Financial Information",
       "shortTitle": "Pro Forma Compilations",
-      "effectiveDate": "2015-01-01",
-      "lastAmended": "2021-06-15",
+      "effectiveDate": "Compilation reports dated on or after 2017-05-01 (SSARS 22)",
+      "lastAmendedBy": "Check the AICPA codification for conforming amendments",
       "scope": "Engagements to compile pro forma financial information",
       "objective": "The objective of the accountant when performing a compilation engagement for pro forma financial information is to assist management in presenting the pro forma financial information and report in accordance with this section.",
       "applicability": ["proforma"],
@@ -406,48 +444,49 @@
       "independence": {
         "required": false,
         "disclosureRequired": true,
-        "disclosureReasonProhibited": true,
+        "disclosureReasonOptional": true,
+        "allReasonsRequiredIfAnyGiven": true,
         "notes": "Same as regular compilation - independence not required but lack must be disclosed."
       },
       "reportRequired": true,
       "prerequisite": {
-        "requirement": "Must have compiled, reviewed, or audited the historical financial statements",
+        "requirement": "The historical financial statements must have been compiled, reviewed, or audited (not necessarily by the same accountant), and the document must include or incorporate them and the related report",
         "qualifyingEngagements": ["compilation", "review", "audit"],
         "disqualifyingEngagements": ["preparation"]
       },
       "keyRequirements": [
         {
-          "id": "AR-C-120.06",
+          "id": "AR-C-120-engagement-letter",
           "title": "Engagement Letter",
           "requirement": "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate, and document such agreed-upon terms in an engagement letter or other suitable written agreement.",
           "category": "Agreement"
         },
         {
-          "id": "AR-C-120.09",
+          "id": "AR-C-120-historical-statements-requirement",
           "title": "Historical Statements Requirement",
-          "requirement": "The accountant may compile pro forma financial information only when the accountant has compiled, reviewed, or audited the historical financial statements on which the pro forma financial information is based.",
+          "requirement": "The historical financial statements on which the pro forma financial information is based must have been compiled, reviewed, or audited, and the document containing the pro forma information must include or incorporate them and the related report.",
           "category": "Prerequisites"
         },
         {
-          "id": "AR-C-120.10",
+          "id": "AR-C-120-understanding-of-transaction",
           "title": "Understanding of Transaction",
           "requirement": "Prior to the issuance of the report, the accountant should obtain an understanding of the transaction or event, the underlying historical financial statements, and the presentation of the pro forma financial information.",
           "category": "Knowledge"
         },
         {
-          "id": "AR-C-120.11",
+          "id": "AR-C-120-reading-pro-forma-information",
           "title": "Reading Pro Forma Information",
           "requirement": "Prior to the issuance of the report, the accountant should read the pro forma financial information, including the summary of significant assumptions, and consider whether such pro forma financial information appears to be appropriate in form and free from obvious material errors.",
           "category": "Performance"
         },
         {
-          "id": "AR-C-120.14",
+          "id": "AR-C-120-independence-not-required",
           "title": "Independence Not Required",
           "requirement": "When performing a compilation engagement for pro forma financial information, the accountant is not required to be independent of the entity.",
           "category": "Independence"
         },
         {
-          "id": "AR-C-120.15",
+          "id": "AR-C-120-documentation",
           "title": "Documentation",
           "requirement": "The accountant should prepare documentation that provides a sufficient record to document the procedures performed.",
           "category": "Documentation"
@@ -496,7 +535,7 @@
       "managementRepLetter": false,
       "legendRequired": true,
       "relativeComplexity": 1,
-      "typicalUse": "Internal financial statements, no third-party reliance"
+      "typicalUse": "Statements needed without a report or assurance; may be given to third parties with the no-assurance statement"
     },
     "compilation": {
       "section": "AR-C-80",
@@ -530,7 +569,8 @@
       "Accountant responsibilities",
       "Limitations (no assurance)",
       "Financial reporting framework",
-      "Legend requirement"
+      "No-assurance statement on each page (or disclaimer)",
+      "Known departures or omission of substantially all disclosures"
     ],
     "compilation": [
       "Objective and scope",
@@ -552,20 +592,20 @@
   },
   "documentationRequirements": {
     "assemblyDeadline": {
-      "recommended": "60 days after report date",
+      "recommended": "Ordinarily not more than 60 days after report date (SQMS No. 1 application guidance)",
       "description": "Complete administrative process of assembling final engagement file"
     },
     "retentionPeriod": {
-      "minimum": "5 years from report date",
-      "notes": "State board rules may vary; consider client agreements and insurance requirements"
+      "commonConvention": "5 years from report date",
+      "notes": "Not an AICPA requirement. State board rules and firm policy control; consider client agreements and insurance requirements"
     },
-    "standard": "Documentation sufficient for experienced accountant to understand procedures performed"
+    "standard": "Reviews: sufficient for an experienced accountant with no previous connection to understand the work. Preparations and compilations: specific minimum items; the same test is good practice."
   },
   "commonDeficiencies": {
     "engagementLetter": [
       "No engagement letter",
       "Missing required elements",
-      "Not signed by client"
+      "Not signed by both accountant and management"
     ],
     "independence": [
       "No independence assessment documented",
@@ -627,12 +667,12 @@
       },
       {
         "name": "Return on Assets",
-        "formula": "Net Income / Total Assets",
+        "formula": "Net Income / Average Total Assets",
         "purpose": "Asset efficiency"
       },
       {
         "name": "Return on Equity",
-        "formula": "Net Income / Equity",
+        "formula": "Net Income / Average Equity",
         "purpose": "Shareholder return"
       }
     ],
@@ -673,33 +713,33 @@
   },
   "aicpaResources": [
     {
-      "title": "AICPA Professional Standards",
-      "url": "https://www.aicpa.org/resources/download/aicpa-professional-standards",
-      "description": "Full text of all SSARS sections"
+      "title": "AICPA SSARSs - Currently Effective",
+      "url": "https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective",
+      "description": "AR-C sections as codified, with a listing of changes"
     },
     {
       "title": "SSARS Information Page",
-      "url": "https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars",
+      "url": "https://www.aicpa-cima.com/resources/article/statements-on-standards-for-accounting-and-review-services-ssars",
       "description": "AICPA SSARS homepage with interpretations and guidance"
     },
     {
       "title": "Compilation and Review Toolkit",
-      "url": "https://www.aicpa.org/resources/toolkit/compilation-and-review-toolkit",
+      "url": "https://www.aicpa-cima.com/resources/toolkit/compilation-and-review-toolkit",
       "description": "Practice aids and tools for SSARS engagements"
     },
     {
       "title": "Accounting and Review Services Committee",
-      "url": "https://www.aicpa.org/resources/article/accounting-and-review-services-committee",
+      "url": "https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee",
       "description": "ARSC information and pronouncements"
     },
     {
       "title": "Peer Review Program",
-      "url": "https://www.aicpa.org/resources/article/aicpa-peer-review-program",
+      "url": "https://www.aicpa-cima.com/resources/article/aicpa-peer-review-program",
       "description": "Peer review resources and guidance"
     },
     {
       "title": "Code of Professional Conduct",
-      "url": "https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct",
+      "url": "https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct",
       "description": "AICPA ethics requirements"
     }
   ]

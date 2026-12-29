@@ -2,15 +2,20 @@
 
 ## Effective Date
 
-**CRITICAL: Effective for SSARS engagements for periods beginning on or after December 15, 2025**
+**SSARS No. 26 is in effect for SSARS engagements for periods beginning on or after December 15, 2025.** For a calendar-year client, the first full-year engagement it covers is the year ended December 31, 2026.
 
-Firms must have their Quality Management System designed and implemented by this date.
+The **firm-level** deadlines come from SQMS No. 1, not SSARS No. 26, and both have passed:
+
+- **December 15, 2025:** system of quality management designed and implemented
+- **December 15, 2026:** first evaluation of the system completed (within one year of the date above), and annually after that
+
+If your firm missed either date, start now, document when each step was completed, and do not backdate anything.
 
 ---
 
 ## Overview
 
-SSARS No. 26, issued June 2022, aligns SSARS engagements with the AICPA's new Quality Management Standards. It moves from a rules-based "quality control" approach to a risk-based "quality management" approach.
+SSARS No. 26, issued June 2022, aligns SSARS engagements with the AICPA's new Quality Management Standards. The standards move from a policy-based "quality control" approach to a risk-based "quality management" approach.
 
 **Plain English:** Instead of following a checklist of quality control policies, firms must now actively identify risks to engagement quality and design responses to address those risks.
 
@@ -22,42 +27,38 @@ SSARS No. 26 works in conjunction with:
 
 | Standard | Focus | Applicability |
 |----------|-------|---------------|
-| **SQMS No. 1** | Firm-level quality management system | All A&A firms |
-| **SQMS No. 2** | Engagement quality reviews | When required by firm policy |
+| **SQMS No. 1** | Firm-level quality management system | Firms with an accounting and auditing practice, including firms whose only such work is SSARS engagements |
+| **SQMS No. 2** | Engagement quality reviews | When law or regulation, or the firm's responses to quality risks, require one |
+| **SQMS No. 3** | Conforming amendments to SQMS Nos. 1 and 2 | Same effective dates as Nos. 1 and 2 |
 | **SSARS No. 26** | Engagement-level quality management | All SSARS engagements |
 
 ---
 
 ## Amendments to AR-C Sections
 
-SSARS No. 26 amends the following sections:
+### AR-C Section 60 - General Principles (the main change)
+- Replaces "quality control" concepts with "quality management"
+- The engagement partner has overall responsibility for managing and achieving quality on the engagement
+- Before dating the report, the engagement partner determines whether relevant ethical requirements, including independence where it applies, have been fulfilled
 
-### AR-C Section 60 - General Principles
-- Updated references from "quality control" to "quality management"
-- Added requirement for engagement partner to take responsibility for quality management at engagement level
+Because AR-C 60 applies to every SSARS engagement, these responsibilities carry through to preparation, compilation, review, and pro forma compilation engagements.
 
-### AR-C Section 70 - Preparation Engagements
-- Quality management considerations for preparation engagements
-- Documentation requirements aligned with QM standards
+### AR-C Section 90 - Review Engagements (technical correction)
+- Removes the SSARS No. 25 requirement that the review engagement letter be obtained **before** the review begins. A signed letter is still required, and getting it before starting work is still good practice.
 
-### AR-C Section 80 - Compilation Engagements
-- Engagement partner responsibilities for quality
-- Supervision and review requirements
-
-### AR-C Section 90 - Review Engagements
-- Enhanced direction, supervision, and review requirements
-- Engagement quality review considerations
+This is a summary. Read the [full text of SSARS No. 26](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-26) for the complete list of amendments.
 
 ---
 
 ## Engagement Partner Responsibilities
 
-Under SSARS No. 26, the **engagement partner** is responsible for:
+Under AR-C 60 as amended, the **engagement partner** has overall responsibility for quality. This working checklist organizes that responsibility; it is not a quotation of the standard:
 
 ### 1. Overall Engagement Quality
 - [ ] Take responsibility for quality on each engagement
 - [ ] Ensure compliance with firm's QM policies
 - [ ] Determine that engagement team has appropriate competence and capabilities
+- [ ] Before dating the report, determine that relevant ethical requirements (including independence) have been fulfilled
 
 ### 2. Direction, Supervision, and Review
 - [ ] Plan the nature, timing, and extent of direction and supervision
@@ -101,7 +102,7 @@ Firms must address these eight components under SQMS No. 1:
 **What it means:** Ensure compliance with AICPA Code of Professional Conduct.
 
 *Key areas for SSARS:*
-- Independence (compilations with reports, all reviews)
+- Independence (required for reviews; must be determined, and any lack disclosed, for compilations)
 - Integrity and objectivity
 - Confidentiality
 
@@ -150,7 +151,7 @@ Firms must address these eight components under SQMS No. 1:
 
 ## Engagement Quality Reviews (EQR)
 
-Under SQMS No. 2, firms establish policies for when EQR is required.
+SQMS No. 1 addresses when an EQR is required (when law or regulation requires it, or when the firm decides an EQR is an appropriate response to a quality risk). SQMS No. 2 addresses who may perform it and how. The factors below are examples a firm might use in its policy, not criteria from the standards.
 
 ### When to Consider EQR for SSARS Engagements
 
@@ -177,7 +178,7 @@ Under SQMS No. 2, firms establish policies for when EQR is required.
 - [ ] Responses to quality risks designed
 - [ ] Annual evaluation performed and documented
 
-### Engagement Level (SSARS No. 26)
+### Engagement Level (good-practice file contents)
 - [ ] Evidence of review by engagement partner
 - [ ] Consultation documentation (when applicable)
 - [ ] Resolution of differences of opinion
@@ -205,7 +206,7 @@ Under SQMS No. 2, firms establish policies for when EQR is required.
 
 ## Implementation Checklist
 
-### By December 15, 2025:
+### Should Already Be in Place (SQMS No. 1 date: December 15, 2025):
 
 **Firm Level:**
 - [ ] Complete risk assessment for SSARS practice
@@ -222,7 +223,7 @@ Under SQMS No. 2, firms establish policies for when EQR is required.
 - [ ] Establish consultation protocols
 - [ ] Define EQR policies (if applicable)
 
-### Within One Year After Implementation:
+### Should Already Be Complete (by December 15, 2026), Then Repeated Annually:
 - [ ] Evaluate whether QM system achieves objectives
 - [ ] Document evaluation conclusions
 - [ ] Remediate identified deficiencies
@@ -231,9 +232,9 @@ Under SQMS No. 2, firms establish policies for when EQR is required.
 
 ## Common Peer Review Findings (Anticipated)
 
-Based on audit QM implementation, expect peer reviewers to focus on:
+These are the author's expectations of where problems may arise, not published AICPA peer review results:
 
-| Area | Common Deficiency | Prevention |
+| Area | Possible Deficiency | Prevention |
 |------|-------------------|------------|
 | Risk assessment | Too generic, not firm-specific | Tailor to your actual risks |
 | Documentation | Insufficient evidence of review | Document partner review |
@@ -277,6 +278,7 @@ Don't create documentation after the fact:
 ### Official Standards
 - [SSARS No. 26 Full Text (AICPA)](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-26)
 - [SQMS No. 1 - A Firm's System of Quality Management](https://www.aicpa-cima.com/resources/article/statement-on-quality-management-standards-sqms-no-1)
+- [SSARSs - currently effective (AICPA & CIMA)](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
 - [SQMS No. 2 - Engagement Quality Reviews](https://www.aicpa-cima.com/resources/article/statement-on-quality-management-standards-sqms-no-2)
 
 ### Implementation Resources
@@ -297,12 +299,14 @@ Don't create documentation after the fact:
 SSARS NO. 26 - QUALITY MANAGEMENT
 ═══════════════════════════════════════════════════════════════
 
-EFFECTIVE DATE: December 15, 2025 (periods beginning on/after)
+IN EFFECT: engagements for periods beginning on/after 12/15/2025
+(calendar-year clients: year ended 12/31/2026)
 
 WHAT CHANGED:
 • "Quality Control" → "Quality Management"
-• Rules-based → Risk-based approach
-• Engagement partner has explicit QM responsibility
+• Policy-based → Risk-based approach
+• Engagement partner has overall quality responsibility
+• Ethics/independence determination before dating report
 
 FIRM REQUIREMENTS (SQMS No. 1):
 □ Risk assessment process
@@ -320,9 +324,9 @@ ENGAGEMENT PARTNER DUTIES:
 □ Professional judgment and skepticism
 □ Consultation on difficult matters
 
-KEY DATES:
-• Dec 15, 2025: System must be implemented
-• Dec 15, 2026: Evaluation must be completed
+SQMS NO. 1 FIRM-SYSTEM DATES (BOTH PASSED):
+• Dec 15, 2025: System designed and implemented
+• Dec 15, 2026: First evaluation; annually thereafter
 
 ═══════════════════════════════════════════════════════════════
 ```

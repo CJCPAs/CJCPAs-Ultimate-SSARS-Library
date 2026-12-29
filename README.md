@@ -1,6 +1,6 @@
 # CJCPAs SSARS Library
 
-## A Comprehensive Compilation and Review Reference - Version 4.0
+## A Compilation and Review Reference - Version 4.1
 
 > ⚠️ **IMPORTANT: Please Read Before Using This Resource**
 >
@@ -10,7 +10,7 @@
 
 ## 🌐 Open Source & Community-Driven
 
-**A comprehensive, community-driven resource for SSARS practitioners** - covering AR-C sections, implementation guidance, workpaper templates, and practical examples.
+**A community-driven resource for SSARS practitioners** - covering AR-C sections, implementation guidance, workpaper templates, and practical examples.
 
 We believe accurate professional standards information should be accessible to everyone. This is an **open source project** and we welcome contributions, corrections, and improvements from the accounting community. If you find an error or have expertise to share, please contribute! Together, we can make this resource better for everyone.
 
@@ -18,31 +18,58 @@ We believe accurate professional standards information should be accessible to e
 
 ---
 
-Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statements on Standards for Accounting and Review Services. This library covers the AR-C sections with official AICPA language, plain English interpretations, practical implementation guidance, industry-specific modules, case studies, workpaper examples, and a structured database.
+Welcome to the **CJCPAs SSARS Library** - a reference for Statements on Standards for Accounting and Review Services. This library covers the AR-C sections with paraphrased requirements (not official AICPA text), plain English interpretations, practical implementation guidance, industry-specific modules, case studies, workpaper examples, and a structured database.
 
 ---
 
-## 🚨 CRITICAL UPDATE: December 15, 2025 Deadline
+## 🚨 Now in Effect (as of December 2026)
 
-**SSARS No. 26 - Quality Management** requires all firms to have their Quality Management System designed and implemented by **December 15, 2025**. See our comprehensive [SSARS 26 Guide](sections/SSARS-26-Quality-Management.md) and [QM Integration Guide](advanced-topics/quality-management-integration.md).
+- **Firm quality management (SQMS No. 1):** the system had to be designed and implemented by **December 15, 2025**, and the first annual evaluation was due by **December 15, 2026**. Both dates have passed ([SQMS No. 1](https://assets.ctfassets.net/rb9cdnjh59cm/6r2lyevVCQws0ij7ChdAFq/3a96e430f189b08abf4218ffbd3e7e16/sqms1.pdf)).
+- **Engagement quality management (SSARS No. 26):** applies to engagements for periods **beginning on or after December 15, 2025**, so calendar-year 2026 engagements are the first full-year ones covered.
+- **Consulting services exemption (SSARS No. 27):** applies to financial statements for periods **ending on or after December 15, 2026**, including December 31, 2026 year-ends.
+
+See our [SSARS 26 Guide](sections/SSARS-26-Quality-Management.md) and [QM Integration Guide](advanced-topics/quality-management-integration.md).
 
 ---
 
-## What's New in Version 4.0
+## Who This Is For, and Where to Start
+
+This library is for CPAs and staff who prepare, compile, or review financial statements for private companies and nonprofits, and for students learning how those services work. It does not cover audits.
+
+| If you want to... | Start here |
+|-------------------|------------|
+| Decide which service a client needs | [Service Comparison Card](quick-reference/service-comparison-card.md) |
+| See a whole review done, with statements that tie | [Complete Review Example](case-studies/complete-review-example.md) |
+| Find a letter or report | [Templates](templates/README.md) |
+| Decide what a report should say | [Reporting Case Studies](case-studies/reporting-case-studies.md) |
+| Check whether you are independent | [Ethics and Independence Guide](advanced-topics/ethics-independence-guide.md) |
+| Handle a client who will not provide evidence | [Scope Limitation and Withdrawal Letter](templates/reports/review-scope-limitation.md) |
+| Prepare for peer review | [Peer Review Alerts](resources/peer-review-alerts.md) |
+
+---
+
+## Recent Additions
 
 ### 2025-2026 Standards Updates
-- **[SSARS No. 26](sections/SSARS-26-Quality-Management.md)** - Quality Management (Effective Dec 15, 2025)
-- **[SSARS No. 27](sections/SSARS-27-Consulting-Services-Exemption.md)** - Consulting Services Exemption (Effective Dec 15, 2026)
+- **[SSARS No. 26](sections/SSARS-26-Quality-Management.md)** - Quality Management (periods beginning on or after Dec 15, 2025)
+- **[SSARS No. 27](sections/SSARS-27-Consulting-Services-Exemption.md)** - Consulting Services Exemption (periods ending on or after Dec 15, 2026)
 - **[QM Integration Guide](advanced-topics/quality-management-integration.md)** - Practical implementation guidance
-- **[QM Workpapers](workpapers/quality-management-engagement-wp.md)** - New quality management templates
+- **[QM Workpapers](workpapers/quality-management-engagement-wp.md)** - Engagement-level quality management documentation
 
-### Previous Updates (v3.0)
-- **7 AR-C Section Guides** - Now includes AR-C 100 and AR-C 110
+### Added in Version 4.1 (December 2026)
+- **Worked example** - [A complete review](case-studies/complete-review-example.md), from materiality to report
+- **Advanced topics** - Related parties, subsequent events, fraud, technology, ethics and independence
+- **Case studies** - Reporting decisions and ethics
+- **Industry guides** - Professional services, manufacturing, retail
+- **Templates** - Preparation disclaimer; review scope limitation guidance with a withdrawal letter
+
+### Version 3.0
+- **AR-C Section Guides** - All six AR-C sections (60, 70, 80, 90, 100, 120), plus a guide to compiling specified elements under AR-C 80
 - **Industry-Specific Guidance** - Healthcare, Nonprofits, Real Estate, Construction, Restaurants
-- **Comprehensive Case Studies** - Real-world scenarios with detailed analysis
+- **Case Studies** - Illustrative scenarios with detailed analysis
 - **Workpaper Examples** - 11 documentation templates and examples
 - **Advanced Topics** - Going concern, materiality, quality management
-- **Complete Glossary** - 150+ defined terms
+- **Glossary** - SSARS and accounting terms in plain language
 
 ---
 
@@ -50,16 +77,16 @@ Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statement
 
 | Category | Contents |
 |----------|----------|
-| **AR-C Section Guides** | Complete coverage of all 7 sections |
-| **Templates** | Engagement letters, reports, representation letters |
+| **AR-C Section Guides** | All six AR-C sections, plus specified elements |
+| **Templates** | Engagement letters, reports, representation letters, preparation disclaimer, withdrawal letter |
 | **Checklists** | Analytical procedures, documentation |
-| **Industry Guides** | Sector-specific guidance and considerations |
-| **Case Studies** | Real-world scenarios with solutions |
+| **Industry Guides** | Eight industries, each with accounting issues, analytics, and inquiries |
+| **Case Studies** | Illustrative scenarios with solutions, and one complete worked review |
 | **Workpapers** | Example documentation templates |
 | **Advanced Topics** | Complex scenarios and professional guidance |
 | **Quick Reference** | At-a-glance cards and comparisons |
 | **Resources** | AICPA links, peer review alerts, glossary |
-| **Database** | Structured JSON for all standards |
+| **Database** | Structured JSON summary of AR-C 60, 70, 80, 90, and 120 |
 
 ---
 
@@ -73,30 +100,31 @@ Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statement
 | [AR-C 70](sections/AR-C-70-Preparation-Engagements.md) | Preparation of Financial Statements | Preparing financial statements without assurance |
 | [AR-C 80](sections/AR-C-80-Compilation-Engagements.md) | Compilation Engagements | Compilations with and without disclosures |
 | [AR-C 90](sections/AR-C-90-Review-Engagements.md) | Review of Financial Statements | Limited assurance engagements |
-| [AR-C 100](sections/AR-C-100-Special-Considerations.md) | Special Considerations | International and application of framework issues |
-| [AR-C 110](sections/AR-C-110-Specified-Elements.md) | Specified Elements | Compilation of specific elements or accounts |
+| [AR-C 100](sections/AR-C-100-Special-Considerations.md) | Special Considerations - International Reporting Issues | Frameworks generally accepted in another country; dual sets of standards |
+| [AR-C 80: specified elements](sections/AR-C-110-Specified-Elements.md) | Specified Elements | Compiling specific elements, accounts, or items under AR-C 80 (there is no AR-C 110) |
 | [AR-C 120](sections/AR-C-120-Pro-Forma.md) | Pro Forma Financial Information | Pro forma compilations |
 
 ### SSARS Standards Updates (2025-2026)
 
 | Standard | Title | Effective Date | Description |
 |----------|-------|----------------|-------------|
-| [SSARS No. 26](sections/SSARS-26-Quality-Management.md) | Quality Management | **Dec 15, 2025** | Risk-based quality management for SSARS engagements |
-| [SSARS No. 27](sections/SSARS-27-Consulting-Services-Exemption.md) | Consulting Services | Dec 15, 2026 | Plain paper financial statements under CS Section 100 |
+| [SSARS No. 26](sections/SSARS-26-Quality-Management.md) | Quality Management | Periods **beginning** on or after Dec 15, 2025 | Engagement-level quality management for SSARS engagements |
+| [SSARS No. 27](sections/SSARS-27-Consulting-Services-Exemption.md) | Consulting Services | Periods **ending** on or after Dec 15, 2026 | AR-C 70 not required when statements are prepared in a CS Section 100 consulting engagement and preparing them is not its primary objective |
 
 ### Templates
 
 | Resource | Description |
 |----------|-------------|
+| [Templates Index](templates/README.md) | Which letter and report go with which service |
 | [Engagement Letters](templates/engagement-letters/) | Preparation, compilation, and review templates |
 | [Representation Letters](templates/representation-letters/) | Compilation and review rep letters |
-| [Report Templates](templates/reports/) | All standard and modified report variations |
+| [Report Templates](templates/reports/) | Standard and common modified reports, the preparation disclaimer, and scope limitation guidance |
 
 ### Checklists
 
 | Resource | Description |
 |----------|-------------|
-| [Analytical Procedures](checklists/analytical-procedures.md) | Comprehensive analytical procedure checklist |
+| [Analytical Procedures](checklists/analytical-procedures.md) | Analytical procedure checklist |
 | [Documentation Checklists](checklists/documentation-checklists.md) | Requirements by engagement type |
 
 ### Industry-Specific Guides
@@ -108,29 +136,44 @@ Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statement
 | [Real Estate](industry-guides/real-estate-ssars-guide.md) | Property owners, developers | Leases, depreciation, related parties |
 | [Construction](industry-guides/construction-ssars-guide.md) | Contractors, builders | Percentage of completion, WIP, retainage |
 | [Restaurants](industry-guides/restaurant-ssars-guide.md) | Restaurants, hospitality | Tips, gift cards, inventory, labor |
+| [Professional Services](industry-guides/professional-services-ssars-guide.md) | Law, engineering, consulting | Unbilled work, contingent fees, client funds, owner pay |
+| [Manufacturing](industry-guides/manufacturing-ssars-guide.md) | Producers, fabricators | Overhead, inventory costing, write-downs |
+| [Retail](industry-guides/retail-ssars-guide.md) | Stores, e-commerce | Retail method, shrink, returns, gift cards |
 
 ### Case Studies
 
 | Category | Description |
 |----------|-------------|
+| [Complete Review Example](case-studies/complete-review-example.md) | One review from planning to report |
 | [Compilation Cases](case-studies/compilation-case-studies.md) | Complex compilation scenarios |
 | [Review Cases](case-studies/review-case-studies.md) | Review engagement challenges |
 | [Independence Cases](case-studies/independence-case-studies.md) | Independence threat scenarios |
+| [Reporting Cases](case-studies/reporting-case-studies.md) | What the report should say |
+| [Ethics Cases](case-studies/ethics-case-studies.md) | Pressure, confidentiality, fees, records |
 
 ### Workpaper Examples
 
 | Workpaper | Description |
 |-----------|-------------|
-| [Review Analytics](workpapers/review-analytical-procedures-wp.md) | Complete analytical procedures documentation |
+| [Client Acceptance](workpapers/client-acceptance-continuance-wp.md), [Independence](workpapers/independence-evaluation-wp.md), [Planning Memo](workpapers/planning-memo-wp.md), [Entity Understanding](workpapers/entity-understanding-wp.md) | Before you start |
+| [Compilation Documentation](workpapers/compilation-documentation-wp.md) | Compilation file |
+| [Review Analytics](workpapers/review-analytical-procedures-wp.md), [Review Inquiries](workpapers/review-inquiries-wp.md) | Review procedures |
+| [Going Concern](workpapers/going-concern-evaluation-wp.md), [Subsequent Events](workpapers/subsequent-events-wp.md) | Special areas |
+| [Completion Checklist](workpapers/engagement-completion-checklist-wp.md), [Quality Management](workpapers/quality-management-engagement-wp.md) | Before you issue |
 | [Workpaper Templates](workpapers/) | Documentation examples and templates |
 
 ### Advanced Topics
 
 | Topic | Description |
 |-------|-------------|
-| [Quality Management Integration](advanced-topics/quality-management-integration.md) | **NEW** - SQMS implementation for SSARS practitioners |
+| [Quality Management Integration](advanced-topics/quality-management-integration.md) | SQMS implementation for SSARS practitioners |
 | [Going Concern](advanced-topics/going-concern-guidance.md) | Evaluation and disclosure guidance |
 | [Materiality](advanced-topics/materiality-guidance.md) | Determination and application |
+| [Related Parties](advanced-topics/related-party-guidance.md) | Finding, evaluating, and disclosing them |
+| [Subsequent Events](advanced-topics/subsequent-events-guidance.md) | Before and after the report date |
+| [Fraud](advanced-topics/fraud-guidance.md) | Your duties and what to do |
+| [Technology](advanced-topics/technology-guidance.md) | Remote work, AI tools, client data |
+| [Ethics and Independence](advanced-topics/ethics-independence-guide.md) | Rules and a decision path |
 | [Advanced Topics Overview](advanced-topics/) | Complex scenario guidance |
 
 ### Quick Reference
@@ -146,7 +189,7 @@ Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statement
 |----------|-------------|
 | [AICPA Resources](resources/aicpa-resources.md) | Official AICPA links and materials |
 | [Peer Review Alerts](resources/peer-review-alerts.md) | Common deficiencies and prevention |
-| [Glossary](resources/glossary.md) | 150+ defined terms |
+| [Glossary](resources/glossary.md) | SSARS and accounting terms |
 
 ### Data
 
@@ -164,23 +207,24 @@ Welcome to the **CJCPAs SSARS Library** - a comprehensive resource for Statement
 |---------|:-----------:|:-----------:|:------:|
 | **AR-C Section** | 70 | 80 | 90 |
 | **Independence Required** | No | No* | **Yes** |
-| **Report Issued** | No (legend only) | Yes | Yes |
+| **Report Issued** | No (legend on each page, or a disclaimer) | Yes | Yes |
 | **Level of Assurance** | None | None | Limited |
 | **Analytical Procedures** | Not required | Not required | **Required** |
 | **Inquiries** | Not required | Not required | **Required** |
-| **Management Rep Letter** | Not required | Recommended | **Required** |
+| **Management Rep Letter** | Not required | Not required (optional) | **Required** |
 | **Engagement Letter** | Required | Required | Required |
 | **Can Omit Disclosures** | Yes | Yes | No |
 
-*Lack of independence must be disclosed in compilation report
+*Independence must still be determined. Lack of independence must be disclosed in the compilation report.
 
 ### When to Use Each Service
 
 ```
 PREPARATION (AR-C 70)
-├── Internal use only
-├── No third-party reliance
-├── Most cost-effective
+├── Client needs statements, not a report
+├── Third parties may receive them, but each page
+│   must state that no assurance is provided
+├── Usually the lowest cost
 └── No CPA report issued
 
 COMPILATION (AR-C 80)
@@ -190,8 +234,8 @@ COMPILATION (AR-C 80)
 └── Can omit disclosures
 
 REVIEW (AR-C 90)
-├── Third parties require assurance
-├── Bank/creditor requirement
+├── Third parties accept limited assurance
+├── Bank/creditor asks for a review
 ├── Limited assurance provided
 └── Full disclosures required
 ```
@@ -211,12 +255,12 @@ REVIEW (AR-C 90)
 │  COMPILATION (AR-C 80)                                       │
 │  ✓ Independence NOT required                                 │
 │  ⚠ If not independent, MUST disclose in report              │
-│  ✗ Cannot disclose reason for lack of independence          │
+│  ✓ Reason is optional; if any is given, give ALL reasons    │
 ├─────────────────────────────────────────────────────────────┤
 │  REVIEW (AR-C 90)                                            │
 │  ✗ Independence IS REQUIRED                                  │
 │  ✗ Cannot issue review if not independent                   │
-│  ✓ May step down to compilation if independence impaired    │
+│  ✓ Withdraw; a compilation is possible with disclosure      │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -233,12 +277,12 @@ graph TD
 
     C --> C1[Engagement Letter]
     C1 --> C2[Prepare Statements]
-    C2 --> C3[Add Legend to Each Page]
+    C2 --> C3[Add Legend to Each Page or Issue Disclaimer]
     C3 --> C4[Document Engagement]
 
     D --> D1[Engagement Letter]
     D1 --> D2[Assess Independence]
-    D2 --> D3[Understand Entity]
+    D2 --> D3[Understand Framework and Policies]
     D3 --> D4[Compile Statements]
     D4 --> D5[Read for Obvious Errors]
     D5 --> D6[Issue Report]
@@ -263,7 +307,7 @@ graph TD
 
 1. **Start with [General Principles (AR-C 60)](sections/AR-C-60-General-Principles.md)** - Foundation requirements
 2. **Determine service level** - Use the [Service Comparison Card](quick-reference/service-comparison-card.md)
-3. **Review independence** - Check [Independence Case Studies](case-studies/independence-case-studies.md)
+3. **Review independence** - Check the [Ethics and Independence Guide](advanced-topics/ethics-independence-guide.md) and [Independence Case Studies](case-studies/independence-case-studies.md)
 4. **Select your AR-C section** - Follow the relevant section guide
 5. **Get industry-specific guidance** - Use [Industry Guides](industry-guides/)
 6. **Use templates** - Customize [engagement letters](templates/engagement-letters/) and [reports](templates/reports/)
@@ -272,14 +316,14 @@ graph TD
 ### For Complex Situations
 
 1. **Review [Case Studies](case-studies/)** - Find similar scenarios
-2. **Check [Advanced Topics](advanced-topics/)** - Going concern, materiality, etc.
+2. **Check [Advanced Topics](advanced-topics/)** - Going concern, related parties, fraud, etc.
 3. **Consult the [Glossary](resources/glossary.md)** - Clarify terminology
 4. **Review [Peer Review Alerts](resources/peer-review-alerts.md)** - Avoid common deficiencies
 
 ### For Training
 
 1. **Study the AR-C sections** - Understand requirements
-2. **Work through case studies** - Apply knowledge
+2. **Work through the [complete review example](case-studies/complete-review-example.md) and the case studies** - Apply knowledge
 3. **Review workpaper examples** - Learn documentation standards
 4. **Use checklists** - Build consistent processes
 
@@ -288,39 +332,42 @@ graph TD
 ## Documentation Requirements
 
 ### Assembly Deadline
-Complete documentation within **60 days** of report date.
+Assemble the final file on a timely basis. SQMS No. 1 guidance describes this as ordinarily not more than **60 days** after the report date.
 
 ### Retention Period
-Retain documentation for minimum **5 years** (check state requirements).
+AICPA standards leave the period to law, regulation, and firm policy. Many firms use **five years** or longer. Check your state board's rule, which controls.
 
 ### Key Documentation by Service
 
 | Documentation | Preparation | Compilation | Review |
 |--------------|:-----------:|:-----------:|:------:|
 | Engagement Letter | Required | Required | Required |
-| Independence Assessment | No | Yes | Yes |
-| Entity Understanding | Basic | Yes | Yes |
+| Independence Determination | Not required by AR-C 70 | Yes | Yes |
+| Understanding of Framework and Accounting Policies | Yes | Yes | Yes |
 | Materiality Determination | No | No | Yes |
 | Analytical Procedures | No | No | Required |
 | Inquiry Documentation | No | No | Required |
-| Management Rep Letter | No | Recommended | Required |
-| Report/Legend | Legend | Report | Report |
+| Management Rep Letter | No | Optional | Required |
+| Financial Statements | Copy | Copy | Copy |
+| Report/Legend | Legend or disclaimer | Report | Report |
 
 ---
 
 ## Common Peer Review Deficiencies
 
-### Top Issues to Avoid
+### Issues to Avoid
 
-| Rank | Deficiency | Prevention |
+These are areas to check, not a ranking by frequency.
+
+| # | Deficiency | Prevention |
 |------|------------|------------|
 | 1 | Missing/incomplete engagement letter | Use templates, get signed before work |
-| 2 | Independence not documented | Evaluate and document for every engagement |
+| 2 | Independence not documented | Evaluate and document for every compilation and review |
 | 3 | No independence disclosure (compilation) | Add disclosure if not independent |
 | 4 | Insufficient analytical procedures (review) | Document expectations and follow-up |
-| 5 | Missing management rep letter (review) | Required - no exceptions |
+| 5 | Missing management rep letter (review) | Required; if refused, withdraw |
 | 6 | Incorrect report language | Use current templates |
-| 7 | Missing legend on preparations | Legend on EACH page |
+| 7 | Missing legend on preparations | Legend on EACH page, or issue a disclaimer |
 | 8 | Inadequate documentation | Document procedures AND conclusions |
 
 See [Peer Review Alerts](resources/peer-review-alerts.md) for detailed guidance.
@@ -342,13 +389,15 @@ CJCPAs-SSARS-Library/
 │   ├── AR-C-100-Special-Considerations.md
 │   ├── AR-C-110-Specified-Elements.md
 │   ├── AR-C-120-Pro-Forma.md
-│   ├── SSARS-26-Quality-Management.md      # NEW v4.0
-│   └── SSARS-27-Consulting-Services-Exemption.md  # NEW v4.0
+│   ├── SSARS-26-Quality-Management.md
+│   └── SSARS-27-Consulting-Services-Exemption.md
 ├── templates/
+│   ├── README.md
 │   ├── engagement-letters/
 │   ├── representation-letters/
 │   └── reports/
 ├── checklists/
+│   ├── README.md
 │   ├── analytical-procedures.md
 │   └── documentation-checklists.md
 ├── industry-guides/
@@ -357,12 +406,18 @@ CJCPAs-SSARS-Library/
 │   ├── nonprofit-ssars-guide.md
 │   ├── real-estate-ssars-guide.md
 │   ├── construction-ssars-guide.md
-│   └── restaurant-ssars-guide.md
+│   ├── restaurant-ssars-guide.md
+│   ├── professional-services-ssars-guide.md
+│   ├── manufacturing-ssars-guide.md
+│   └── retail-ssars-guide.md
 ├── case-studies/
 │   ├── README.md
+│   ├── complete-review-example.md
 │   ├── compilation-case-studies.md
 │   ├── review-case-studies.md
-│   └── independence-case-studies.md
+│   ├── independence-case-studies.md
+│   ├── reporting-case-studies.md
+│   └── ethics-case-studies.md
 ├── workpapers/
 │   ├── README.md
 │   ├── compilation-documentation-wp.md
@@ -374,17 +429,24 @@ CJCPAs-SSARS-Library/
 │   ├── going-concern-evaluation-wp.md
 │   ├── subsequent-events-wp.md
 │   ├── engagement-completion-checklist-wp.md
-│   ├── quality-management-engagement-wp.md  # NEW v4.0
-│   └── client-acceptance-continuance-wp.md  # NEW v4.0
+│   ├── quality-management-engagement-wp.md
+│   └── client-acceptance-continuance-wp.md
 ├── advanced-topics/
 │   ├── README.md
 │   ├── going-concern-guidance.md
 │   ├── materiality-guidance.md
-│   └── quality-management-integration.md    # NEW v4.0
+│   ├── quality-management-integration.md
+│   ├── related-party-guidance.md
+│   ├── subsequent-events-guidance.md
+│   ├── fraud-guidance.md
+│   ├── technology-guidance.md
+│   └── ethics-independence-guide.md
 ├── quick-reference/
+│   ├── README.md
 │   ├── service-comparison-card.md
 │   └── engagement-workflow-card.md
 └── resources/
+    ├── README.md
     ├── aicpa-resources.md
     ├── peer-review-alerts.md
     └── glossary.md
@@ -396,6 +458,7 @@ CJCPAs-SSARS-Library/
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 4.1 | Dec 2026 | **Accuracy update**: SSARS 26/27 and SQMS dates now in effect; AR-C 110 citation removed (specified elements fall under AR-C 80); corrected independence-reason, going concern, and insufficient-evidence guidance; review inquiries and report, engagement letter, and representation letter templates revised; worked examples recomputed. **Added**: complete review example, five advanced topics, three industry guides, two case study sets, preparation disclaimer, scope limitation guidance, templates index |
 | 4.0 | Nov 2025 | **SSARS 26/27 update**: Quality management standards, consulting services exemption, QM workpapers, implementation guides |
 | 3.0 | Nov 2025 | Added AR-C 100/110, industry guides, case studies, workpapers, advanced topics, glossary |
 | 2.0 | Nov 2025 | Complete library with all core AR-C sections, templates, checklists |
@@ -434,11 +497,11 @@ If you need professional assistance with a specific engagement, please consult w
 
 ## Additional Resources
 
-- [AICPA SSARS Homepage](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars)
-- [AICPA Professional Standards](https://www.aicpa.org/resources/download/aicpa-professional-standards)
-- [Accounting & Review Services Committee](https://www.aicpa.org/resources/article/accounting-and-review-services-committee)
-- [Peer Review Program](https://www.aicpa.org/resources/article/aicpa-peer-review-program)
-- [Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct)
+- [AR-C Sections Currently Effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
+- [SSARS No. 26](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-26) and [SSARS No. 27](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-27)
+- [Accounting & Review Services Committee](https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee)
+- [Peer Review Program](https://www.aicpa-cima.com/resources/article/aicpa-peer-review-program)
+- [Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct)
 
 ---
 
@@ -470,13 +533,13 @@ This is a **living, open source document** maintained by the accounting communit
 
 For authoritative guidance, always consult:
 
-- [AICPA Professional Standards](https://www.aicpa.org/resources/download/aicpa-professional-standards) - Official AR-C sections
-- [Accounting and Review Services Committee (ARSC)](https://www.aicpa.org/resources/article/accounting-and-review-services-committee) - Standards-setting body
-- [AICPA Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct) - Ethics requirements
+- [AICPA SSARSs currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) - Official AR-C sections
+- [Accounting and Review Services Committee (ARSC)](https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee) - Standards-setting body
+- [AICPA Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct) - Ethics requirements
 - [State Board of Accountancy](https://nasba.org/stateboards/) - Your state's specific requirements
 
 ---
 
 *Maintained by CJCPAs and the open source community*
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

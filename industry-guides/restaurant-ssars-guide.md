@@ -86,7 +86,10 @@ Redemption of Gift Card:
 Breakage (unredeemed amounts):
   Dr. Deferred Revenue         XX
     Cr. Breakage Revenue          XX
-  (Recognize proportionally or when remote)
+  (If you expect breakage: in proportion to redemptions.
+   If not: only when further redemption is remote.
+   Do NOT record breakage on amounts that must be turned over
+   to a state under unclaimed property law: keep a liability.)
 ```
 
 ### 2. Inventory Management
@@ -108,6 +111,8 @@ Breakage (unredeemed amounts):
 | **Standard cost** | Some chain operations |
 
 #### Key Metrics
+
+The target ranges in this guide are rough industry rules of thumb with no single published source. They vary by concept and region; compare first with the client's own history.
 
 | Metric | Formula | Target Range |
 |--------|---------|--------------|
@@ -131,9 +136,9 @@ Breakage (unredeemed amounts):
 
 | Element | Accounting Treatment |
 |---------|---------------------|
-| **Initial franchise fee** | Capitalize; amortize over agreement term |
+| **Initial franchise fee (franchisee)** | Capitalize as an intangible asset; amortize over agreement term |
 | **Ongoing royalties** | Operating expense |
-| **Marketing/advertising fund** | Operating expense |
+| **Marketing/advertising fund contributions** | Operating expense |
 | **Leasehold improvements** | Required standards; capitalize |
 | **Equipment purchases** | Capitalize; depreciate |
 | **Franchise deposits** | Asset until applied or refunded |
@@ -160,8 +165,10 @@ ASSETS:
     Smallwares
     Less: Accumulated depreciation
   Franchise fees (capitalized)
-  Liquor license (indefinite life)
+  Liquor license (indefinite life only if renewable at little cost
+    and expected to be renewed; test for impairment)
   Security deposits
+  Operating lease right-of-use assets
 
 LIABILITIES:
   Accounts payable - trade
@@ -202,14 +209,13 @@ Operating expenses:
   Total labor costs
 
   Operating costs:
-    Rent
     Utilities
     Repairs and maintenance
     Supplies
     Marketing
     Credit card fees
     Franchise royalties
-    Insurance
+    General liability insurance
     Professional fees
   Total operating costs
 
@@ -217,8 +223,12 @@ Operating expenses:
     Rent
     CAM charges
     Property taxes
-    Insurance
+    Property insurance
   Total occupancy costs
+
+  Depreciation and amortization
+
+  Gain/loss on disposal of property and equipment
 
 Total operating expenses
 
@@ -226,8 +236,9 @@ Operating income
 
 Other income (expense):
   Interest expense
-  Depreciation and amortization
-  Gain/loss on disposal
+
+Income before income taxes
+Income tax expense (if a taxable entity)
 
 Net income
 ```
@@ -274,7 +285,8 @@ Net income
 ### Inquiry Areas for Restaurants
 
 ```
-Required Restaurant-Specific Inquiries:
+Suggested Restaurant-Specific Inquiries (in addition to those
+AR-C 90 requires):
 
 [ ] Menu changes, pricing adjustments
 [ ] Food cost variances, waste, theft
@@ -307,7 +319,7 @@ Required Restaurant-Specific Inquiries:
 | **Revenue recognition** | Tip handling, gift cards, loyalty |
 | **Inventory** | Valuation method, categories |
 | **Franchise arrangements** | Terms, fees, period remaining |
-| **Lease information** | Terms, options, incentives |
+| **Lease information** | Terms, options, incentives; percentage rent disclosed as variable lease cost |
 | **Liquor license** | Carrying value, useful life |
 | **Related parties** | Common in restaurant groups |
 | **Contingencies** | Litigation, health issues |
@@ -318,7 +330,7 @@ Required Restaurant-Specific Inquiries:
 |-----------|-------|
 | **Tips recorded as revenue** | Pass-through tips are not revenue |
 | **Gift cards not deferred** | Must defer until redeemed |
-| **No breakage recognition** | Should recognize systematically |
+| **No breakage policy, or breakage on escheatable cards** | Follow the ASC 606 breakage model and state unclaimed property law |
 | **Loyalty points ignored** | Must defer portion of revenue |
 | **Inventory not valued properly** | Should be at lower of cost or NRV |
 | **Missing lease disclosures** | Required under ASC 842 |
@@ -361,16 +373,18 @@ Restaurant leases often include:
 
 ---
 
-## Common Peer Review Deficiencies - Restaurants
+## Issues to Watch For in Peer Review - Restaurants
+
+These are practice observations, not a published AICPA list or ranking.
 
 | Deficiency | Prevention |
 |------------|------------|
 | Tips included in revenue | Ensure pass-through tips excluded |
 | Gift cards not deferred | Verify liability and breakage policy |
 | Inventory not valued properly | Review valuation method |
-| Cash basis accounting | Should be accrual for GAAP |
+| Cash basis accounting labeled as GAAP | Convert to accrual, or label as a special purpose framework |
 | Missing lease disclosures | Include ASC 842 disclosures |
-| Labor costs not separated | Show as separate line item |
+| Labor costs not separated | Not a GAAP requirement, but useful to readers and for analytics |
 | Franchise fees expensed | Capitalize and amortize |
 
 ---
@@ -438,8 +452,9 @@ Restaurant-Specific Representations:
 • There have been no significant health department violations or
   incidents that would affect our operations.
 
-• Cash handling procedures are in place and operating effectively.
-  There are no known instances of fraud or misappropriation.
+• We acknowledge our responsibility for internal control over cash,
+  and have disclosed to you any known or suspected fraud, theft or
+  misappropriation.
 
 • All liquor licenses are current and in good standing.
 ```
@@ -462,10 +477,10 @@ Restaurant-Specific Representations:
 ## Resources
 
 - National Restaurant Association (NRA)
-- AICPA Audit and Accounting Guide: Gaming
+- AICPA Audit and Accounting Guide: Gaming (only for hotels and venues with gaming operations)
 - State Restaurant Associations
 - Hospitality Financial and Technology Professionals (HFTP)
-- ASC 606 Implementation for Hospitality
+- ASC 606 - Revenue from Contracts with Customers (breakage and loyalty guidance)
 
 ---
 

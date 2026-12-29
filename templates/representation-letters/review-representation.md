@@ -4,6 +4,8 @@
 
 **IMPORTANT:** This letter is REQUIRED for all review engagements. The accountant cannot issue a review report without obtaining a signed management representation letter.
 
+This is an educational template, not AICPA text. The AICPA's illustrative letter is in the exhibits to AR-C 90. Tailor the wording to the facts: management must not sign a statement that is not true.
+
 ---
 
 **[CLIENT LETTERHEAD]**
@@ -14,13 +16,17 @@
 [Address]
 [City, State ZIP]
 
-This representation letter is provided in connection with your review of the financial statements of **[Company Name]**, which comprise the [balance sheet/statement of financial position] as of **[Date]**, and the related statements of [income/operations], [changes in stockholders' equity/changes in members' capital], and cash flows for the [year/period] then ended, and the related notes to the financial statements, for the purpose of expressing limited assurance that there are no material modifications that should be made to the financial statements in order for them to be in accordance with **[accounting principles generally accepted in the United States of America / other applicable framework]**.
+This representation letter is provided in connection with your review of the financial statements of **[Company Name]**, which comprise the [balance sheet/statement of financial position] as of **[Date(s)]**, and the related statements of [income/operations], [changes in stockholders' equity/changes in members' capital], and cash flows for the [year(s)/period(s)] then ended, and the related notes to the financial statements, for the purpose of obtaining limited assurance as a basis for reporting whether you are aware of any material modifications that should be made to the financial statements in order for them to be in accordance with **[accounting principles generally accepted in the United States of America / other applicable framework]**.
+
+Certain representations in this letter are limited to matters that are material. Items are material, regardless of size, if they involve an omission or misstatement that, in light of the surrounding circumstances, would probably change or influence the judgment of a reasonable person relying on the information.
+
+*Drafting note: name every period covered by the review report, including comparative periods.*
 
 ---
 
 ### General Representations
 
-We confirm that, to the best of our knowledge and belief, having made such inquiries as we considered necessary for the purpose of appropriately informing ourselves as of **[Date of representation letter]**:
+We confirm that, to the best of our knowledge and belief, having made such inquiries as we considered necessary for the purpose of appropriately informing ourselves as of **[date of the accountant's review report]**:
 
 ### Financial Statements
 
@@ -28,7 +34,7 @@ We confirm that, to the best of our knowledge and belief, having made such inqui
    - The preparation and fair presentation of the financial statements in accordance with **[applicable framework]**
    - The design, implementation, and maintenance of internal control relevant to the preparation and fair presentation of financial statements that are free from material misstatement, whether due to fraud or error
 
-2. We acknowledge our responsibility to prevent and detect fraud.
+2. We acknowledge our responsibility for the design, implementation, and maintenance of internal control to prevent and detect fraud.
 
 3. We acknowledge our responsibility to identify and ensure that the entity complies with the laws and regulations applicable to its activities.
 
@@ -36,7 +42,14 @@ We confirm that, to the best of our knowledge and belief, having made such inqui
 
 5. All transactions have been recorded and are reflected in the financial statements.
 
-6. Significant assumptions used by us in making accounting estimates, including those measured at fair value, are reasonable.
+6. We believe significant assumptions used by us in making accounting estimates, including those measured at fair value, are reasonable.
+
+### Uncorrected Misstatements
+
+**[Choose one:]**
+
+- **[If none:]** We are not aware of any uncorrected misstatements in the financial statements, and you have informed us of none.
+- **[If any:]** We believe the effects of the uncorrected misstatements summarized in the attached schedule are immaterial, both individually and in the aggregate, to the financial statements as a whole.
 
 ### Information Provided
 
@@ -44,8 +57,11 @@ We confirm that, to the best of our knowledge and belief, having made such inqui
    - Access to all information of which we are aware that is relevant to the preparation and fair presentation of the financial statements, such as records, documentation, and other matters
    - Additional information that you have requested from us for the purpose of the review
    - Unrestricted access to persons within the entity from whom you determined it necessary to obtain review evidence
+   - Minutes of meetings of stockholders, directors, and committees, or summaries of actions taken at recent meetings for which minutes are not yet prepared **[if applicable]**
 
-8. We have disclosed to you all known actual or possible litigation and claims whose effects should be considered when preparing the financial statements.
+   We have responded fully and truthfully to all inquiries you made to us during your review.
+
+8. We have disclosed to you all known actual or possible litigation and claims whose effects should be considered when preparing the financial statements, and they have been appropriately accounted for and disclosed in accordance with **[applicable framework]**.
 
 ### Fraud and Noncompliance
 
@@ -58,7 +74,7 @@ We confirm that, to the best of our knowledge and belief, having made such inqui
 
 11. We have disclosed to you all information in relation to allegations of fraud, or suspected fraud, affecting the entity's financial statements communicated by employees, former employees, analysts, regulators, or others.
 
-12. We have disclosed to you all known instances of noncompliance or suspected noncompliance with laws and regulations whose effects should be considered when preparing financial statements.
+12. We have disclosed to you all known actual or possible instances of noncompliance with laws and regulations whose effects should be considered when preparing financial statements.
 
 ### Related Parties
 
@@ -72,11 +88,11 @@ We confirm that, to the best of our knowledge and belief, having made such inqui
 
 16. All events occurring subsequent to the date of the financial statements and for which **[applicable framework]** requires adjustment or disclosure have been adjusted or disclosed.
 
-### Going Concern (if applicable)
+### Going Concern
 
-17. **[If going concern issues exist:]** We have disclosed to you all information relevant to the use of the going concern assumption, including significant conditions and events, our plans, and the feasibility of those plans.
+17. We have disclosed to you all information relevant to the use of the going concern assumption in the financial statements. **[Always required. If conditions raise substantial doubt, add:]** This includes the significant conditions and events, our plans, and the feasibility of those plans.
 
-18. **[If no going concern issues:]** We believe the entity has the ability to continue as a going concern for a reasonable period of time.
+18. **[Optional, if management has evaluated and concluded no substantial doubt exists:]** We have evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are available to be issued, and have concluded that they do not.
 
 ### Other Representations
 
@@ -108,7 +124,7 @@ ___________________________________ Date: _______________
 
 ### Dating Requirements
 
-The representation letter must be dated **the same date as the review report**. This ensures that representations cover the entire period up to the report date.
+The representation letter must be dated **as of the date of the review report**. This ensures that representations cover the entire period up to the report date.
 
 ### Signature Requirements
 
@@ -120,10 +136,12 @@ The representation letter should be signed by:
 ### If Management Refuses to Sign
 
 If management refuses to provide written representations:
-1. You **cannot** issue a review report
-2. Consider the effect on your relationship with the client
-3. Consider whether to withdraw from the engagement
-4. Document the refusal
+1. Discuss the matter with management and those charged with governance
+2. If the representations are still not provided, **withdraw**. You **cannot** issue a review report
+3. Do not treat a compilation as a fallback. AR-C 80 and 90 (2021 text) do not address this switch directly, but [practice guidance (2022)](https://www.tcvscpa.com/wp-content/uploads/2022/08/Handout-5.pdf) says the accountant is ordinarily precluded from issuing a compilation report on the same statements
+4. Document the refusal and consider the effect on your relationship with the client
+
+The same applies if you doubt management's integrity to the point that the letter may not be reliable.
 
 ### Modifications
 
@@ -136,7 +154,9 @@ You may need to add representations for:
 
 ### Do Not Omit Required Representations
 
-All representations listed above are required elements. Do not omit any unless they are not applicable to the entity.
+**Required by AR-C 90** (tailor the wording, but cover each one): items 1, 2, 4-8, 10-17, the uncorrected misstatement statement, and the statement about responding fully and truthfully to inquiries.
+
+**Additions beyond the required list:** items 3, 9, 18, and 19-21. Item 9 should be deleted if management has not performed a fraud risk assessment. Common further additions include guarantees, significant estimates and concentrations (ASC 275), title to assets and liens, compliance with contracts and covenants, plans that could affect carrying amounts, and agreement with your proposed adjusting entries.
 
 ---
 

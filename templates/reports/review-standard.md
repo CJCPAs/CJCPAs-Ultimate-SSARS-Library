@@ -6,8 +6,12 @@ Use this report when:
 - Financial statements include all required disclosures
 - Accountant is independent of the entity (required)
 - No known departures from the framework
-- No scope limitations
-- No emphasis of matter needed
+- You obtained sufficient appropriate review evidence (if you cannot, withdraw; there is no scope-limitation report)
+- No going concern section or emphasis of matter needed
+
+---
+
+> **Compare before you use it.** This template follows the form in common use under AR-C 90. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
 
 ---
 
@@ -26,7 +30,12 @@ I (We) have reviewed the accompanying financial statements of [Company Name], wh
 comprise the [balance sheet / statement of financial position] as of [Month Day,
 Year], and the related statements of income, [changes in stockholders' equity /
 changes in partners' capital / changes in members' equity], and cash flows for the
-[year / period] then ended, and the related notes to the financial statements.
+[year / period] then ended, and the related notes to the financial statements. A
+review includes primarily applying analytical procedures to management's (owners')
+financial data and making inquiries of company management (owners). A review is
+substantially less in scope than an audit, the objective of which is the expression
+of an opinion regarding the financial statements as a whole. Accordingly, I (we) do
+not express such an opinion.
 
 
 Management's Responsibility for the Financial Statements
@@ -83,10 +92,12 @@ States of America.
 - [ ] Company name
 - [ ] Financial statements identified (all four statements plus notes)
 - [ ] Statement date and period covered
-- [ ] Framework identified (GAAP)
+- [ ] **A review includes primarily applying analytical procedures and making inquiries**
+- [ ] **A review is substantially less in scope than an audit, and no opinion is expressed**
 
 ### Management's Responsibility Section
 - [ ] Preparation and fair presentation responsibility
+- [ ] Framework identified (GAAP or special purpose framework)
 - [ ] Internal control responsibility
 - [ ] Free from material misstatement (fraud or error)
 
@@ -115,14 +126,30 @@ The report should be dated **no earlier than** the date on which the accountant 
 - Completed the review procedures, including analytical procedures and inquiries
 - Obtained the signed management representation letter
 - Made final evaluations
+- Confirmed that all statements and notes are prepared and that management takes responsibility for them
+
+The representation letter is dated as of the date of the review report.
+
+---
+
+## Modifications for Other Situations
+
+| Situation | Change to the report |
+|-----------|----------------------|
+| **Comparative statements, both years reviewed** | Refer to each period ("as of December 31, 20X2 and 20X1 ... for the years then ended"; "Based on my (our) reviews") |
+| **Prior year audited, reviewed, or compiled by someone else or at a different level** | Follow the comparative statement requirements in AR-C 90; usually an other-matter paragraph |
+| **Special purpose framework (cash, tax, contractual, regulatory)** | Add an emphasis-of-matter paragraph naming the framework, referring to the note, and stating it is a basis of accounting other than GAAP. If management had a choice of frameworks, add its responsibility for determining the framework is acceptable. A contractual basis also needs a statement that the statements may not be suitable for another purpose, and a restricted-use alert |
+| **Supplementary information** | Add an other-matter paragraph (or separate report) stating your responsibility for it |
+| **Substantial doubt about going concern remains** | Add the required separate section. See [Emphasis of Matter and Going Concern](review-emphasis.md) |
+| **Material departure from the framework** | See [Known Departure](review-departure.md) |
 
 ---
 
 ## Independence Reminder
 
 **Independence is REQUIRED for review engagements.** If independence is impaired:
-- Cannot issue a review report
-- Consider stepping down to compilation
+- Withdraw from the review; you cannot issue a review report
+- A compilation is permitted under a new understanding, with the lack of independence disclosed in the report
 - Document the situation
 
 ---
@@ -131,8 +158,8 @@ The report should be dated **no earlier than** the date on which the accountant 
 
 | Element | Review Report | Compilation Report |
 |---------|--------------|-------------------|
-| Sections | Multiple headed sections | Single paragraph |
-| Independence statement | Required in report | Only if NOT independent |
+| Sections | Multiple headed sections | One standard paragraph with no headings, plus any modification paragraphs |
+| Independence statement | States that independence is required | Only if NOT independent |
 | Conclusion | Limited assurance expressed | No assurance stated |
 | Management responsibility | Detailed section | Brief statement |
 | Accountant responsibility | Detailed section | Brief statement |

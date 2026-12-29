@@ -12,20 +12,22 @@ This guide provides links and references to official AICPA resources for Stateme
 
 | Resource | Description | Link |
 |----------|-------------|------|
-| **AICPA Professional Standards** | Full text of all SSARS sections | [Download](https://www.aicpa.org/resources/download/aicpa-professional-standards) |
-| **SSARS Information Page** | SSARS overview and updates | [Visit](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars) |
-| **Codification of Statements** | AR-C sections codified | [Access](https://www.aicpa.org/resources/download/aicpa-professional-standards) |
+| **SSARSs - Currently Effective** | Landing page for the AR-C sections, with listings of recent changes | [Visit](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) |
+| **AR-C sections (PDF)** | Codified text of AR-C 60 through 120. Check the landing page for a newer edition | [Download](https://assets.ctfassets.net/rb9cdnjh59cm/30H0g7T5e1Rbd00RW9YJxE/c03739770e726f86bc2c88ad0599258d/ps-ar-c-sections.pdf) |
 
 ### Current SSARS Pronouncements
 
 | SSARS No. | Title | Effective Date |
 |-----------|-------|----------------|
-| SSARS 21 | Statements on Standards for Accounting and Review Services: Clarification and Recodification | January 1, 2015 |
-| SSARS 22 | Compilation of Pro Forma Financial Information | May 1, 2017 |
-| SSARS 23 | Omnibus Statement on Standards for Accounting and Review Services | Various |
-| SSARS 24 | Omnibus Statement on Standards for Accounting and Review Services—2018 | Various |
-| SSARS 25 | Materiality in a Review of Financial Statements and Adverse Conclusions | July 15, 2021 |
-| SSARS 26 | Quality Management for an Engagement Conducted in Accordance With SSARS | December 15, 2025 |
+| [SSARS 21](https://www.journalofaccountancy.com/news/2014/oct/201411156/) | Statements on Standards for Accounting and Review Services: Clarification and Recodification | Periods ending on or after December 15, 2015 |
+| [SSARS 22](https://assets.ctfassets.net/rb9cdnjh59cm/2X6EYvWQ595FMSe4T0epdv/cdbc1ea7b4ec3edde4b48d7e2e939763/ssars-22.pdf) | Compilation of Pro Forma Financial Information (created AR-C 120) | Compilation reports on pro forma information dated on or after May 1, 2017 |
+| [SSARS 23](https://www.journalofaccountancy.com/news/2016/oct/ssars-23-201615395/) | Omnibus Statement on Standards for Accounting and Review Services - 2016 | On issuance (October 2016), except prospective information: prepared, or compilation reports dated, on or after May 1, 2017 |
+| [SSARS 24](https://assets.ctfassets.net/rb9cdnjh59cm/60mGldGMH53Tb9BE9WsSDo/103699374b69d54400fb7206928f4eda/ssars-24.pdf) | Omnibus Statement on Standards for Accounting and Review Services - 2018 (created AR-C 100) | Compilations and reviews of periods ending on or after June 15, 2019 (one AR-C 90 change was effective on issuance) |
+| [SSARS 25](https://assets.ctfassets.net/rb9cdnjh59cm/5BMOcgkNedJtTs90b7cnrs/b6d98fb77d96db625e9154050be92e2e/92317096_ssars-25.pdf) | Materiality in a Review of Financial Statements and Adverse Conclusions | Periods ending on or after December 15, 2021 |
+| [SSARS 26](https://assets.ctfassets.net/rb9cdnjh59cm/3de2ucl8GiBDR19TLMp9yP/f38dfa742630038cbf1e63ca4a167065/ssars-26.pdf) | Quality Management for an Engagement Conducted in Accordance With SSARSs | Engagements for periods **beginning** on or after December 15, 2025 |
+| [SSARS 27](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-27) | Applicability of AR-C Section 70 to Financial Statements Prepared as Part of a Consulting Services Engagement | Financial statements for periods ending on or after December 15, 2026; early application allowed |
+
+SSARS 27 is the latest we found as of December 2026. The AICPA page above also lists changes to the AR-C sections for May-August 2026; we have not reviewed that listing.
 
 ---
 
@@ -39,7 +41,7 @@ This guide provides links and references to official AICPA resources for Stateme
 | **ARSC Meetings** | Meeting schedules and materials |
 | **Exposure Drafts** | Proposed standards for comment |
 
-[Visit ARSC](https://www.aicpa.org/resources/article/accounting-and-review-services-committee)
+[Visit ARSC](https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee)
 
 ### Peer Review Program
 
@@ -49,7 +51,7 @@ This guide provides links and references to official AICPA resources for Stateme
 | **Peer Review Alerts** | Common deficiencies and best practices |
 | **Must-Select Guidance** | Engagement selection requirements |
 
-[Visit Peer Review](https://www.aicpa.org/resources/article/aicpa-peer-review-program)
+[Visit Peer Review](https://www.aicpa-cima.com/resources/article/aicpa-peer-review-program)
 
 ---
 
@@ -57,7 +59,7 @@ This guide provides links and references to official AICPA resources for Stateme
 
 ### Compilation and Review Toolkit
 
-The AICPA provides a comprehensive toolkit for practitioners:
+The AICPA has offered a toolkit for practitioners. Contents and access can change; check the current page:
 
 | Tool | Purpose |
 |------|---------|
@@ -66,7 +68,7 @@ The AICPA provides a comprehensive toolkit for practitioners:
 | **Practice Aids** | Implementation guidance |
 | **Quality Control Tools** | Firm quality management resources |
 
-[Access Toolkit](https://www.aicpa.org/resources/toolkit/compilation-and-review-toolkit)
+[Access Toolkit](https://www.aicpa-cima.com/resources/toolkit/compilation-and-review-toolkit)
 
 ### Financial Reporting Framework for Small and Medium-Sized Entities (FRF for SMEs)
 
@@ -76,7 +78,7 @@ The AICPA provides a comprehensive toolkit for practitioners:
 | **Implementation Guidance** | How to use FRF for SMEs |
 | **Comparison to GAAP** | Key differences from U.S. GAAP |
 
-[Learn About FRF for SMEs](https://www.aicpa.org/resources/article/financial-reporting-framework-for-small-and-medium-sized-entities)
+[Learn About FRF for SMEs](https://www.aicpa-cima.com/resources/article/financial-reporting-framework-for-small-and-medium-sized-entities)
 
 ---
 
@@ -87,11 +89,12 @@ The AICPA provides a comprehensive toolkit for practitioners:
 | Section | Topic |
 |---------|-------|
 | **ET Section 1.200** | Independence |
+| **ET Section 1.230** | Fees, including unpaid fees |
 | **ET Section 1.295** | Nonattest Services |
 | **ET Section 1.300** | General Standards |
 | **ET Section 1.310** | Compliance with Standards |
 
-[Access Code of Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct)
+[Access Code of Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct)
 
 ### Independence Rules for SSARS
 
@@ -101,20 +104,21 @@ The AICPA provides a comprehensive toolkit for practitioners:
 | Compilation (AR-C 80) | No* |
 | Review (AR-C 90) | **Yes** |
 
-*If not independent, must disclose in report
+\*If not independent, must disclose in report. Giving the reason is optional; if any reason is given, all must be given.
 
 ---
 
 ## Quality Management Standards
 
-### SQMS No. 1 and No. 2
+### SQMS Nos. 1, 2 and 3
 
 | Standard | Description |
 |----------|-------------|
-| **SQMS No. 1** | A Firm's System of Quality Management |
+| **[SQMS No. 1](https://assets.ctfassets.net/rb9cdnjh59cm/6r2lyevVCQws0ij7ChdAFq/3a96e430f189b08abf4218ffbd3e7e16/sqms1.pdf)** | A Firm's System of Quality Management. System due by December 15, 2025; first evaluation within one year after that, then annually |
 | **SQMS No. 2** | Engagement Quality Reviews |
+| **[SQMS No. 3](https://assets.ctfassets.net/rb9cdnjh59cm/5FVz9QmM7a6U26QfmRo7Xo/5cd1bc628db9efa25162e3a87d373bb3/92317096_sas-149-sqms-3-at-a-glance.pdf)** | Amendments to SQMS Nos. 1 and 2, effective with them |
 
-[Quality Management Resources](https://www.aicpa.org/resources/article/quality-management)
+[Quality Management Standards at a Glance (AICPA)](https://assets.ctfassets.net/rb9cdnjh59cm/3sL6AeqxilZ6eclN6fiXkh/15297234cc3fcf853b657a42a20a37a0/Quality-Management-Standards-At-a-Glance.pdf)
 
 ---
 
@@ -124,26 +128,13 @@ The AICPA provides a comprehensive toolkit for practitioners:
 
 The AICPA issues interpretations to clarify SSARS application:
 
-| Section | Interpretations Available |
-|---------|--------------------------|
-| AR-C 60 | General Principles interpretations |
-| AR-C 70 | Preparation interpretations |
-| AR-C 80 | Compilation interpretations |
-| AR-C 90 | Review interpretations |
-| AR-C 120 | Pro Forma interpretations |
+Interpretations are published alongside the section they explain. Not every section has them; check the current codification.
 
-[Access Interpretations](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars)
+[AR-C sections and interpretations](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
 
 ### Technical Questions and Answers (TQAs)
 
-The AICPA Technical Hotline provides guidance on SSARS questions:
-
-| Topic | TQA Reference |
-|-------|---------------|
-| Preparation engagements | Various |
-| Compilation modifications | Various |
-| Review procedures | Various |
-| Independence questions | Various |
+The AICPA publishes nonauthoritative Technical Questions and Answers, including some on preparation, compilation and review engagements. Its technical hotline also takes questions from members, and its ethics hotline takes independence questions.
 
 ---
 
@@ -158,7 +149,7 @@ The AICPA Technical Hotline provides guidance on SSARS questions:
 | **Conferences** | ENGAGE and other events |
 | **Certificate Programs** | Specialized credentials |
 
-[AICPA Learning](https://www.aicpa.org/training)
+[AICPA Learning](https://www.aicpa-cima.com/training)
 
 ### CPE Requirements
 
@@ -180,7 +171,7 @@ The AICPA Technical Hotline provides guidance on SSARS questions:
 
 [Journal of Accountancy](https://www.journalofaccountancy.com/)
 
-### The CPA Letter
+### CPA Letter Daily
 
 - AICPA member newsletter
 - Updates on professional standards
@@ -228,12 +219,12 @@ Most state CPA societies provide additional resources:
 
 | Purpose | Direct Link |
 |---------|-------------|
-| SSARS Standards | [AICPA Professional Standards](https://www.aicpa.org/resources/download/aicpa-professional-standards) |
-| SSARS Updates | [SSARS Page](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars) |
-| Ethics | [Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct) |
-| Peer Review | [Peer Review Program](https://www.aicpa.org/resources/article/aicpa-peer-review-program) |
-| Tools | [Compilation & Review Toolkit](https://www.aicpa.org/resources/toolkit/compilation-and-review-toolkit) |
-| ARSC | [Committee Page](https://www.aicpa.org/resources/article/accounting-and-review-services-committee) |
+| SSARS standards and updates | [SSARSs - Currently Effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) |
+| SSARS 27 questions | [CPA.com FAQ](https://www.cpa.com/sites/cpa/files/2025-08/SSARS_Standard_Clarification_FAQ.pdf) |
+| Ethics | [Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct) |
+| Peer Review | [Peer Review Program](https://www.aicpa-cima.com/resources/article/aicpa-peer-review-program) |
+| Tools | [Compilation & Review Toolkit](https://www.aicpa-cima.com/resources/toolkit/compilation-and-review-toolkit) |
+| ARSC | [Committee Page](https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee) |
 
 ---
 
@@ -242,7 +233,7 @@ Most state CPA societies provide additional resources:
 ### How to Stay Updated
 
 1. **Join AICPA** - Member access to resources
-2. **Subscribe to newsletters** - JofA, CPA Letter
+2. **Subscribe to newsletters** - JofA, CPA Letter Daily
 3. **Monitor ARSC** - Exposure drafts and new pronouncements
 4. **Attend training** - SSARS-focused CPE
 5. **Check state boards** - State-specific requirements

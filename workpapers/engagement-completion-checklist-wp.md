@@ -26,9 +26,10 @@
 | Item | Done | W/P Ref | N/A |
 |------|------|---------|-----|
 | **Client acceptance/continuance evaluated** | ☐ | | ☐ |
-| **Engagement letter signed before work began** | ☐ | | ☐ |
+| **Engagement letter signed by firm and client** (before work begins is good practice; SSARS 26 removed that timing requirement for reviews) | ☐ | | ☐ |
 | **Engagement letter covers current period** | ☐ | | ☐ |
-| **Independence evaluated and documented** | ☐ | | ☐ |
+| **Independence evaluated and documented** (required for reviews; determine and disclose any lack for compilations) | ☐ | | ☐ |
+| **Nonattest services understanding documented in writing (ET 1.295)** | ☐ | | ☐ |
 | **Team competence confirmed** | ☐ | | ☐ |
 
 ### 1.2 Engagement Letter Verification
@@ -40,9 +41,13 @@
 | Accountant responsibilities | ☐ Yes ☐ No |
 | Limitations of engagement | ☐ Yes ☐ No |
 | Financial reporting framework | ☐ Yes ☐ No |
-| Expected form of report | ☐ Yes ☐ No |
-| Fees/billing terms | ☐ Yes ☐ No |
+| Expected form and content of report, and that it may differ (compilation, review) | ☐ Yes ☐ No ☐ N/A |
+| Client will include report in documents saying statements were compiled/reviewed (compilation, review) | ☐ Yes ☐ No ☐ N/A |
+| Client will provide representation letter (review) | ☐ Yes ☐ No ☐ N/A |
+| "No assurance" on each page or disclaimer; known departures or omitted disclosures (preparation) | ☐ Yes ☐ No ☐ N/A |
+| Accountant or firm signature | ☐ Yes ☐ No |
 | Client signature | ☐ Yes ☐ No |
+| Fees/billing terms (recommended) | ☐ Yes ☐ No |
 
 ---
 
@@ -73,6 +78,9 @@
 | **Form and presentation appropriate** | ☐ | | ☐ |
 | **Framework properly applied** | ☐ | | ☐ |
 | **Departures identified and addressed** | ☐ | | ☐ |
+| **Withdrawal considered if information not provided or departures neither corrected nor disclosed** | ☐ | | ☐ |
+
+**Preparation only:** ☐ "No assurance is provided" on every page, or disclaimer issued ☐ Omitted disclosures and known departures disclosed in the statements ☐ Special purpose framework described
 
 ### 3.2 Review Procedures (In Addition)
 
@@ -84,13 +92,18 @@
 | **Inquiries of management made** | ☐ | | ☐ |
 | **Inquiry responses documented** | ☐ | | ☐ |
 | **Follow-up on unexpected items** | ☐ | | ☐ |
+| **Financial statements reconciled to accounting records** | ☐ | | ☐ |
+| **Uncorrected misstatements accumulated and evaluated against materiality** | ☐ | | ☐ |
+| **Sufficient appropriate review evidence obtained (if not, withdraw)** | ☐ | | ☐ |
 | **Overall evaluation performed** | ☐ | | ☐ |
 
 ---
 
 ## Part 4: Special Considerations
 
-### 4.1 Required Evaluations
+### 4.1 Evaluations
+
+Reviews: each of these is covered by the required inquiries or other procedures. Compilations: record only matters that came to your attention.
 
 | Item | Evaluated | Issue? | Resolution | W/P Ref |
 |------|-----------|--------|------------|---------|
@@ -162,23 +175,31 @@
 
 | Item | Status |
 |------|--------|
-| **Representation letter required** | ☐ Yes (Review) ☐ Recommended (Compilation) |
+| **Representation letter required** | ☐ Yes (Review) ☐ Optional (Compilation) |
 | **Letter prepared** | ☐ Yes ☐ No |
 | **Letter signed by appropriate parties** | ☐ Yes ☐ No |
 | **Letter dated same as report date** | ☐ Yes ☐ No |
+| **Letter covers all periods in the report** | ☐ Yes ☐ No |
 | **All required representations included** | ☐ Yes ☐ No |
+| **If not provided or not reliable (review): withdrew** | ☐ Yes ☐ N/A |
 
 ### 6.2 Required Representations Verified
 
 | Representation | Included |
 |----------------|----------|
-| Responsibility for financial statements | ☐ Yes |
-| Fair presentation/appropriate framework | ☐ Yes |
-| Completeness of information provided | ☐ Yes |
-| Related party disclosure | ☐ Yes |
+| Fulfilled responsibility for preparation and fair presentation | ☐ Yes |
+| Responsibility for internal control, including to prevent and detect fraud | ☐ Yes |
+| All transactions recorded and reflected | ☐ Yes |
+| All relevant information and access provided | ☐ Yes |
+| Responded fully and truthfully to all inquiries | ☐ Yes |
+| Related parties disclosed, accounted for, and disclosed in statements | ☐ Yes |
+| Known or suspected fraud, and allegations of fraud | ☐ Yes |
+| Actual or possible noncompliance | ☐ Yes |
+| Information relevant to going concern assumption | ☐ Yes |
 | Subsequent events | ☐ Yes |
-| Fraud/noncompliance | ☐ Yes |
-| Uncorrected misstatements (if any) | ☐ Yes ☐ N/A |
+| Uncorrected misstatements believed immaterial, summary attached | ☐ Yes (state "none" if none) |
+| Litigation and claims | ☐ Yes |
+| Significant assumptions in estimates reasonable | ☐ Yes |
 
 ---
 
@@ -188,20 +209,24 @@
 
 | Report Element | Included | Correct |
 |----------------|----------|---------|
-| **Title** | ☐ | ☐ |
-| - Includes "Independent" (if independent) | ☐ | ☐ |
-| **Addressee** | ☐ | ☐ |
+| **Title** (required for review; optional for compilation) | ☐ | ☐ |
+| - Includes "Independent" (required for review; never if not independent) | ☐ | ☐ |
+| **Addressee** (required for review; optional for compilation) | ☐ | ☐ |
 | **Identification of F/S compiled/reviewed** | ☐ | ☐ |
 | **Date of F/S identified** | ☐ | ☐ |
-| **Management responsibility paragraph** | ☐ | ☐ |
-| **Accountant responsibility paragraph** | ☐ | ☐ |
+| **Management responsibility** (headed section in a review; opening sentence in a compilation) | ☐ | ☐ |
+| **Accountant responsibility** (headed section in a review; part of the standard paragraph in a compilation) | ☐ | ☐ |
+| **Review: nature of a review and "substantially less in scope than an audit"** | ☐ ☐ N/A | ☐ |
+| **Review: accountant required to be independent** | ☐ ☐ N/A | ☐ |
 | **Framework identified** | ☐ | ☐ |
 | **Appropriate conclusion/statement** | ☐ | ☐ |
 | **Required modifications (if any)** | ☐ | ☐ |
 | - Independence disclosure | ☐ ☐ N/A | ☐ |
 | - Disclosures omitted language | ☐ ☐ N/A | ☐ |
 | - Departure disclosure | ☐ ☐ N/A | ☐ |
-| - Emphasis of matter | ☐ ☐ N/A | ☐ |
+| - Special purpose framework paragraph | ☐ ☐ N/A | ☐ |
+| - Going concern section (review) | ☐ ☐ N/A | ☐ |
+| - Emphasis of matter (management told in advance) | ☐ ☐ N/A | ☐ |
 | **Signature** | ☐ | ☐ |
 | **City and state** | ☐ | ☐ |
 | **Report date** | ☐ | ☐ |
@@ -214,9 +239,12 @@
 | Substantially all disclosures omitted | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
 | Cash flows omitted | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
 | Known departure from framework | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
-| Scope limitation (review) | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
+| Substantial doubt remains: separate going concern section (review) | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
 | Emphasis of matter | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
 | Other matter | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
+| Supplementary information | ☐ Yes ☐ No | ☐ Yes ☐ N/A |
+
+**Scope limitation (review):** there is no report modification for this. If sufficient appropriate review evidence cannot be obtained, withdraw and do not issue a report. ☐ None ☐ Withdrew
 
 ---
 
@@ -284,6 +312,8 @@
 ```
 I have reviewed this engagement and the related workpapers.
 The engagement was performed in accordance with SSARS.
+Relevant ethical requirements, including independence where it
+applies, have been fulfilled (determined before dating the report).
 The report is appropriate for the circumstances.
 
 ☐ Approved for issuance
@@ -300,7 +330,7 @@ Engagement Partner: ___________________ Date: _______________
 | Item | Status |
 |------|--------|
 | **Report date** | |
-| **Assembly deadline (60 days from report)** | |
+| **Assembly deadline** (firm policy; SQMS No. 1 guidance is ordinarily within 60 days of the report date) | |
 | **Date file assembled** | |
 | **Assembled by** | |
 
@@ -320,7 +350,7 @@ Engagement Partner: ___________________ Date: _______________
 
 | Item | Details |
 |------|---------|
-| **Retention period** | 5 years minimum (or per firm policy) |
+| **Retention period** | Per firm policy, state board rules, and law: ______ (five years is a common firm policy, not a SSARS rule) |
 | **Destruction date (earliest)** | |
 | **Storage location** | |
 | **Electronic backup** | ☐ Yes ☐ No |

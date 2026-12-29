@@ -22,8 +22,10 @@
 | Engagement Type | Independence Required? | If Not Independent |
 |-----------------|----------------------|-------------------|
 | **Preparation (AR-C 70)** | No | No disclosure required |
-| **Compilation (AR-C 80)** | No | Must disclose in report |
-| **Review (AR-C 90)** | **YES** | Cannot issue report |
+| **Compilation (AR-C 80)** | No, but must be determined | Must disclose in report |
+| **Review (AR-C 90)** | **YES** | Withdraw; cannot issue report |
+
+This form summarizes the AICPA Code of Professional Conduct ("ET") for common situations. It is not a substitute for the Code. State board, GAO, SEC, or other rules may be stricter.
 
 ---
 
@@ -38,9 +40,11 @@ Per AICPA Code, "covered members" whose independence must be evaluated include:
 | Engagement partner | | | ☐ Yes |
 | Engagement manager | | | ☐ Yes |
 | Other engagement team | | | ☐ Yes |
-| Partner in office | | | ☐ Yes |
-| Partner/manager who provides nonattest services | | | ☐ Yes |
-| Firm | | | ☐ Yes |
+| Individual in a position to influence the engagement | | | ☐ Yes |
+| Partner in the office where the lead partner practices | | | ☐ Yes |
+| Partner or manager who provides **more than 10 hours** of nonattest services to the client | | | ☐ Yes |
+| Firm, including its employee benefit plans | | | ☐ Yes |
+| Entity controlled by any of the above | | | ☐ Yes |
 
 ### 1.2 Immediate Family of Covered Members
 
@@ -57,7 +61,7 @@ Per AICPA Code, "covered members" whose independence must be evaluated include:
 
 ### 2.1 Direct Financial Interests
 
-**Any direct financial interest in the client impairs independence.**
+**Any direct financial interest in the client held by a covered member (or the covered member's immediate family) impairs independence, regardless of amount.**
 
 | Person | Type of Interest | Amount | Independence Status |
 |--------|-----------------|--------|-------------------|
@@ -77,17 +81,20 @@ Per AICPA Code, "covered members" whose independence must be evaluated include:
 | | | ☐ Material ☐ Immaterial | ☐ Impaired ☐ Not Impaired |
 | | | ☐ Material ☐ Immaterial | ☐ Impaired ☐ Not Impaired |
 
-**Diversified Mutual Fund Exception:**
+**Mutual Funds (ET 1.240):**
 ```
-☐ Indirect interest is through diversified mutual fund
-☐ No control over investment decisions
-☐ Not material to net worth
-Result: Independence NOT impaired
+☐ Client is the fund itself: owning its shares is a DIRECT interest
+☐ Client is one of the fund's underlying investments: generally an
+  INDIRECT interest
+  ☐ Fund is diversified and holding is small: ordinarily immaterial
+  ☐ Fund is not diversified, or holding is large: compute the
+    interest in the client and compare with net worth
 ```
 
 ```
 ☐ No material indirect financial interests identified
-☐ Material indirect interests identified - evaluate further
+☐ Material indirect interests held by a covered member -
+  INDEPENDENCE IMPAIRED
 ```
 
 ---
@@ -104,7 +111,7 @@ Result: Independence NOT impaired
 | Passbook loan | ☐ Yes ☐ No | | ☐ Yes ☐ No |
 | Other borrowing | ☐ Yes ☐ No | | ☐ Yes ☐ No |
 
-**Note:** Certain grandfathered loans are permitted if obtained under normal terms.
+**Note:** A loan between a covered member and the client (or its officers, directors, or 10%-or-more owners) generally impairs independence. The exceptions are mostly for loans from clients that are **lending institutions**, made under normal lending terms and kept current. Read ET 1.260 before checking "Permitted."
 
 ```
 ☐ No prohibited loan relationships
@@ -137,13 +144,17 @@ Result: Independence NOT impaired
 
 **Evaluation:**
 ```
-☐ Fees current or immaterial - no impairment
-☐ Fees > 1 year old for prior engagement - evaluate as loan
-☐ Significant unpaid fees - self-interest threat exists
+☐ Fees current or clearly insignificant - threat at acceptable level
+☐ Unpaid fees are significant or long overdue - self-interest,
+  undue influence, or advocacy threat may exist
+  Considered: amount, age, payment history, agreed payment plan,
+  client's ability to pay
 
 If threat exists, safeguards applied:
 _______________________________________________
 ```
+
+The AICPA replaced its former "over one year past due" bright line with this threats-and-safeguards approach (ET 1.230.010, [revised 2022](https://www.aicpa-cima.com/news/download/unpaid-fees-revised-ethics-interpretation)). It covers billed and unbilled fees and notes receivable for past services. Your state board may still use a fixed period.
 
 ---
 
@@ -175,7 +186,10 @@ _______________________________________________
 **Evaluation:**
 ```
 ☐ No former client personnel on engagement team
-☐ Former client personnel involved - safeguards:
+☐ Former client officer, director, employee, or similar associated with
+  client during the period covered by the statements - do NOT assign to
+  the engagement or allow to influence it
+☐ Other former client personnel involved - safeguards:
   - Not reviewing own prior work
   - Other safeguards: ________________________________
 ```
@@ -199,6 +213,8 @@ _______________________________________________
 
 ### 5.1 Close Relatives at Client
 
+**Immediate family** (spouse, spousal equivalent, dependent): employment in a **key position** at the client generally impairs independence.
+
 **Close relatives:** Parent, sibling, nondependent child
 
 | Covered Member | Close Relative | Position at Client | Key Position? |
@@ -209,10 +225,12 @@ _______________________________________________
 **Key positions include:** CEO, CFO, Controller, CAO, Treasurer, or equivalent
 
 ```
-☐ No close relatives in key positions
-☐ Close relative in key position - EVALUATE THREAT:
-  Threat level: ☐ Clearly insignificant ☐ Significant
-  If significant, safeguards: _________________________
+☐ No immediate family or close relatives in key positions
+☐ Immediate family member in key position - INDEPENDENCE IMPAIRED
+☐ Close relative of an engagement team member in key position -
+  generally IMPAIRED (ET 1.270)
+☐ Close relative of another covered member - apply ET 1.270:
+  Conclusion and basis: _________________________
 ```
 
 ### 5.2 Other Relationships
@@ -243,17 +261,20 @@ _______________________________________________
 | HR/recruiting | ☐ Yes ☐ No | | |
 | Other: | ☐ Yes ☐ No | | |
 
+Bookkeeping and preparing financial statements do **not** automatically impair independence when the requirements below are met. Some services (for example, authorizing transactions, having custody of client assets, or valuations with significant subjectivity that are material to the statements) can impair it regardless. Check the specific interpretation in ET 1.295.
+
 ### 6.2 Management Participation Evaluation
 
-For nonattest services provided, evaluate:
+For nonattest services provided, evaluate (ET 1.295.040):
 
 | Requirement | Met? | Evidence |
 |-------------|------|----------|
-| Client designated competent person to oversee | ☐ Yes ☐ No | |
+| Client designated an individual with suitable skill, knowledge, or experience to oversee | ☐ Yes ☐ No | |
 | Client made management decisions | ☐ Yes ☐ No | |
 | Client evaluated adequacy of services | ☐ Yes ☐ No | |
 | Client accepted responsibility for results | ☐ Yes ☐ No | |
 | Firm did not perform management functions | ☐ Yes ☐ No | |
+| Written understanding: objectives, services, client's acceptance of responsibilities, firm's responsibilities, limitations (ET 1.295.050) | ☐ Yes ☐ No | |
 
 ```
 ☐ All requirements met - independence not impaired by nonattest services
@@ -274,6 +295,8 @@ For nonattest services provided, evaluate:
 | **Advocacy** | ☐ Yes ☐ No | | ☐ Low ☐ Medium ☐ High |
 | **Familiarity** | ☐ Yes ☐ No | | ☐ Low ☐ Medium ☐ High |
 | **Undue Influence** | ☐ Yes ☐ No | | ☐ Low ☐ Medium ☐ High |
+| **Management Participation** | ☐ Yes ☐ No | | ☐ Low ☐ Medium ☐ High |
+| **Adverse Interest** | ☐ Yes ☐ No | | ☐ Low ☐ Medium ☐ High |
 
 ### 7.2 Safeguards Applied
 
@@ -284,6 +307,8 @@ For each threat identified as more than clearly insignificant:
 | | | ☐ Yes ☐ No |
 | | | ☐ Yes ☐ No |
 | | | ☐ Yes ☐ No |
+
+Safeguards cannot cure a relationship the Code prohibits outright, such as a covered member's direct financial interest.
 
 **Common Safeguards:**
 - Engagement quality review
@@ -314,7 +339,9 @@ For each threat identified as more than clearly insignificant:
   Report will include: "I am (We are) not independent with
   respect to [Client Name]."
 
-  Note: Cannot state reason for lack of independence in report.
+  Note: Stating the reason in the report is OPTIONAL. If any reason
+  is given, ALL reasons must be given.
+  ☐ No reason given  ☐ All reasons described
 ```
 
 **For Review Engagements:**
@@ -330,11 +357,12 @@ For each threat identified as more than clearly insignificant:
 
   CANNOT ISSUE REVIEW REPORT.
 
-  Options:
-  ☐ Step down to compilation with independence disclosure
-  ☐ Decline/withdraw from engagement
-  ☐ Resolve independence impairment and reassess
+  ☐ Decline, or withdraw from the review if already accepted
+  ☐ If the client wants it: compilation under a new engagement
+    letter, with independence disclosure in the report
 ```
+
+Selling an investment or ending a service now does not by itself cure an impairment that existed during the period covered by the statements or the engagement. Consult before concluding that it does.
 
 ### 8.2 Documentation of Conclusion
 
@@ -400,4 +428,4 @@ For continuing engagements, confirm independence is evaluated at least annually:
 
 ---
 
-*This workpaper should be completed at engagement acceptance and updated for any changes. Independence must be maintained throughout the engagement period.*
+*This workpaper should be completed at engagement acceptance and updated for any changes. For reviews, independence must be maintained during the period of the professional engagement and the period covered by the financial statements. Before dating the report, the engagement partner determines that independence and other relevant ethical requirements have been fulfilled.*

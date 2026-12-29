@@ -13,7 +13,7 @@ Real estate entities present unique challenges for SSARS engagements due to dive
 | **Property management companies** | Fee-based, trust accounts, tenant relations |
 | **Landlords/property owners** | Rental income, depreciation, capital improvements |
 | **Real estate developers** | Construction, lot sales, profit recognition timing |
-| **REITs** | SEC reporting, distribution requirements |
+| **REITs** | Distribution requirements; SEC-registered REITs need an audit under PCAOB standards, not a SSARS engagement |
 | **Real estate brokers** | Commission income, agency relationships |
 | **Homebuilders** | Spec and custom homes, lot development |
 | **Commercial property investors** | NNN leases, CAM charges, tenant improvements |
@@ -33,9 +33,11 @@ Real estate entities present unique challenges for SSARS engagements due to dive
 │                                                              │
 │  Is property held for:                                       │
 │                                                              │
-│  SALE IN ORDINARY COURSE → INVENTORY                        │
+│  SALE IN ORDINARY COURSE → REAL ESTATE INVENTORY            │
 │  • Developers, homebuilders, flippers                        │
-│  • Carried at lower of cost or NRV                          │
+│  • In development: cost, tested for impairment (ASC 360)     │
+│  • Completed: lower of carrying amount or fair value less    │
+│    cost to sell                                              │
 │  • No depreciation                                           │
 │                                                              │
 │  RENTAL INCOME → FIXED ASSETS                               │
@@ -44,7 +46,9 @@ Real estate entities present unique challenges for SSARS engagements due to dive
 │  • Test for impairment                                       │
 │                                                              │
 │  HELD FOR SALE (ASC 360) → SPECIAL PRESENTATION             │
-│  • Decision to sell made, actively marketed                  │
+│  • ALL held-for-sale criteria met (approved plan, actively   │
+│    marketed, sale probable, generally within one year)       │
+│  • Lower of carrying amount or fair value less cost to sell  │
 │  • Cease depreciation                                        │
 │  • Report separately                                         │
 │                                                              │
@@ -59,19 +63,23 @@ Real estate entities present unique challenges for SSARS engagements due to dive
 |-----------|------------|
 | **Base rent** | Straight-line over lease term |
 | **Percentage rent** | When breakpoint achieved |
-| **CAM charges** | As services provided |
-| **Lease termination fees** | When termination occurs |
-| **Tenant improvements** | Lease incentive - amortize |
+| **CAM charges** | As services provided. A lessor may elect to combine CAM with rent as one component if the timing matches and the lease is an operating lease. Costs the tenant pays directly to third parties are left out |
+| **Lease termination fees** | If the tenant leaves now, on termination; if the tenant stays for a time, treat as a modification and spread over the remaining term |
+| **Tenant improvement allowances** | Lease incentive - reduces rental revenue over the lease term |
+
+**Collectibility:** operating lease receivables are outside ASC 326 (CECL). Under ASC 842-30, if collection of substantially all payments is not probable, limit revenue to cash received.
 
 #### ASC 842 - Lessor Accounting
 
 | Lease Type | Classification Criteria |
 |------------|------------------------|
 | **Operating lease** | Default - most common for landlords |
-| **Sales-type lease** | Transfer of ownership, purchase option likely |
-| **Direct financing lease** | Meets criteria but no selling profit |
+| **Sales-type lease** | Any one of five tests: ownership transfers; purchase option reasonably certain; term is the major part of remaining life; present value is substantially all of fair value; asset is specialized |
+| **Direct financing lease** | Fails the five tests, but payments *plus a third-party residual guarantee* are substantially all of fair value, and collection is probable |
 
-#### Property Sales Revenue (ASC 606)
+#### Property Sales (ASC 606 or ASC 610-20)
+
+Use ASC 606 when the buyer is a customer (developer or homebuilder selling lots or homes). Use ASC 610-20 when a landlord or investor sells a rental property: report a net gain or loss, not revenue. Both use the same contract and control tests.
 
 Sale revenue recognized when:
 1. Contract exists
@@ -80,7 +88,7 @@ Sale revenue recognized when:
 
 **Key considerations:**
 - Seller financing arrangements
-- Repurchase options
+- Repurchase options (a seller's right or duty to buy back usually prevents sale accounting)
 - Continuing involvement
 
 ### 3. Lease Accounting (Tenant/Lessee - ASC 842)
@@ -112,7 +120,7 @@ INTEREST CAPITALIZATION:
 
 Qualifying assets:
 • Assets constructed for own use
-• Assets developed for sale
+• Discrete projects developed for sale or lease
 
 Capitalize interest during:
 • Active development/construction period
@@ -120,7 +128,8 @@ Capitalize interest during:
 
 Stop capitalizing when:
 • Asset is substantially complete
-• Development activities are suspended
+• Development activities are intentionally suspended (brief
+  interruptions do not stop capitalization)
 ```
 
 ---
@@ -144,7 +153,7 @@ ASSETS:
   Real estate held for sale
   Real estate under development
   Investment in joint ventures
-  Security deposits held (offset liability)
+  Restricted cash - tenant security deposits held
 
 LIABILITIES:
   Accounts payable
@@ -215,7 +224,7 @@ Net income
 | **Loan-to-value** | Debt ÷ Property value | Leverage level |
 | **Cap rate** | NOI ÷ Property value | Investment return measure |
 | **Expense ratio** | Operating expenses ÷ Revenue | Cost management |
-| **Breakeven occupancy** | Break-even ÷ Potential rent | Minimum occupancy needed |
+| **Breakeven occupancy** | (Operating expenses + Debt service) ÷ Potential gross income | Minimum occupancy needed |
 
 #### Development Project Analysis
 
@@ -230,7 +239,8 @@ Net income
 ### Inquiry Areas for Real Estate
 
 ```
-Required Real Estate-Specific Inquiries:
+Suggested Real Estate-Specific Inquiries (in addition to those
+AR-C 90 requires):
 
 [ ] Occupancy trends and significant tenant changes
 [ ] Lease renewals, expirations, defaults
@@ -272,7 +282,7 @@ Required Real Estate-Specific Inquiries:
 
 | Departure | Issue |
 |-----------|-------|
-| **Cash basis rent revenue** | Should be straight-line |
+| **Cash basis rent revenue** | Should be straight-line for operating leases. (Income tax basis statements are a common alternative, but must be labeled as a special purpose framework) |
 | **No depreciation** | Required for investment property |
 | **Improper interest capitalization** | During development |
 | **Missing lease disclosures** | Both lessor and lessee |
@@ -294,7 +304,9 @@ Real estate commonly involves related party transactions:
 | Leases to related entities | Disclose terms |
 | Loans from/to related parties | Disclose terms and balances |
 | Development services by affiliate | Disclose relationship and amounts |
-| Property transfers between entities | Fair value considerations |
+| Property transfers between entities under common control | Usually recorded at the transferor's carrying amount, not fair value; difference goes to equity |
+| Leases between entities under common control | ASU 2023-01: private companies may elect to use the written terms; improvements are amortized over their useful life to the common control group |
+| Possible variable interest entities | A private company may elect not to apply VIE guidance to common control entities if it meets the ASU 2018-17 criteria (all or nothing) |
 
 ### Property Valuation/Impairment
 
@@ -333,21 +345,23 @@ Step 2: Measurement
 ### Like-Kind Exchanges (1031)
 
 While primarily a tax concept, understand:
-- Book vs. tax basis differences
-- Deferred gain tracking
+- Since 2018, only real property qualifies ([IRC 1031](https://www.law.cornell.edu/uscode/text/26/1031))
+- Deferral is for tax only. For GAAP, gain or loss is generally recognized under ASC 610-20, so book and tax basis differ (and a taxable entity has deferred tax)
 - Property identification rules
 - Qualified intermediary requirements
 
 ---
 
-## Common Peer Review Deficiencies - Real Estate
+## Issues to Watch For in Peer Review - Real Estate
+
+These are practice observations, not a published AICPA list or ranking.
 
 | Deficiency | Prevention |
 |------------|------------|
 | Rental revenue not straight-lined | Apply ASC 842 lessor guidance |
 | Related party transactions not disclosed | Inquire specifically about all relationships |
 | Missing lease disclosures | Include lessor and lessee disclosures |
-| Impairment indicators ignored | Evaluate indicators at each period |
+| Impairment indicators ignored | Confirm management considered indicators each period |
 | Interest capitalization errors | Calculate properly during development |
 | Debt disclosures incomplete | Include terms, maturities, covenants |
 | Property classification errors | Determine intent and use |
@@ -366,8 +380,8 @@ While primarily a tax concept, understand:
 [ ] Related party identification
 [ ] Debt terms and covenant compliance
 [ ] Development project status (if applicable)
-[ ] Impairment indicators evaluated
-[ ] Property classification verified
+[ ] Known impairment indicators noted and raised with management
+[ ] Property classification considered
 ```
 
 ### Review Documentation
@@ -428,7 +442,7 @@ Real Estate-Specific Representations:
 2. **Straight-line rent is required** - Not cash basis for operating leases
 3. **Related party transactions are everywhere** - Inquire and disclose
 4. **Impairment must be considered** - Evaluate indicators each period
-5. **ASC 842 affects both lessor and lessee** - New lease accounting applies
+5. **ASC 842 affects both lessor and lessee** - In effect for private companies since fiscal years beginning after December 15, 2021
 6. **Interest capitalization during development** - Know when to start/stop
 7. **Disclosure requirements are extensive** - Properties, leases, debt, related parties
 
@@ -436,7 +450,7 @@ Real Estate-Specific Representations:
 
 ## Resources
 
-- AICPA Audit and Accounting Guide: Real Estate
+- ASC 610-20 - Gains and Losses from the Derecognition of Nonfinancial Assets
 - ASC 360 - Property, Plant, and Equipment
 - ASC 842 - Leases
 - ASC 970 - Real Estate (specific guidance)

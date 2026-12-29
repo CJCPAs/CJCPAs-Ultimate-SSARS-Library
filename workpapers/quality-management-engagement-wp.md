@@ -1,9 +1,9 @@
 # Quality Management - Engagement Level Workpaper
 
 ## Purpose
-This workpaper documents compliance with SSARS No. 26 quality management requirements at the engagement level. It should be completed by the engagement partner for each SSARS engagement.
+This workpaper shows one way to document engagement-level quality management under AR-C 60 as amended by SSARS No. 26. The standards do not prescribe this form. SSARS No. 26 applies to engagements for periods **beginning** on or after December 15, 2025, so the calendar-year 2026 example below is the first full-year engagement it covers.
 
-**Reference:** SSARS No. 26, SQMS No. 1
+**Reference:** SSARS No. 26, SQMS No. 1. Entity, people, and facts are fictional.
 
 ---
 
@@ -13,8 +13,8 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 |-------|-------------|
 | **Client Name** | ABC Manufacturing, LLC |
 | **Engagement Type** | ☐ Preparation  ☑ Compilation  ☐ Review |
-| **Period End Date** | December 31, 2025 |
-| **Report Date** | March 15, 2026 |
+| **Period End Date** | December 31, 2026 |
+| **Report Date** | March 15, 2027 |
 | **Engagement Partner** | Jane Smith, CPA |
 | **Engagement Manager** | John Doe, CPA |
 | **Staff Assigned** | Sarah Johnson, Staff Accountant |
@@ -52,15 +52,16 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 **Conclusion:** Team is appropriately staffed and competent.
 
-### A.3 Independence (Compilations with Reports and Reviews Only)
+### A.3 Independence (Compilations and Reviews)
 
 | Question | Response |
 |----------|----------|
-| Is independence required for this engagement? | ☑ Yes ☐ No |
+| Is independence required for this engagement? | ☐ Yes ☑ No - compilation: must be determined, and any lack disclosed. (Review: Yes) |
 | Has independence evaluation been completed? | ☑ Yes ☐ No |
 | Were any threats identified? | ☐ Yes ☑ No |
 | If yes, were safeguards applied? | ☐ Yes ☐ No ☐ N/A |
 | Is firm independent? | ☑ Yes ☐ No |
+| If not independent (compilation), is it disclosed in the final paragraph of the report? | ☐ Yes ☐ No ☑ N/A |
 
 **Reference to independence workpaper:** I-1
 
@@ -70,7 +71,7 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 ### B.1 Direction Provided to Team
 
-**Date direction provided:** February 15, 2026
+**Date direction provided:** February 15, 2027
 
 **Topics covered in planning/direction meeting:**
 
@@ -101,7 +102,7 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 | Final review before report | Once | Partner |
 
 **Specific supervision considerations for this engagement:**
-- Staff is preparing first manufacturing compilation independently
+- Staff has no prior manufacturing experience and is preparing her first manufacturing compilation
 - Manager to review inventory roll-forward in detail
 - Partner consultation required for any revenue recognition questions
 
@@ -123,9 +124,9 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 | Date | Activity | Issue/Topic | Resolution | By |
 |------|----------|-------------|------------|-----|
-| 2/18/2026 | Check-in | Staff question on depreciation method | Confirmed straight-line per client policy | JD |
-| 2/25/2026 | Review | Inventory count variance noted | Client provided reconciliation, resolved | JD |
-| 3/5/2026 | Consultation | Related party transaction identified | Disclosed in Note X per partner direction | JS |
+| 2/18/2027 | Check-in | Staff question on depreciation method | Confirmed straight-line per client policy | JD |
+| 2/25/2027 | Review | Inventory count variance noted | Client provided reconciliation, resolved | JD |
+| 3/5/2027 | Consultation | Related party transaction identified | Disclosed in Note X per partner direction | JS |
 
 ### C.2 Issues Identified and Resolution
 
@@ -134,7 +135,7 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 - **Impact:** Potential disclosure requirement
 - **Resolution:** Added Note X for related party disclosure
 - **Consulted with:** Partner (Jane Smith)
-- **Date resolved:** March 5, 2026
+- **Date resolved:** March 5, 2027
 
 **Issue 2:**
 - **Description:** None
@@ -145,7 +146,7 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 | Date | Matter | Consulted With | Conclusion |
 |------|--------|---------------|------------|
-| 3/5/2026 | Related party disclosure wording | J. Smith (Partner) | Use standard related party note template with specific transaction details |
+| 3/5/2027 | Related party disclosure wording | J. Smith (Partner) | Use standard related party note template with specific transaction details |
 
 **Were all consultations with appropriate personnel?** ☑ Yes ☐ No
 
@@ -157,14 +158,14 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 ### D.1 Engagement Partner Review
 
-**Date of partner review:** March 12, 2026
+**Date of partner review:** March 12, 2027
 
 | Review Area | Completed | Comments |
 |-------------|-----------|----------|
-| Engagement letter appropriate and signed | ☑ | Signed 1/15/2026 |
-| Independence confirmed (if required) | ☑ | Per workpaper I-1 |
+| Engagement letter appropriate and signed | ☑ | Signed 1/15/2027 |
+| **Before dating the report:** relevant ethical requirements, including independence, determined to be fulfilled | ☑ | Per workpaper I-1 |
 | Procedures performed per AR-C requirements | ☑ | All required procedures documented |
-| Financial statements read for obvious errors | ☑ | No errors identified |
+| Financial statements read for obvious errors | ☑ | None remaining after review notes cleared |
 | Disclosures appropriate and complete | ☑ | Related party added |
 | Report appropriate for circumstances | ☑ | Standard compilation report |
 | Documentation complete and organized | ☑ | Workpapers complete |
@@ -172,11 +173,11 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 ### D.2 Review Notes Clearance
 
-| Note # | Description | Prepared By | Cleared By | Date Cleared |
+| Note # | Description | Raised By | Cleared By | Date Cleared |
 |--------|-------------|-------------|------------|--------------|
-| 1 | Tie depreciation schedule to fixed assets | JD | SJ | 3/10/2026 |
-| 2 | Update cash footnote for line of credit | JD | SJ | 3/10/2026 |
-| 3 | Verify related party note wording | JS | JD | 3/11/2026 |
+| 1 | Tie depreciation schedule to fixed assets | JD | SJ | 3/10/2027 |
+| 2 | Update cash footnote for line of credit | JD | SJ | 3/10/2027 |
+| 3 | Verify related party note wording | JS | JD | 3/11/2027 |
 
 ### D.3 Significant Judgments Evaluation
 
@@ -192,7 +193,7 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 
 | Question | Response |
 |----------|----------|
-| Is EQR required per firm policy? | ☐ Yes ☑ No |
+| Is EQR required by law or regulation, or per firm policy? | ☐ Yes ☑ No |
 | If yes, has EQR been completed? | ☐ Yes ☐ No ☐ N/A |
 | EQR reviewer name | N/A |
 | Date EQR completed | N/A |
@@ -239,7 +240,8 @@ This workpaper documents compliance with SSARS No. 26 quality management require
 I have reviewed the engagement and confirm that:
 
 - [ ] The engagement was performed in accordance with SSARS
-- [ ] Quality management requirements were met
+- [ ] I have taken overall responsibility for managing and achieving quality on this engagement
+- [ ] Relevant ethical requirements were fulfilled, as determined before the report was dated
 - [ ] Documentation is complete and supports conclusions
 - [ ] The report is appropriate for issuance
 
@@ -247,7 +249,7 @@ I have reviewed the engagement and confirm that:
 
 **Signature:** ________________________________
 
-**Date:** March 15, 2026
+**Date:** March 15, 2027
 
 ---
 
@@ -264,15 +266,16 @@ I have supervised the engagement and confirm that:
 
 **Signature:** ________________________________
 
-**Date:** March 12, 2026
+**Date:** March 12, 2027
 
 ---
 
 ## References
 
-- SSARS No. 26: Quality Management for SSARS Engagements
+- SSARS No. 26: Quality Management for an Engagement Conducted in Accordance With SSARSs
 - SQMS No. 1: A Firm's System of Quality Management
 - SQMS No. 2: Engagement Quality Reviews
+- SQMS No. 3: Amendments to SQMS Nos. 1 and 2
 - Firm Quality Management Manual, Section [X]
 
 ---

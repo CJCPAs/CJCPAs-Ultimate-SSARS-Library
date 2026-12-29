@@ -2,7 +2,7 @@
 
 ## Overview
 
-Analytical procedures are **REQUIRED** for review engagements under AR-C 90. This checklist provides a comprehensive framework for performing and documenting analytical procedures.
+Analytical procedures are **REQUIRED** for review engagements under AR-C 90. Use this checklist to perform and document them. Together with inquiries, they must address all material items in the financial statements, including disclosures, and areas where the accountant believes material misstatement is more likely.
 
 ---
 
@@ -22,6 +22,7 @@ Analytical procedures are **REQUIRED** for review engagements under AR-C 90. Thi
 
 Before performing analytical procedures, obtain an understanding of:
 
+- [ ] **Materiality** - Determined for the financial statements as a whole (required by AR-C 90; see [Materiality in SSARS](../advanced-topics/materiality-guidance.md))
 - [ ] **Industry factors** - Economic conditions, regulatory environment
 - [ ] **Entity operations** - Nature of business, products/services
 - [ ] **Accounting policies** - Significant policies, recent changes
@@ -53,7 +54,7 @@ Before performing analytical procedures, obtain an understanding of:
 - [ ] Analyze aging trends
 - [ ] Consider collectibility
 - [ ] Compare to revenue trends
-- [ ] Evaluate allowance for doubtful accounts
+- [ ] Evaluate allowance for credit losses (ASC 326), and whether the entity elected the ASU 2025-05 expedient for current receivables and contract assets
 
 | Ratio | Current Period | Prior Period | Industry | Notes |
 |-------|---------------|--------------|----------|-------|
@@ -362,7 +363,8 @@ Effective Tax Rate: Tax Expense / Pre-tax Income = ________%
 
 ### Threshold for Investigation
 
-Define the threshold for investigating differences:
+Define the threshold for investigating differences (set it before you see the results, at or below materiality):
+- Materiality for the statements as a whole: $_______
 - Percentage variance: _______%
 - Dollar amount variance: $_______
 - Professional judgment considerations: _____________________
@@ -416,9 +418,11 @@ For each significant difference investigated:
 Based on the analytical procedures performed:
 
 - [ ] No material modifications identified
-- [ ] Modifications identified and satisfactorily explained
-- [ ] Modifications identified requiring report modification
+- [ ] Differences identified and satisfactorily explained
+- [ ] Misstatement or departure identified and corrected by management
+- [ ] Uncorrected material departure: qualified or adverse conclusion
 - [ ] Additional procedures needed
+- [ ] Sufficient review evidence cannot be obtained: withdraw, no review report
 
 **Overall Assessment:** _________________________________________
 

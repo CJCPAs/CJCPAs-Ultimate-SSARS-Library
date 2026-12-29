@@ -4,8 +4,13 @@
 
 Use this report when:
 - There is a material departure from the applicable framework
-- The departure is not pervasive (if pervasive, use adverse conclusion)
+- The departure is not pervasive (if pervasive, use the [adverse conclusion](#adverse-conclusion-material-and-pervasive) below)
+- You have sufficient appropriate review evidence about it (if evidence is missing, the answer is more procedures or withdrawal, not this report)
 - Accountant is independent of the entity (required)
+
+---
+
+> **Compare before you use it.** This template follows the form in common use under AR-C 90. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
 
 ---
 
@@ -24,7 +29,12 @@ I (We) have reviewed the accompanying financial statements of [Company Name], wh
 comprise the [balance sheet / statement of financial position] as of [Month Day,
 Year], and the related statements of income, [changes in stockholders' equity /
 changes in partners' capital / changes in members' equity], and cash flows for the
-[year / period] then ended, and the related notes to the financial statements.
+[year / period] then ended, and the related notes to the financial statements. A
+review includes primarily applying analytical procedures to management's (owners')
+financial data and making inquiries of company management (owners). A review is
+substantially less in scope than an audit, the objective of which is the expression
+of an opinion regarding the financial statements as a whole. Accordingly, I (we) do
+not express such an opinion.
 
 
 Management's Responsibility for the Financial Statements
@@ -57,18 +67,19 @@ requirements related to my (our) review.
 Basis for Qualified Conclusion
 
 As disclosed in Note X to the financial statements, the Company has not
-[describe the departure - e.g., "capitalized lease obligations that should be
-capitalized in accordance with accounting principles generally accepted in the
-United States of America"]. If these [describe what should have been done - e.g.,
-"lease obligations were capitalized"], [describe the effects - e.g., "property
-and equipment would be increased by $XXX,XXX, long-term debt would be increased
-by $XXX,XXX, and net income would be decreased by $XX,XXX"].
+[describe the departure - e.g., "recognized right-of-use assets and lease
+liabilities for its operating leases as required by accounting principles
+generally accepted in the United States of America"]. If [describe what should
+have been done - e.g., "these leases had been recognized"], [describe the effects
+- e.g., "right-of-use assets would be increased by $XXX,XXX, lease liabilities
+would be increased by $XXX,XXX, and stockholders' equity would be decreased by
+$XX,XXX"].
 
-[OR if effects cannot be determined:]
+[OR if management has not determined the effects and they are not known to you:]
 
 As disclosed in Note X to the financial statements, the Company has not
-[describe the departure]. The effects of this departure on the financial
-statements have not been determined.
+[describe the departure]. Management has not determined the effects of this
+departure on the financial statements.
 
 
 Qualified Conclusion
@@ -97,8 +108,12 @@ This paragraph must include:
 1. **Description of the departure** - What rule was violated?
 2. **Reference to disclosure** (if in notes) - Where is it disclosed?
 3. **Effects on financial statements** - Either:
-   - Quantified effects (if determinable)
-   - Statement that effects have not been determined
+   - Quantified effects (if management has determined them, or you know them from your procedures)
+   - Statement that **management** has not determined the effects. You are not required to determine them yourself
+4. **For a narrative disclosure misstatement** - How the disclosure is misstated
+5. **For an omitted disclosure** - The nature of the omitted information, and the information itself when practicable
+
+If the departure is not disclosed in the notes, delete the "As disclosed in Note X" lead-in.
 
 ### Qualified Conclusion Paragraph
 
@@ -114,9 +129,9 @@ Must include:
 |-----------|------------------|
 | **Inventory valuation** | "The Company has stated inventory at amounts that exceed net realizable value..." |
 | **Depreciation** | "The Company has not recorded depreciation on fixed assets..." |
-| **Lease capitalization** | "The Company has not capitalized lease obligations that should be capitalized..." |
-| **Revenue recognition** | "The Company recognizes revenue when cash is received rather than when earned..." |
-| **Bad debt allowance** | "The Company has not provided an allowance for doubtful accounts..." |
+| **Leases (ASC 842)** | "The Company has not recognized right-of-use assets and lease liabilities for its operating leases..." |
+| **Revenue recognition (ASC 606)** | "The Company recognizes revenue when cash is received rather than when control of goods or services transfers to customers..." |
+| **Credit losses (ASC 326)** | "The Company has not recorded an allowance for credit losses on accounts receivable..." |
 
 ---
 
@@ -125,18 +140,22 @@ Must include:
 ### When Effects Are Determinable
 
 ```
-If these lease obligations were capitalized in accordance with accounting
-principles generally accepted in the United States of America, property and
-equipment would be increased by $150,000, long-term debt would be increased
-by $145,000, current maturities of long-term debt would be increased by
-$25,000, and net income would be decreased by $12,000.
+If these leases had been recognized in accordance with accounting principles
+generally accepted in the United States of America, right-of-use assets would
+be increased by $150,000, the current portion of lease liabilities would be
+increased by $25,000, long-term lease liabilities would be increased by
+$130,000, and stockholders' equity would be decreased by $5,000 as of
+December 31, 20XX, and net income for the year then ended would be decreased
+by $1,000.
 ```
 
-### When Effects Cannot Be Determined
+Check that the stated effects balance: here $150,000 of assets = $155,000 of liabilities less $5,000 of equity. Consider income tax effects.
+
+### When Management Has Not Determined the Effects
 
 ```
-The effects of this departure on the financial statements have not been
-determined.
+Management has not determined the effects of this departure on the financial
+statements.
 ```
 
 ---
@@ -146,12 +165,13 @@ determined.
 - [ ] Title: "INDEPENDENT ACCOUNTANT'S REVIEW REPORT"
 - [ ] Appropriate addressee
 - [ ] Financial statements identified
+- [ ] Introductory statements on the nature of a review and "substantially less in scope than an audit"
 - [ ] Management's Responsibility section
 - [ ] Accountant's Responsibility section
 - [ ] Independence statement
 - [ ] **Basis for Qualified Conclusion section**
 - [ ] **Description of departure**
-- [ ] **Effects (quantified or undetermined)**
+- [ ] **Effects (quantified, or stated as not determined by management)**
 - [ ] **Qualified Conclusion section**
 - [ ] **"except for" language**
 - [ ] Signature, city/state, date
@@ -161,9 +181,33 @@ determined.
 ## When NOT to Use Qualified Conclusion
 
 Use **Adverse Conclusion** instead when:
-- The departure is pervasive to the financial statements
-- Multiple significant departures exist
-- The effects are so material that "except for" is not appropriate
+- The effects of the departure are both material **and pervasive** to the financial statements
+- Several departures together have pervasive effects
+
+**Withdraw** instead when you cannot obtain sufficient appropriate review evidence.
+
+## Adverse Conclusion (Material and Pervasive)
+
+Use all of the sections in the template above, but replace the last two:
+
+```
+Basis for Adverse Conclusion
+
+As disclosed in Note X to the financial statements, [describe the departure -
+e.g., "the Company has not consolidated the financial statements of its
+subsidiary, ABC Company. Under accounting principles generally accepted in the
+United States of America, the subsidiary should have been consolidated because
+it is controlled by the Company"]. [Quantify the effects, or: "Management has
+not determined the effects of this departure on the financial statements."]
+
+
+Adverse Conclusion
+
+Based on my (our) review, due to the significance of the matter described in the
+Basis for Adverse Conclusion paragraph, the financial statements are not in
+accordance with accounting principles generally accepted in the United States
+of America.
+```
 
 ---
 

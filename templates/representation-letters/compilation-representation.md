@@ -9,6 +9,8 @@
 - Higher-risk engagements
 - Client history of adjustments or issues
 
+Obtaining this letter does not turn a compilation into a review. You still provide no assurance, and your report does not mention the letter. This is an educational template, not AICPA text.
+
 ---
 
 **[CLIENT LETTERHEAD]**
@@ -45,19 +47,19 @@ We confirm, to the best of our knowledge and belief, as of **[Date of letter]**:
 
 ### Accuracy of Information
 
-7. The financial statements are free of material misstatements, including omissions.
+7. We believe the financial statements are free of material misstatements **[, other than the omission of substantially all disclosures described below] [, other than the following known departures: describe]**.
 
 8. We have disclosed to you all known actual or possible litigation and claims whose effects should be considered when preparing the financial statements.
 
-9. We have no knowledge of any fraud or suspected fraud affecting the entity involving management or employees.
+9. **[We have no knowledge of any / We have disclosed to you all information we are aware of regarding]** fraud or suspected fraud affecting the entity involving management or employees.
 
-10. We have no knowledge of any allegations of fraud or suspected fraud affecting the entity received in communications from employees, former employees, or others.
+10. **[We have no knowledge of any / We have disclosed to you all]** allegations of fraud or suspected fraud affecting the entity received in communications from employees, former employees, or others.
 
 ### Compliance
 
 11. The entity has complied with all aspects of contractual agreements that may have a material effect on the financial statements.
 
-12. We have no knowledge of any instances of noncompliance with laws and regulations.
+12. We have disclosed to you all known or suspected instances of noncompliance with laws and regulations whose effects should be considered when preparing the financial statements.
 
 ### Disclosures (if substantially all disclosures are omitted)
 
@@ -65,7 +67,7 @@ We confirm, to the best of our knowledge and belief, as of **[Date of letter]**:
 
 ### Subsequent Events
 
-14. No events have occurred subsequent to the balance sheet date and through the date of this letter that would require adjustment to or disclosure in the financial statements.
+14. No events have occurred subsequent to the balance sheet date and through the date of this letter that would require adjustment to or disclosure in the financial statements **[, except as disclosed to you: describe]**.
 
 ---
 
@@ -101,7 +103,7 @@ ___________________________________ Date: _______________
 | Required by standards | No | Yes |
 | Dating requirements | Flexible | Must match report date |
 | Scope of representations | May be abbreviated | Comprehensive required |
-| Consequences if refused | Consider implications | Cannot issue report |
+| Consequences if refused | Consider whether information is incomplete or unreliable; withdraw if information you requested is not provided | Withdraw; cannot issue report |
 
 ---
 

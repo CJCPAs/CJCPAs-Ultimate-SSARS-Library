@@ -8,6 +8,12 @@ Use this report when:
 - Accountant is independent of the entity
 - No known departures from the framework (other than omitted disclosures)
 
+**Do not issue this report if you know the disclosures were omitted to mislead users.**
+
+---
+
+> **Compare before you use it.** This template follows the form in common use under AR-C 80. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
+
 ---
 
 ## Report Template (Disclosures Omitted, Cash Flow Included)
@@ -32,7 +38,7 @@ and Review Services promulgated by the Accounting and Review Services Committee
 of the AICPA. I (We) did not audit or review the financial statements nor was
 (were) I (we) required to perform any procedures to verify the accuracy or
 completeness of the information provided by management. I (We) do not express an
-opinion, a conclusion, nor provide any form of assurance on these financial
+opinion, a conclusion, nor provide any assurance on these financial
 statements.
 
 Management has elected to omit substantially all the disclosures required by
@@ -74,7 +80,7 @@ and Review Services promulgated by the Accounting and Review Services Committee
 of the AICPA. I (We) did not audit or review the financial statements nor was
 (were) I (we) required to perform any procedures to verify the accuracy or
 completeness of the information provided by management. I (We) do not express an
-opinion, a conclusion, nor provide any form of assurance on these financial
+opinion, a conclusion, nor provide any assurance on these financial
 statements.
 
 Management has elected to omit substantially all the disclosures and the statement
@@ -102,6 +108,11 @@ informed about such matters.
 - All or nearly all notes to the financial statements
 - Does NOT mean some disclosures omitted (that would be a departure)
 - If only certain disclosures are omitted, modify report for known departure instead
+- If management includes notes on only a few matters, they may be labeled "Selected Information - Substantially All Disclosures Required by [framework] Are Not Included," and this report still applies
+
+### Special Purpose Frameworks
+
+If the statements use the cash, tax, or another special purpose framework, name that basis in place of GAAP, change "required by" to "ordinarily included in financial statements prepared in accordance with [the basis]," change "financial position, results of operations, and cash flows" to terms that fit the statements presented (for example, "assets, liabilities, equity, revenue, and expenses"), and add a paragraph stating the framework is a basis of accounting other than GAAP. The framework must still be described, for example in the statement titles.
 
 ### Cash Flow Statement
 
@@ -124,7 +135,7 @@ designed for those who are not informed about such matters.
 
 ## Key Elements Checklist
 
-- [ ] Appropriate addressee
+- [ ] Addressee (optional; AR-C 80 does not require a title or addressee)
 - [ ] Company name
 - [ ] Financial statements identified (note: exclude "related notes" from first paragraph)
 - [ ] Cash flow statement - included or excluded

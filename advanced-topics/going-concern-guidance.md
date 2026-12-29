@@ -2,7 +2,7 @@
 
 ## Overview
 
-Going concern is one of the most critical assessments in financial reporting. This guide provides comprehensive guidance on evaluating going concern in compilation and review engagements.
+Going concern is one of the most critical assessments in financial reporting. This guide covers evaluating going concern in compilation and review engagements.
 
 ---
 
@@ -13,9 +13,9 @@ Going concern is one of the most critical assessments in financial reporting. Th
 Under GAAP, management is responsible for:
 
 1. **Evaluating** whether conditions exist that raise substantial doubt about going concern
-2. **Looking forward** one year from financial statement issuance date
+2. **Looking forward** one year from the date the financial statements are issued (or, for most private companies, are *available to be issued*)
 3. **Considering** management's plans to mitigate adverse conditions
-4. **Disclosing** when substantial doubt exists
+4. **Disclosing** when conditions raised substantial doubt, whether or not management's plans alleviate it
 
 ### The Evaluation Framework
 
@@ -31,17 +31,19 @@ Under GAAP, management is responsible for:
 │  • External matters (litigation, regulatory, economic)       │
 │                                                              │
 │  Step 2: EVALUATE SUBSTANTIALITY OF DOUBT                   │
-│  • Is it PROBABLE the entity cannot meet obligations?        │
-│  • Consider likelihood, timing, magnitude                    │
+│  • Is it PROBABLE the entity cannot meet obligations as     │
+│    they come due within the one-year look-forward period?   │
+│  • Do this BEFORE counting management's plans               │
 │                                                              │
 │  Step 3: CONSIDER MANAGEMENT'S PLANS                        │
-│  • What plans exist to mitigate conditions?                 │
-│  • Are the plans feasible?                                   │
-│  • Is management able to implement them?                     │
+│  • Count a plan only if BOTH are PROBABLE:                  │
+│    (a) it will be effectively implemented (generally, it    │
+│    was approved before the statements were issued), and     │
+│    (b) it will mitigate the conditions within the period    │
 │                                                              │
 │  Step 4: DETERMINE IF PLANS ALLEVIATE DOUBT                 │
-│  • Do plans make it NOT PROBABLE entity will fail?          │
-│  • Is there substantial doubt AFTER considering plans?       │
+│  • Is there still substantial doubt AFTER counting only     │
+│    the plans that pass Step 3?                               │
 │                                                              │
 │  Step 5: DISCLOSURE REQUIREMENTS                            │
 │  • If doubt alleviated → Disclose conditions & plans        │
@@ -109,10 +111,11 @@ Under GAAP, management is responsible for:
 
 | Requirement | AR-C Reference |
 |-------------|---------------|
-| Inquire about going concern | AR-C 90.26(j) |
-| Consider conditions and events | Through understanding and analytics |
-| Evaluate management's assessment | Part of inquiry and evaluation |
-| Ensure proper disclosure | Part of review procedures |
+| Inquire about going concern, including management's evaluation where the framework requires one | AR-C 90 (required inquiry area) |
+| Consider conditions and events | AR-C 90; through understanding and analytics |
+| Consider management's evaluation and plans | AR-C 90; part of inquiry and evaluation |
+| Consider adequacy of disclosure | AR-C 90 |
+| Report a separate going concern section if substantial doubt remains | AR-C 90 (required; see [Report Implications](#report-implications)) |
 
 ---
 
@@ -135,12 +138,16 @@ Under GAAP, management is responsible for:
 2. **If management properly discloses:**
    - Include disclosure in notes
    - Issue standard compilation report
-   - May add emphasis paragraph (optional)
+   - A paragraph drawing attention to the note is optional
 
 3. **If management refuses to disclose:**
    - This is a known departure from GAAP
    - Modify compilation report
-   - Describe the conditions
+   - Describe the departure and, if known, its effects
+   - Withdraw if a modified report would not be enough to keep users from being misled
+
+4. **If management elects to omit substantially all disclosures:**
+   - Consider whether leaving out the going concern information makes the statements misleading; if so, do not issue the report on that basis
 
 ### Review: Required Procedures
 
@@ -149,7 +156,8 @@ Under GAAP, management is responsible for:
 ```
 GOING CONCERN INQUIRIES:
 
-[ ] Has management evaluated going concern?
+[ ] Has management evaluated going concern for one year from the date
+    the statements are issued or available to be issued?
 [ ] What conditions exist that may raise doubt?
 [ ] What are management's plans to address conditions?
 [ ] Are the plans feasible and implementable?
@@ -202,17 +210,17 @@ GOING CONCERN ANALYTICS:
 
 ### When Substantial Doubt Exists (Even if Alleviated by Plans)
 
-Required disclosures:
-- Principal conditions/events that raised substantial doubt
-- Management's evaluation of significance
-- Management's plans to mitigate conditions
-- Statement that conditions are reasonably possible to raise substantial doubt
+When conditions raised substantial doubt but management's plans alleviate it, disclose:
+- Principal conditions/events that raised substantial doubt (before considering plans)
+- Management's evaluation of their significance to the entity's ability to meet its obligations
+- Management's plans that alleviated the doubt
 
 ### When Substantial Doubt is NOT Alleviated
 
-Additional required disclosures:
-- Statement that substantial doubt about going concern exists
-- All of the above disclosures
+Disclose:
+- A statement that substantial doubt exists about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued)
+- Principal conditions/events and management's evaluation of their significance
+- Management's plans intended to mitigate the conditions (plans that did *not* alleviate the doubt)
 
 ### Example Disclosure - Doubt Alleviated
 
@@ -231,10 +239,10 @@ Management has taken the following steps to address these conditions:
 • Entered into a new sales agreement with [Major Customer] expected
   to generate $1,000,000 in annual revenue
 
-Management believes these actions will provide sufficient liquidity
-to meet obligations as they become due over the next twelve months.
-The financial statements do not include any adjustments that might
-result from the outcome of this uncertainty.
+Management has concluded that these actions will provide sufficient
+liquidity to meet obligations as they become due within one year after
+the date the financial statements are available to be issued, and that
+they alleviate the substantial doubt described above.
 ```
 
 ### Example Disclosure - Doubt NOT Alleviated
@@ -246,7 +254,7 @@ The Company has experienced recurring losses, has a working capital
 deficiency, and is in default of its loan covenants as of December 31,
 20XX. These conditions raise substantial doubt about the Company's
 ability to continue as a going concern within one year after the date
-the financial statements are issued.
+the financial statements are available to be issued.
 
 Management is pursuing the following plans to address these conditions:
 • Seeking new equity investment of $2,000,000
@@ -266,30 +274,35 @@ result from the outcome of this uncertainty.
 
 | Situation | Report Treatment |
 |-----------|-----------------|
-| Proper disclosure, doubt alleviated | Standard report; emphasis optional |
-| Proper disclosure, doubt NOT alleviated | Standard report; emphasis optional |
+| Proper disclosure, doubt alleviated | Standard report; added paragraph optional |
+| Proper disclosure, doubt NOT alleviated | Standard report; added paragraph optional (AR-C 80 has no counterpart to the required AR-C 90 section that we could confirm) |
 | Disclosure refused/inadequate | Modified report - describe departure |
 
 ### Review Report
 
 | Situation | Report Treatment |
 |-----------|-----------------|
-| Proper disclosure, doubt alleviated | Unmodified conclusion; emphasis optional |
-| Proper disclosure, doubt NOT alleviated | Unmodified conclusion; emphasis optional |
-| Disclosure refused/inadequate | Modified conclusion - departure |
-| Unable to evaluate | Scope limitation |
+| Proper disclosure, doubt alleviated | Unmodified conclusion; emphasis-of-matter paragraph optional |
+| Proper disclosure, doubt NOT alleviated | Unmodified conclusion **plus a required, separately headed going concern section** |
+| Disclosure refused/inadequate | Qualified or adverse conclusion (departure from the framework) |
+| Management will not evaluate, or evidence cannot be obtained | No review report can be issued on incomplete evidence. If the matter cannot be resolved, **withdraw**. A qualified conclusion is for framework departures, not for scope limitations |
 
-### Example Emphasis Paragraph (Optional)
+### Example Going Concern Section (Required When Substantial Doubt Remains)
+
+Under current AR-C 90, this is its own section, not an emphasis-of-matter paragraph, and it is not optional. It must point to the note, say that substantial doubt exists, and say that the conclusion is not modified. Do not use conditional wording such as "if the Company cannot obtain financing, there may be substantial doubt." The wording below is illustrative; compare it with the current AR-C 90 before use ([AICPA AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)).
 
 ```
-Emphasis of Matter
+Substantial Doubt About the Entity's Ability to Continue as a Going
+Concern
 
 As discussed in Note X to the financial statements, the Company has
-experienced recurring losses and has a working capital deficiency
-that raise substantial doubt about its ability to continue as a
-going concern. Management's plans in regard to these matters are
-also described in Note X. My (Our) conclusion is not modified with
-respect to this matter.
+experienced recurring losses, has a working capital deficiency, and
+has stated that substantial doubt exists about its ability to continue
+as a going concern. Management's evaluation of these conditions and
+management's plans regarding these matters are also described in
+Note X. The financial statements do not include any adjustments that
+might result from the outcome of this uncertainty. My (Our) conclusion
+is not modified with respect to this matter.
 ```
 
 ---
@@ -302,7 +315,9 @@ respect to this matter.
 | Accepting inadequate disclosure | GAAP departure not addressed | Compare disclosure to requirements |
 | Not evaluating plans | Incomplete analysis | Document evaluation of each plan |
 | Ignoring contrary evidence | Lack of skepticism | Consider all evidence objectively |
-| Missing one-year period | Wrong evaluation period | Use issuance date + one year |
+| Missing one-year period | Wrong evaluation period | Use date issued (or available to be issued) + one year |
+| Using an emphasis paragraph, or nothing, when doubt remains (review) | Report missing a required section | Use the separate going concern section |
+| Counting unapproved or uncommitted plans | Doubt wrongly treated as alleviated | Require that implementation and effect both be probable |
 
 ---
 
@@ -336,28 +351,34 @@ CONDITIONS IDENTIFIED:
 • Line of credit exhausted
 
 MANAGEMENT'S PLANS:
-1. New investor expected to contribute $200,000 by March 20X1
-   - Letter of intent dated January 10, 20X1 reviewed
-   - Investor has financial capacity per management
+1. New investor contributing $200,000
+   - Signed, binding subscription agreement dated January 10, 20X1
+   - Funds received February 3, 20X1 (deposit seen in bank activity)
 2. Cost reductions of approximately $100,000 annually
    - Reduction in force completed January 5, 20X1
 
 MY EVALUATION [Review only]:
-Plan 1: Letter of intent provides reasonable basis for expectation.
-        Reviewed investor's bank reference.
-Plan 2: Layoffs have been implemented. Savings are quantifiable.
+Plan 1: Complete. (A non-binding letter of intent alone would NOT
+        have been enough: outside financing is beyond management's
+        control, so implementation would not be shown as probable.)
+Plan 2: Approved and carried out before the statements were available
+        to be issued. Savings are quantifiable and agree with the
+        12-month cash forecast provided by management.
 
 CONCLUSION:
 Management has identified conditions that raised substantial doubt.
-Management's plans appear feasible and, if implemented as expected,
-should alleviate the substantial doubt.
+Based on my inquiries, management's conclusion that its plans are
+probable of being implemented and of mitigating the conditions within
+one year after the statements are available to be issued is reasonable.
+Substantial doubt is alleviated.
 
 DISCLOSURE:
 Disclosure in Note X is adequate and addresses all required elements.
 
 REPORT:
-Standard [review/compilation] report appropriate. Considered adding
-emphasis paragraph - determined not to add as disclosure is adequate.
+Standard [review/compilation] report appropriate because doubt is
+alleviated and disclosed. (Review: had doubt remained, the separate
+going concern section would have been required.)
 ```
 
 ---
@@ -365,12 +386,13 @@ emphasis paragraph - determined not to add as disclosure is adequate.
 ## Key Takeaways
 
 1. **Management evaluates, not the accountant** - But accountant ensures GAAP compliance
-2. **Look forward one year from issuance** - Not from balance sheet date
-3. **Consider plans but be skeptical** - Evaluate feasibility, not just existence
-4. **Disclosure is required either way** - Whether doubt is alleviated or not
+2. **Look forward one year from the date issued or available to be issued** - Not from balance sheet date
+3. **Consider plans but be skeptical** - Implementation and effect must both be probable
+4. **Disclosure is required either way** - Whether doubt is alleviated or not, once conditions raised substantial doubt
 5. **Document your work** - Show what you considered and concluded
 6. **Compilation has limits** - But address what you know
 7. **Review requires inquiry** - This is a required inquiry area
+8. **Remaining doubt changes the review report** - A separate headed section is required, not optional
 
 ---
 
@@ -379,4 +401,4 @@ emphasis paragraph - determined not to add as disclosure is adequate.
 - [AR-C 90 - Review Engagements](../sections/AR-C-90-Review-Engagements.md)
 - [Case Studies](../case-studies/review-case-studies.md)
 - ASC 205-40 - Presentation of Financial Statements: Going Concern
-- AICPA Practice Aid on Going Concern
+- [AICPA AR-C sections currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)

@@ -2,7 +2,7 @@
 
 ## Overview
 
-These case studies present complex scenarios encountered in compilation engagements. Each case includes the situation, key issues, analysis, and recommended resolution.
+These hypothetical case studies present complex scenarios that can arise in compilation engagements. Each case includes the situation, key issues, analysis, and recommended resolution.
 
 ---
 
@@ -27,7 +27,7 @@ ABC Plumbing has been your compilation client for five years. They've always bee
 - The bank specifically requires GAAP statements
 
 **Standards Application:**
-- AR-C 80.14: Report must identify the financial reporting framework
+- AR-C 80: The financial statements and report must identify the financial reporting framework. For a special purpose framework, the report needs a separate paragraph that names the framework, refers to the note describing it, and says it is a basis of accounting other than GAAP
 - Cash basis statements cannot be labeled as GAAP
 - Misrepresenting the framework would be misleading
 
@@ -62,7 +62,7 @@ Never misrepresent the financial reporting framework. Cash basis is not GAAP, an
 
 ### Scenario
 
-You're compiling financial statements for DEF Manufacturing. While reading the draft statements, you notice that inventory is shown at $2.5 million, but you recall the client mentioned last month that they had a fire and lost most of their inventory. You inquire, and management confirms the inventory was destroyed but says the insurance claim is pending so they left the inventory on the books.
+You're compiling financial statements for DEF Manufacturing. While reading the draft statements, you notice that inventory is shown at $2.5 million, but you recall the client mentioned a fire that destroyed most of their inventory. You inquire, and management confirms the inventory was destroyed two weeks *before* the balance sheet date but says the insurance claim is pending so they left the inventory on the books.
 
 ### Key Issues
 
@@ -73,14 +73,16 @@ You're compiling financial statements for DEF Manufacturing. While reading the d
 ### Analysis
 
 **The Facts:**
-- Physical inventory was destroyed
+- Physical inventory was destroyed before the balance sheet date
 - Insurance claim is pending
 - Inventory carried at pre-loss value
 
 **Standards Application:**
-- AR-C 80.11: Accountant should read financial statements and consider whether they appear free from obvious material errors
+- AR-C 80: Accountant should read the financial statements and consider whether they appear free from obvious material errors
 - Destroyed inventory cannot be carried at original value
-- Proper treatment: Write off inventory, record insurance receivable (if probable)
+- Proper treatment: Write off inventory; record an insurance recovery asset up to the amount of the loss when recovery is probable
+
+**Timing matters.** If the fire had happened *after* the balance sheet date but before the statements were available to be issued, it would be a nonrecognized subsequent event under ASC 855: the inventory stays on the balance sheet, and the loss is disclosed if omitting it would be misleading. Always pin down the date first.
 
 **This IS an Obvious Error:**
 - Inventory doesn't exist
@@ -95,7 +97,8 @@ You're compiling financial statements for DEF Manufacturing. While reading the d
    - Explain proper accounting treatment
    - Inventory should be written off
    - Insurance receivable recorded if collection is probable
-   - Gain/loss recognized for difference
+   - Loss recognized for any amount not probable of recovery
+   - Any recovery above the recorded loss is a gain contingency; do not record it until realized
 
 2. **If management agrees to correct:**
    - Revise financial statements
@@ -139,7 +142,7 @@ A new client approaches you to compile financial statements for their restaurant
 - Significant accounting work needed to create financial statements
 
 **Standards Application:**
-- AR-C 80: Compilation is assisting management in presenting financial statements
+- AR-C 80: A compilation applies accounting and reporting expertise to assist management in presenting financial statements
 - Client must be able to take responsibility for the financial statements
 - Bookkeeping is a separate service from compilation
 
@@ -150,7 +153,7 @@ A new client approaches you to compile financial statements for their restaurant
 1. **Clarify scope and responsibilities:**
    - Bookkeeping/write-up is separate from compilation
    - May provide both services, but they are distinct
-   - Consider independence implications if also performing management functions
+   - Consider independence implications, especially if you would be taking on management responsibilities
 
 2. **Engagement letter should address:**
    - Bookkeeping services (if provided)
@@ -190,14 +193,15 @@ You've been doing monthly bookkeeping for GHI Retail for three years. They now n
 ### Analysis
 
 **The Facts:**
-- You perform bookkeeping (management function)
+- You perform bookkeeping and make the accounting decisions (a management responsibility)
 - Client doesn't understand or review accounting decisions
 - Client merely signs off without review
 
 **Standards Application:**
-- Independence not required for compilations (AR-C 80.14)
-- BUT if not independent, must disclose
-- Independence impairment: Performing management functions when client cannot oversee
+- Independence is not required for compilations (AR-C 80)
+- BUT if not independent, the report must say so
+- Bookkeeping alone does not automatically impair independence. The AICPA Code allows it for attest clients if the client takes management responsibility, assigns someone with suitable skill, knowledge or experience to oversee the service, evaluates the results and accepts responsibility for them, and the understanding is documented
+- Here those conditions are not met, because you make the decisions and nobody at the client oversees them
 
 **Independence Threats:**
 - Self-review threat: Reviewing your own work
@@ -216,7 +220,7 @@ You've been doing monthly bookkeeping for GHI Retail for three years. They now n
 2. **Can still compile, but:**
    - Must disclose lack of independence in report
    - Add: "I am (We are) not independent with respect to GHI Retail."
-   - CANNOT include reason for lack of independence
+   - Giving the reason is optional. If you give any reason, you must include **all** of the reasons (AR-C 80)
 
 3. **Going forward, to achieve independence:**
    - Client must review and understand accounting decisions
@@ -231,7 +235,7 @@ You've been doing monthly bookkeeping for GHI Retail for three years. They now n
 
 ### Key Takeaway
 
-You can compile for bookkeeping clients, but you're likely not independent and must disclose. Reviews require independence - a different standard applies.
+You can compile for bookkeeping clients. Whether you are independent turns on client oversight, not on the bookkeeping itself; if you are not independent, the report must say so. Reviews require independence - a different standard applies.
 
 ---
 
@@ -256,14 +260,14 @@ While preparing current year compiled financial statements, you discover that la
 
 **Standards Application:**
 - ASC 250: Prior period errors should be corrected by restating prior periods
-- AR-C 80.24: Consider subsequent discovery of facts
+- AR-C 80: Consider facts that become known after the report date and that would have affected the prior report
 
 ### Resolution
 
 **Recommended Approach:**
 
 1. **Correct the error:**
-   - Restate prior period retained earnings
+   - Restate the opening balances (accumulated depreciation, retained earnings, and any related income tax effect)
    - Adjust comparative prior year (if presented)
    - Disclose nature and effect of error
 
@@ -306,7 +310,7 @@ In preparing compilation financial statements for JKL Holdings, you notice a $50
 ### Analysis
 
 **The Facts:**
-- $500,000 receivable from owner
+- $500,000 receivable from owner (also consider whether it is collectible, or is in substance a distribution to be shown in equity)
 - Clearly a related party transaction
 - Bank will rely on statements
 - Owner wants to omit disclosure
@@ -335,7 +339,8 @@ In preparing compilation financial statements for JKL Holdings, you notice a $50
    - This is a known departure from GAAP
    - Must modify compilation report
    - Describe the nature of the departure
-   - Cannot quantify if management prohibits
+   - Disclose the effects of the departure if management has determined them or you know them; otherwise state that management has not determined them. Management cannot forbid you to do this
+   - Leaving out this one note is a departure. It is not the "substantially all disclosures omitted" election
 
 4. **Consider the circumstances:**
    - If omission appears designed to mislead bank
@@ -391,7 +396,7 @@ The owner says "we'll figure it out" and doesn't want any going concern disclosu
 2. **If management properly evaluates and discloses:**
    - Include required disclosure
    - Issue standard compilation report
-   - May consider emphasis paragraph (optional in compilation)
+   - May add a paragraph drawing attention to the note (optional in a compilation; compare the *required* section in a review when doubt remains)
 
 3. **If management refuses to evaluate/disclose:**
    - Known departure from GAAP
@@ -420,7 +425,7 @@ A long-term client wants their annual compilation "without all those notes this 
 
 1. Can disclosures be omitted in a compilation?
 2. What must the report say?
-3. Are there any restrictions on use?
+3. When is this election not appropriate?
 
 ### Analysis
 
@@ -430,10 +435,10 @@ A long-term client wants their annual compilation "without all those notes this 
 - Cost savings motivation
 
 **Standards Application:**
-- AR-C 80.17-18: Substantially all disclosures may be omitted
+- AR-C 80: Substantially all disclosures may be omitted
 - Modification to report required
-- Cannot be done to mislead users
-- Some disclosures cannot be omitted (e.g., going concern if applicable)
+- Not allowed if the omission makes the statements misleading or is intended to mislead
+- If going concern conditions exist, leaving that information out may make the statements misleading. The Journal of Accountancy discusses this in [Handling nondisclosure in compilations](https://www.journalofaccountancy.com/news/2020/jun/handling-nondisclosure-compilations-coronavirus-pandemic/)
 
 ### Resolution
 
@@ -441,13 +446,13 @@ A long-term client wants their annual compilation "without all those notes this 
 
 1. **Confirm appropriateness:**
    - Omission is not intended to mislead
-   - No third-party reliance expected
+   - Who will use the statements, and whether they already know the business (third-party use is not barred, but it raises the risk of misleading someone)
    - Client understands limitations
 
 2. **Report modification required:**
 ```
 Management has elected to omit substantially all of the disclosures
-required by accounting principles generally accepted in the United
+[and the statement of cash flows] required by accounting principles generally accepted in the United
 States of America. If the omitted disclosures were included in the
 financial statements, they might influence the user's conclusions
 about the company's financial position, results of operations, and
@@ -456,9 +461,10 @@ for those who are not informed about such matters.
 ```
 
 3. **Note these items:**
-   - Statement of cash flows may also be omitted
-   - Framework (GAAP or OCBOA) should still be identified
-   - Going concern disclosures should NOT be omitted if applicable
+   - The statement of cash flows may also be omitted; if so, the paragraph must say so
+   - The framework (GAAP or a special purpose framework) must still be identified
+   - If a few notes are kept, label them as selected information, for example "Selected Information - Substantially All Disclosures Required by [framework] Are Not Included"
+   - Keep a going concern note if leaving it out would mislead
 
 4. **Documentation:**
    - Document client's request and understanding
@@ -467,7 +473,7 @@ for those who are not informed about such matters.
 
 ### Key Takeaway
 
-Omitting substantially all disclosures is permitted in compilations with proper report modification. Ensure it's not done to mislead, and include any critical disclosures (like going concern).
+Omitting substantially all disclosures is permitted in compilations with proper report modification. Ensure it's not done to mislead, and keep any disclosure (like going concern) whose absence would make the statements misleading.
 
 ---
 
@@ -477,7 +483,7 @@ Omitting substantially all disclosures is permitted in compilations with proper 
 2. **Framework matters** - Never misrepresent the basis of accounting
 3. **Independence not required** - But disclose if not independent
 4. **Departures must be addressed** - Modify report or don't issue
-5. **Related parties are common** - Always inquire and require disclosure
+5. **Related parties are common** - Act on what you know; an undisclosed material transaction is a departure
 6. **Going concern applies** - Even to compilations, if you know about it
 7. **Document everything** - Your decisions, client communications, rationale
 

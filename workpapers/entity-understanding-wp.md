@@ -20,9 +20,9 @@
 
 ## Purpose
 
-**Compilation (AR-C 80.10):** Obtain understanding sufficient to compile financial statements.
+**Compilation (AR-C 80):** Obtain an understanding of the financial reporting framework and the significant accounting policies management has adopted. Parts 5.1 and 5.2 cover this requirement. The rest of this form is optional for a compilation.
 
-**Review (AR-C 90.24):** Obtain understanding sufficient to identify areas where material misstatements may arise and design procedures to address those areas.
+**Review (AR-C 90):** Obtain an understanding of the industry, the entity's business, and its accounting principles and practices, sufficient to identify areas where material misstatements are more likely and to design procedures for those areas.
 
 ---
 
@@ -207,16 +207,18 @@ _______________________________________________________________
 | **Depreciation - Equipment** | ☐ SL ☐ MACRS ☐ Other: ___ Life: ___ | ☐ Yes ☐ No |
 | **Depreciation - Vehicles** | ☐ SL ☐ MACRS ☐ Other: ___ Life: ___ | ☐ Yes ☐ No |
 | **Amortization** | | ☐ Yes ☐ No |
-| **Bad debt method** | ☐ Allowance ☐ Direct Write-off | ☐ Yes ☐ No |
+| **Credit losses** | ☐ Allowance (ASC 326 expected credit losses) ☐ Direct write-off (tax basis; a GAAP departure if material) | ☐ Yes ☐ No |
 | **Lease accounting** | ☐ ASC 842 applied ☐ Not applicable | ☐ Yes ☐ No |
 | **Income taxes** | ☐ Pass-through ☐ C-Corp | ☐ Yes ☐ No |
 | **Other significant policies** | | ☐ Yes ☐ No |
+
+MACRS is a tax method. Using it in GAAP statements is a departure unless the result is not materially different from a GAAP method.
 
 ### 5.3 Significant Estimates
 
 | Estimate | Basis/Method | Key Assumptions |
 |----------|--------------|-----------------|
-| Allowance for doubtful accounts | | |
+| Allowance for credit losses | | |
 | Inventory obsolescence | | |
 | Warranty reserves | | |
 | Useful lives | | |
@@ -249,7 +251,7 @@ _______________________________________________________________
 
 ### 6.3 Internal Control Considerations
 
-**Note:** Understanding only; testing not required for compilations or reviews.
+**Note:** Optional. Neither AR-C 80 nor AR-C 90 requires you to understand or test internal control. Use this section only to record what you happen to learn and how it affects your procedures.
 
 | Control Area | Description | Concerns |
 |--------------|-------------|----------|

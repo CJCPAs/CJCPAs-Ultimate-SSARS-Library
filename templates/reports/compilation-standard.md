@@ -9,6 +9,10 @@ Use this report when:
 
 ---
 
+> **Compare before you use it.** This template follows the form in common use under AR-C 80. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
+
+---
+
 ## Report Template
 
 ```
@@ -32,7 +36,7 @@ promulgated by the Accounting and Review Services Committee of the AICPA. I (We)
 did not audit or review the financial statements nor was (were) I (we) required to
 perform any procedures to verify the accuracy or completeness of the information
 provided by management. I (We) do not express an opinion, a conclusion, nor provide
-any form of assurance on these financial statements.
+any assurance on these financial statements.
 
 
 [Signature of accounting firm or accountant]
@@ -46,7 +50,7 @@ any form of assurance on these financial statements.
 
 ## Key Elements Checklist
 
-- [ ] Appropriate addressee
+- [ ] Addressee (optional; AR-C 80 does not require a title or addressee)
 - [ ] Company name
 - [ ] Financial statements identified (balance sheet, income statement, etc.)
 - [ ] Statement date(s) and period(s)
@@ -64,7 +68,7 @@ any form of assurance on these financial statements.
 
 The report should be dated **no earlier than** the date on which the accountant has:
 - Obtained the signed engagement letter
-- Obtained an understanding of the entity
+- Obtained an understanding of the financial reporting framework and significant accounting policies
 - Read the financial statements
 - Completed the compilation procedures
 
@@ -75,6 +79,9 @@ The report should be dated **no earlier than** the date on which the accountant 
 - Use "I" for individual practitioners; "We" for firms
 - List all financial statements being compiled
 - Match the framework in the engagement letter
+- For a special purpose framework (cash, tax, contractual, regulatory), name it in place of GAAP and add a paragraph that refers to the note describing it and states it is a basis of accounting other than GAAP. See [AR-C 80](../../sections/AR-C-80-Compilation-Engagements.md#compilation-report---special-purpose-framework)
+- If supplementary information accompanies the statements, add a paragraph stating your responsibility for it
+- A title is optional. "Independent" in the title is acceptable only if you are independent
 - Do NOT include independence statement (only needed when NOT independent)
 
 ---

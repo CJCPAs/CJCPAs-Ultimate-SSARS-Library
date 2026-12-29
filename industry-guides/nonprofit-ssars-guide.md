@@ -18,8 +18,8 @@ Nonprofit organizations follow specialized accounting standards (ASC 958) that d
 | **Social welfare (501(c)(4))** | Advocacy, lobbying activities |
 | **Trade associations (501(c)(6))** | Membership dues, unrelated business income |
 | **Social clubs (501(c)(7))** | Member activities, investment income rules |
-| **HOAs** | Assessments, reserve funds |
-| **Governmental entities** | GASB standards may apply instead |
+| **HOAs** | Assessments, reserve funds; generally follow ASC 972 (common interest realty associations), not the ASC 958 nonprofit model in this guide |
+| **Governmental entities** | GASB standards apply instead |
 
 ---
 
@@ -67,14 +67,18 @@ Contributions are recognized when:
 1. **Unconditional promise** to give is received (or cash received)
 2. **Conditional contributions** recognized when conditions are substantially met
 
+Promises due after one year are measured at present value.
+
 #### Unconditional vs. Conditional
 
 | Feature | Unconditional | Conditional |
 |---------|---------------|-------------|
 | **Recognition** | When promise received | When condition met |
-| **Balance sheet** | Contribution receivable | Refundable advance |
+| **Balance sheet** | Contribution receivable | Nothing until cash is received; then a refundable advance |
 | **Barrier** | None | Must overcome barrier |
-| **Right of return** | No | Yes, if condition not met |
+| **Right of return or release** | No | Yes, if condition not met |
+
+A contribution is conditional only if it has **both** a barrier and a right of return (or right of release).
 
 #### Barriers (Conditions)
 
@@ -109,17 +113,15 @@ FUNCTIONAL CATEGORIES:
 | **Depreciation** | Asset usage, square footage |
 | **Professional fees** | Direct assignment, purpose |
 | **Supplies** | Direct assignment, program usage |
-| **Joint costs** | Physical units, relative costs, audience |
+| **Joint costs** (activities that include fundraising) | Physical units, relative direct cost, stand-alone cost; allocate only if the purpose, audience and content tests are met, otherwise all is fundraising |
 
-### 4. Required Financial Statements
-
-Under ASU 2016-14:
+### 4. Financial Statements Under ASU 2016-14
 
 | Statement | Required Elements |
 |-----------|------------------|
 | **Statement of Financial Position** | Net assets by classification |
 | **Statement of Activities** | Changes in net assets by classification |
-| **Statement of Functional Expenses** | Matrix of expenses by function and nature |
+| **Analysis of expenses by function and nature** | Required in one location: on the face of the statement of activities, in the notes, **or** in a separate statement of functional expenses. A separate statement is common but not mandatory |
 | **Statement of Cash Flows** | Direct or indirect method |
 
 ---
@@ -147,7 +149,7 @@ Under ASU 2016-14:
 | **Administrative ratio** | M&G expenses ÷ Total expenses | Overhead percentage |
 | **Operating reliance** | Operating revenue ÷ Total revenue | Sustainability |
 | **Months of cash** | Cash ÷ Monthly expenses | Liquidity |
-| **Months of liquid reserves** | Net assets w/o restrictions ÷ Monthly expenses | Unrestricted cushion |
+| **Months of liquid reserves** | (Net assets w/o restrictions - net property and equipment, net of related debt) ÷ Monthly expenses | Unrestricted cushion that is not tied up in buildings and equipment |
 
 #### Expense Analytics
 
@@ -161,7 +163,8 @@ Under ASU 2016-14:
 ### Inquiry Areas for Nonprofits
 
 ```
-Required Nonprofit-Specific Inquiries:
+Suggested Nonprofit-Specific Inquiries (in addition to those
+AR-C 90 requires):
 
 [ ] New or expired grants/contracts
 [ ] Changes in major donors
@@ -172,6 +175,8 @@ Required Nonprofit-Specific Inquiries:
 [ ] Endowment spending policy and compliance
 [ ] Investment policy compliance
 [ ] Compliance with grant requirements
+[ ] Federal awards expended (single audit threshold) and state
+    charity registration audit requirements
 [ ] Changes in programs or services
 [ ] Pending litigation or claims
 [ ] Going concern considerations
@@ -179,6 +184,16 @@ Required Nonprofit-Specific Inquiries:
 [ ] Changes in management or governance
 [ ] Subsequent events affecting restrictions
 ```
+
+---
+
+### Is a Review or Compilation Allowed at All?
+
+Ask before accepting. A SSARS engagement does not satisfy an audit requirement:
+
+- **Federal awards:** a single or program-specific audit is required when a non-federal entity spends $1,000,000 or more of federal awards in its fiscal year (fiscal years beginning on or after October 1, 2024; $750,000 before that). See [2 CFR 200.501](https://www.ecfr.gov/current/title-2/section-200.501).
+- **State charity laws** often require an audit or review above a revenue level that differs by state.
+- **Grant agreements, lenders and bylaws** may require an audit.
 
 ---
 
@@ -196,7 +211,7 @@ Required Nonprofit-Specific Inquiries:
 | **Endowment funds** | Composition, spending policy, UPMIFA |
 | **Board designations** | Amounts designated by board |
 | **Contributed services** | If recognized, nature and amount |
-| **In-kind contributions** | Fair value methodology |
+| **In-kind contributions** | Shown on a separate line from cash contributions; by category: whether used or sold, donor restrictions, and valuation technique (ASU 2020-07) |
 | **Related party** | Transactions with affiliates |
 | **Concentrations** | Revenue, grants, donors |
 
@@ -223,12 +238,14 @@ Financial assets available to meet cash needs
                                                    ===========
 ```
 
+Also describe how the organization manages its liquidity (the qualitative part), and say whether the board could release its designations if needed.
+
 ### Common Departures from GAAP (Nonprofits)
 
 | Departure | Issue |
 |-----------|-------|
 | **No net asset classification** | Must show two categories |
-| **No functional expense statement** | Required matrix presentation |
+| **No analysis of expenses by function and nature** | Required in one location (statement of activities, notes or separate statement) |
 | **Missing liquidity disclosure** | Required under ASU 2016-14 |
 | **Improper contribution recognition** | Conditional vs. unconditional |
 | **No underwater endowment disclosure** | Required if funds are underwater |
@@ -260,15 +277,14 @@ When fair value falls below original gift amount:
 
 ### Contributed Services
 
-Recognize contributed services when:
-1. **Specialized skills** - Would need to purchase if not donated
-2. **Controlled by organization** - Determines how used
-3. **Can be measured** - Fair value determinable
+Recognize contributed services (ASC 958-605) only when they meet **one** of these tests:
+1. They **create or enhance a nonfinancial asset** (any skill level, for example volunteers building a playground), or
+2. They **require specialized skills**, are provided by people who have those skills, *and* would typically need to be purchased if not donated
 
 | Recognize | Do Not Recognize |
 |-----------|-----------------|
 | Professional services (legal, accounting, medical) | General volunteer time |
-| Skilled construction work | Board member service |
+| Work that builds or improves an asset | Ordinary board member service |
 | Specialized teaching | Fundraising event help (typically) |
 
 ### In-Kind Contributions
@@ -276,24 +292,26 @@ Recognize contributed services when:
 | Type | Recognition |
 |------|------------|
 | **Materials and supplies** | Fair value when received |
-| **Use of facilities** | Fair value of rent |
+| **Use of facilities** | Fair rental value (up to the fair value of the property) |
 | **Services** | Only if criteria met |
-| **Contributed art, collections** | Policy election available |
+| **Contributed art, collections** | Capitalization is a policy choice if the items meet the ASC 958 definition of a collection |
 
 ---
 
-## Common Peer Review Deficiencies - Nonprofits
+## Issues to Watch For in Peer Review - Nonprofits
+
+These are practice observations, not a published AICPA list or ranking.
 
 | Deficiency | Prevention |
 |------------|------------|
 | Missing or incorrect net asset classification | Understand restrictions; classify properly |
-| No functional expense matrix | Present expenses by function AND nature |
+| No functional and natural expense analysis | Present expenses by function AND nature in one location |
 | Missing liquidity disclosure | Include qualitative and quantitative information |
 | Improper contribution recognition | Assess conditions vs. restrictions |
 | No endowment disclosures | Include composition, policies, underwater funds |
 | Expense allocation not documented | Document methodology and rationale |
 | Related party transactions missed | Inquire about board member transactions |
-| Missing Form 990 reconciliation | Understand differences between GAAP and 990 |
+| Unexplained differences from Form 990 | Understand differences between GAAP and 990 (a reconciliation is not a GAAP or SSARS requirement) |
 
 ---
 
@@ -374,7 +392,7 @@ While not a GAAP requirement, understand that:
 | Form 990 Area | SSARS Relevance |
 |---------------|-----------------|
 | **Revenue recognition** | May differ from GAAP |
-| **Functional expenses** | Must reconcile to GAAP |
+| **Functional expenses** | Useful comparison; 990 rules differ from GAAP (for example, donated services are left out of 990 expenses) |
 | **Compensation** | Governance implications |
 | **Related parties** | Required disclosure |
 | **Governance policies** | May indicate control environment |
@@ -385,8 +403,8 @@ While not a GAAP requirement, understand that:
 
 1. **Two net asset classes** - Without and with donor restrictions
 2. **Understand restrictions vs. conditions** - Different recognition timing
-3. **Functional expenses are required** - Matrix presentation mandatory
-4. **Liquidity disclosure is new** - Required under ASU 2016-14
+3. **Expense analysis by function and nature is required** - The location is flexible
+4. **Liquidity disclosure is required** - Both qualitative and quantitative (ASU 2016-14)
 5. **Endowments need attention** - UPMIFA, underwater funds, spending policies
 6. **In-kind contributions are tricky** - Valuation and recognition criteria
 7. **Related parties are common** - Board members often have transactions
@@ -398,7 +416,8 @@ While not a GAAP requirement, understand that:
 - AICPA Audit and Accounting Guide: Not-for-Profit Entities
 - ASC 958 - Not-for-Profit Entities
 - ASU 2016-14 - Presentation of Financial Statements of NFP Entities
-- FASB NFP Resource Center
+- ASU 2020-07 - Contributed Nonfinancial Assets
+- ASC 972 - Common Interest Realty Associations (HOAs, condominiums)
 - State Nonprofit Associations
 - Form 990 Instructions
 

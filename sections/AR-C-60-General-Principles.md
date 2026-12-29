@@ -6,15 +6,17 @@ AR-C Section 60 establishes the general principles applicable to all engagements
 
 ---
 
-## 📜 Official AICPA Language
+## 📜 What the Standard Says (Paraphrased)
+
+This is our summary, not AICPA text. Paragraph numbers are left out because they changed when later SSARSs were codified. Check the [current AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective).
 
 ### Objective
 
-> "The objective of the accountant is to apply the requirements relevant to the engagement in accordance with this section." (AR-C 60.02)
+Perform each SSARS engagement according to the requirements that apply to it, and report or communicate accordingly.
 
 ### Scope
 
-> "This section applies to engagements performed in accordance with SSARS. When performing an engagement in accordance with SSARS, the accountant should have an understanding of the entire text of a section, including its application and other explanatory material, to understand its objectives and apply its requirements properly." (AR-C 60.01)
+AR-C 60 applies to every SSARS engagement. You are expected to understand the whole text of each relevant section, including the application material, so that you apply it properly.
 
 ---
 
@@ -25,7 +27,7 @@ AR-C Section 60 establishes the general principles applicable to all engagements
 AR-C 60 is the "umbrella" section that covers fundamental concepts applicable to ALL SSARS engagements. Think of it as the rules that apply regardless of whether you're preparing, compiling, or reviewing financial statements.
 
 **Key Takeaways:**
-1. You must understand the entire SSARS framework, not just the section for your specific engagement
+1. You must understand AR-C 60 *and* the full text of the section for your engagement
 2. Professional judgment is essential throughout every engagement
 3. Ethical requirements, including integrity and objectivity, always apply
 4. Quality management standards apply to SSARS engagements
@@ -37,8 +39,7 @@ AR-C 60 is the "umbrella" section that covers fundamental concepts applicable to
 
 ### 1. Ethical Requirements
 
-**Official Language:**
-> "The accountant should comply with relevant ethical requirements, including those pertaining to independence, when applicable." (AR-C 60.06)
+**In short:** Comply with the ethical requirements that apply, including independence where it is required. You must determine whether you are independent of the entity.
 
 **Plain English:**
 Every SSARS engagement requires you to follow the AICPA Code of Professional Conduct. This includes:
@@ -50,8 +51,7 @@ Every SSARS engagement requires you to follow the AICPA Code of Professional Con
 
 ### 2. Professional Judgment
 
-**Official Language:**
-> "The accountant should exercise professional judgment in planning and performing an engagement performed in accordance with SSARS." (AR-C 60.07)
+**In short:** Use professional judgment throughout the engagement.
 
 **Plain English:**
 You cannot just mechanically follow a checklist. Every situation requires thoughtful consideration of:
@@ -62,24 +62,32 @@ You cannot just mechanically follow a checklist. Every situation requires though
 
 ### 3. Conduct of the Engagement
 
-**Official Language:**
-> "The accountant should:
-> a. plan the engagement so that it will be performed effectively;
-> b. perform the engagement with professional competence; and
-> c. comply with the requirements of the applicable section that are relevant to the engagement." (AR-C 60.08)
+**In short:** Plan the work, do it competently, and meet every relevant requirement of the section that applies.
 
 **Plain English:**
 1. **Plan First** - Know what you're doing before you start
 2. **Be Competent** - Have the knowledge and skills needed
 3. **Follow the Rules** - Use the appropriate AR-C section requirements
 
-### 4. Documentation Requirements
+### 4. Engagement Partner's Responsibility for Quality (SSARS 26)
 
-**Official Language:**
-> "The accountant should prepare documentation sufficient to enable an experienced accountant, having no previous connection with the engagement, to understand the nature, timing, and extent of the procedures performed to comply with SSARS and applicable legal and regulatory requirements." (AR-C 60.12)
+For engagements for periods **beginning** on or after December 15, 2025:
+- The engagement partner has overall responsibility for managing and achieving quality on the engagement
+- Before dating the report, the partner determines whether relevant ethical requirements, including independence, were met
+- A technical correction removed the SSARS 25 requirement that a *review* engagement letter be obtained before the review starts. A signed letter is still required, and getting it first is still the safest practice
+
+Source: [SSARS No. 26](https://assets.ctfassets.net/rb9cdnjh59cm/3de2ucl8GiBDR19TLMp9yP/f38dfa742630038cbf1e63ca4a167065/ssars-26.pdf)
+
+### 5. Acceptance and Continuance
+
+Do not accept (or continue) an engagement if, for example, you have reason to believe that ethical or independence requirements will not be met, that needed information will be unavailable or unreliable, or that management lacks integrity.
+
+### 6. Documentation Requirements
+
+**In short:** What you must document is set by the section for the service: AR-C 70, 80, 90 or 120. The test of whether an experienced accountant with no previous connection could follow the file is the standard for **reviews**. It is a good goal for the others.
 
 **Plain English:**
-Your documentation should be complete enough that another CPA could:
+Aim for documentation complete enough that another CPA could:
 - Pick up your files
 - Understand what you did
 - Understand why you did it
@@ -93,27 +101,24 @@ Your documentation should be complete enough that another CPA could:
 
 | Element | Description | Requirement Level |
 |---------|-------------|-------------------|
-| Engagement letter | Agreement with client | Required |
-| Procedures performed | Nature, timing, extent | Required |
-| Significant findings | Material issues identified | Required |
-| Conclusions reached | Professional judgments made | Required |
-| Report issued | Final deliverable | Required |
+| Engagement letter | Agreement signed by accountant and management | Required, all services |
+| Financial statements | Copy of what was prepared, compiled or reviewed | Required, all services |
+| Report issued | Final deliverable | Required, compilation and review |
+| Procedures performed | Nature, timing, extent | Required for reviews; good practice for others |
+| Significant findings | Material issues identified | Required for reviews; good practice for others |
+| Conclusions reached | Professional judgments made | Required for reviews; good practice for others |
 
 ### Documentation Timing
 
-**Official Language:**
-> "The accountant should assemble the documentation in an engagement file and complete the administrative process of assembling the final engagement file on a timely basis after the date of the report." (AR-C 60.13)
-
-**Plain English:**
 - Complete your documentation promptly after issuing the report
-- AICPA recommends 60-day assembly deadline
+- [SQMS No. 1](https://assets.ctfassets.net/rb9cdnjh59cm/6r2lyevVCQws0ij7ChdAFq/3a96e430f189b08abf4218ffbd3e7e16/sqms1.pdf) guidance: assembly is ordinarily not more than 60 days after the report date, unless law, regulation or firm policy sets another limit
 - Once assembled, don't delete or discard documentation before retention period ends
 
 ### Retention Requirements
 
-Per QM Standards and firm policies, typically:
-- Minimum 5 years from report date
-- State board rules may vary
+SQMS No. 1 leaves retention to law, regulation and firm judgment. There is no fixed AICPA number of years for SSARS files:
+- Five years from the report date is a common convention
+- Your state board may require a specific period; follow it
 - Consider client agreements
 - Consider insurance requirements
 
@@ -123,12 +128,14 @@ Per QM Standards and firm policies, typically:
 
 ### Firm Quality Standards
 
-SSARS engagements fall under the firm's quality management system:
-- Leadership responsibilities
+SSARS engagements, including preparations, fall under the firm's quality management system (SQMS No. 1). Firms had to have the system in place by December 15, 2025, and complete the first evaluation within one year after that. Its eight components:
+- The firm's risk assessment process
+- Governance and leadership
 - Relevant ethical requirements
 - Acceptance and continuance
 - Engagement performance
 - Resources
+- Information and communication
 - Monitoring and remediation
 
 ### Engagement Quality Reviews
@@ -149,7 +156,7 @@ For appropriate engagements, consider:
 |-------|------|
 | Preparation, compilation, review | Audit |
 | Governed by AR-C sections | Governed by AU-C sections |
-| Little to limited assurance | Reasonable assurance |
+| No assurance (preparation, compilation) or limited assurance (review) | Reasonable assurance |
 | Less complex procedures | More extensive testing |
 
 ### Interaction with Other AR-C Sections
@@ -162,6 +169,8 @@ AR-C 60 (General Principles)
     ├── AR-C 80 (Compilation)
     │
     ├── AR-C 90 (Review)
+    │
+    ├── AR-C 100 (International Reporting Issues)
     │
     └── AR-C 120 (Pro Forma)
 ```
@@ -176,9 +185,10 @@ AR-C 60 concepts apply to ALL of these sections!
 
 | Term | Definition |
 |------|------------|
-| **Accountant** | A practitioner (the term used in the Code of Professional Conduct) who performs SSARS engagements |
-| **Applicable Financial Reporting Framework** | The set of criteria used to prepare financial statements (GAAP, OCBOA, etc.) |
+| **Accountant** | The person performing the SSARS engagement (or, as the context requires, the firm) |
+| **Applicable Financial Reporting Framework** | The set of criteria used to prepare financial statements (GAAP, or a special purpose framework such as cash or tax basis) |
 | **Engagement Documentation** | The record of procedures performed, evidence obtained, and conclusions reached |
+| **Engagement Partner** | The partner or other person in the firm responsible for the engagement, its performance and the report |
 | **Management** | Those with executive responsibility for the entity's operations |
 | **Professional Judgment** | Application of relevant training, knowledge, and experience in making decisions |
 | **SSARS** | Statements on Standards for Accounting and Review Services |
@@ -193,7 +203,7 @@ AR-C 60 concepts apply to ALL of these sections!
 - [ ] Assess your competence to perform the engagement
 - [ ] Confirm you can comply with all applicable requirements
 - [ ] Consider independence requirements for the service type
-- [ ] Establish understanding with client (engagement letter)
+- [ ] Establish understanding with client (engagement letter signed by both parties)
 
 ### During the Engagement
 
@@ -203,10 +213,11 @@ AR-C 60 concepts apply to ALL of these sections!
 - [ ] Document procedures and conclusions
 - [ ] Consult when appropriate
 
-### After the Engagement
+### Completing the Engagement
 
+- [ ] Partner confirms ethical requirements were met before dating the report
+- [ ] Issue appropriate report (or statements with the no-assurance statement)
 - [ ] Assemble documentation timely
-- [ ] Issue appropriate report
 - [ ] Complete administrative matters
 - [ ] Maintain confidentiality
 - [ ] Retain documentation per policy
@@ -239,10 +250,10 @@ AR-C 60 concepts apply to ALL of these sections!
 
 ## 📖 AICPA Resources
 
-- [SSARS Full Text](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars)
-- [AR-C Section 60 Full Text](https://www.aicpa.org/resources/download/aicpa-professional-standards)
-- [Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct)
-- [Quality Management Standards](https://www.aicpa.org/resources/article/quality-management)
+- [AR-C sections currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
+- [SSARS No. 26](https://assets.ctfassets.net/rb9cdnjh59cm/3de2ucl8GiBDR19TLMp9yP/f38dfa742630038cbf1e63ca4a167065/ssars-26.pdf)
+- [Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct)
+- [Quality Management Standards at a Glance](https://assets.ctfassets.net/rb9cdnjh59cm/3sL6AeqxilZ6eclN6fiXkh/15297234cc3fcf853b657a42a20a37a0/Quality-Management-Standards-At-a-Glance.pdf)
 
 ---
 
@@ -265,9 +276,9 @@ AR-C 60 concepts apply to ALL of these sections!
 
 **Application of AR-C 60:**
 1. **Professional Judgment** - Determine significance of errors
-2. **Communicate** - Discuss findings with management
+2. **Communicate** - Discuss findings with management and propose corrections
 3. **Document** - Record your findings and conclusions
-4. **Consider Impact** - How does this affect the engagement?
+4. **Consider Impact** - If not corrected, disclose the departure in the report, or withdraw if that is not enough
 5. **Ethical Requirements** - Maintain integrity in your response
 
 ---

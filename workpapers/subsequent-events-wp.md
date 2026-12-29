@@ -25,7 +25,11 @@
 | Type | Description | Treatment |
 |------|-------------|-----------|
 | **Type I - Recognized** | Events providing evidence of conditions that existed at balance sheet date | Adjust financial statements |
-| **Type II - Non-recognized** | Events providing evidence of conditions that arose after balance sheet date | Disclose if material |
+| **Type II - Non-recognized** | Events providing evidence of conditions that did not exist at balance sheet date but arose after it | Do not adjust. Disclose the nature of the event and an estimate of its financial effect (or that an estimate cannot be made) if omission would make the statements misleading |
+
+**Evaluation period:** most private companies evaluate through the date the statements are **available to be issued** and must disclose that date. SEC filers evaluate through the issuance date and do not disclose the date.
+
+**What SSARSs require:** in a review, inquire whether management has identified and addressed subsequent events, and ask management to consider any that come to your attention. Parts 3.1-3.3 go beyond that and are optional. A compilation requires no subsequent events procedures; record only what comes to your attention.
 
 ---
 
@@ -51,7 +55,7 @@
 
 ## Part 2: Subsequent Events Procedures
 
-### 2.1 Inquiries of Management (AR-C 90.26d)
+### 2.1 Inquiries of Management (AR-C 90, required for reviews)
 
 | Inquiry | Response |
 |---------|----------|
@@ -96,7 +100,7 @@
 
 ---
 
-## Part 3: Additional Procedures
+## Part 3: Additional Procedures (Optional)
 
 ### 3.1 Documents/Records Reviewed
 
@@ -166,8 +170,12 @@ _______________________________________________
 | 2 | | $ | ☐ Required ☐ Made |
 | 3 | | $ | ☐ Required ☐ Made |
 
-**If disclosure required but not made:**
+**If disclosure required but not made** (a departure from the framework):
 ```
+☐ Management asked to add the disclosure
+☐ Review: qualified or adverse conclusion
+☐ Compilation: departure paragraph added, or withdrew
+  (disclosure not required if substantially all disclosures omitted)
 Action taken: _______________________________________________
 ```
 
@@ -204,9 +212,8 @@ issued.
 ### 6.1 Overall Conclusion
 
 ```
-☐ No significant subsequent events identified
-  Financial statements appropriately reflect all events through
-  the report date.
+☐ No significant subsequent events came to our attention
+  through the report date.
 
 ☐ Type I events identified and adjusted
   Adjustments totaling $_______ were made to the financial statements.
@@ -214,7 +221,8 @@ issued.
 ☐ Type II events identified and disclosed
   Disclosures have been made in Note ___ to the financial statements.
 
-☐ Subsequent events requiring disclosure NOT properly disclosed
+☐ Subsequent events requiring adjustment or disclosure NOT properly
+  reflected - conclusion/report modified, or withdrew
   Effect on report: _______________________________________________
 ```
 
@@ -233,7 +241,7 @@ Management representation letter includes representations about:
 
 ### 7.1 Dual-Date Evaluation
 
-**If a significant subsequent event occurs between the original report date and financial statement issuance:**
+**If a fact becomes known after the report date but before the report is released:** you have no duty to keep performing procedures after the report date. But if you learn of such a fact, discuss it with management and determine whether the statements need revision. If management revises them, perform the review procedures needed on the revision, then either redate or dual-date the report. If management will not make a needed revision, modify the report or withdraw.
 
 ```
 ☐ Not applicable - no significant events after report date
@@ -241,8 +249,13 @@ Management representation letter includes representations about:
 ☐ Dual-dating considered:
   Original report date: _______________
   New event date: _______________
-  Decision: ☐ Dual-date report ☐ Update all subsequent events
+  Decision: ☐ Dual-date report (procedures after the original date are
+              limited to the revision in Note ___)
+            ☐ Redate report to later date (extend subsequent events
+              procedures and obtain an updated representation letter)
 ```
+
+**If a fact becomes known after the report is released:** AR-C 90 has further steps, including assessing whether people who have the statements are told not to rely on them. Consider legal advice.
 
 **If dual-dated, report wording:**
 ```
