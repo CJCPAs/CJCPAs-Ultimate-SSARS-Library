@@ -1,8 +1,10 @@
 # Review Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-These case studies present complex scenarios encountered in review engagements. Each case includes the situation, key issues, analysis, and recommended resolution.
+These hypothetical case studies present complex scenarios that can arise in review engagements. Each case includes the situation, key issues, analysis, and recommended resolution.
 
 ---
 
@@ -13,7 +15,7 @@ These case studies present complex scenarios encountered in review engagements. 
 During your review of PQR Distribution, your analytical procedures reveal:
 - Gross profit margin dropped from 32% to 18%
 - Revenue increased by 25%
-- Cost of goods sold increased by 55%
+- Cost of goods sold increased by 51%
 
 When you inquire, management says "That's just how it is this year." They offer no further explanation and become evasive when pressed.
 
@@ -31,8 +33,8 @@ When you inquire, management says "That's just how it is this year." They offer 
 - No corroborating information provided
 
 **Standards Application:**
-- AR-C 90.25: Analytical procedures designed to identify unusual relationships
-- AR-C 90.28: If results are inconsistent with expectations, make additional inquiries
+- AR-C 90: Analytical procedures are designed to identify unusual relationships and must address material items
+- AR-C 90: If results are inconsistent with expectations, inquire of management and perform other procedures as needed
 - Must obtain sufficient evidence to support conclusion
 
 **The Problem:**
@@ -67,9 +69,9 @@ When you inquire, management says "That's just how it is this year." They offer 
    - Issue appropriate report
 
 5. **If management remains unresponsive:**
-   - This is a scope limitation
-   - Cannot obtain limited assurance
-   - Consider qualified conclusion or withdrawal
+   - This is a scope limitation: you cannot obtain limited assurance
+   - **No review report can be issued. Withdraw.** A qualified conclusion is for a departure from the framework, not for missing evidence
+   - Consider whether evasiveness points to fraud or puts management's integrity in doubt
    - Document extensively
 
 ### Key Takeaway
@@ -98,8 +100,8 @@ You've completed all review procedures for STU Manufacturing. The financial stat
 - Owner is concerned about liability
 
 **Standards Application:**
-- AR-C 90.32: Accountant should REQUEST written representation
-- AR-C 90.34: If management does not provide representations, the accountant is unable to complete the engagement
+- AR-C 90: The accountant must obtain written representations, dated as of the date of the review report, for all periods covered by the report
+- AR-C 90: If management does not provide them, the accountant cannot issue the review report and should withdraw
 - This is a required element, not optional
 
 ### Resolution
@@ -118,13 +120,14 @@ You've completed all review procedures for STU Manufacturing. The financial stat
    - Standard professional requirement
 
 3. **Explore the concern:**
+   - Representations are usually qualified "to the best of our knowledge and belief"; does that settle it?
    - Why is management reluctant?
    - Are there specific representations they object to?
    - Is there an underlying issue they're hiding?
 
 4. **If still refuses:**
    - Withdraw from the engagement
-   - Consider stepping down to compilation (no rep letter required)
+   - Do **not** treat a compilation as an easy way out. A compilation does not itself need a representation letter, but the refusal raises doubts about the information and about management's integrity. Avoiding the letter is a poor reason to change the engagement. AR-C 80 and 90 (2021 text) do not address this switch directly, but [practice guidance (2022)](https://www.tcvscpa.com/wp-content/uploads/2022/08/Handout-5.pdf) says the accountant is ordinarily precluded from issuing a compilation report on the same statements
    - Document the situation thoroughly
    - Consider implications for future relationship
 
@@ -160,7 +163,7 @@ During your review of VWX Services, you discover that the bookkeeper has been em
 - Prior year statements affected
 
 **Standards Application:**
-- AR-C 90.26(e): Inquire about knowledge of fraud or suspected fraud
+- AR-C 90: Inquire about knowledge of fraud or suspected fraud
 - Fraud affects reliability of financial statements
 - May affect prior periods compiled or reviewed
 - Consider communication and reporting obligations
@@ -171,13 +174,13 @@ During your review of VWX Services, you discover that the bookkeeper has been em
 
 1. **Immediate actions:**
    - Communicate to appropriate level of management
-   - If management is involved, communicate to those charged with governance
+   - If senior management is involved, communicate to those charged with governance; if the owner is involved, consider withdrawal and legal advice
    - Document the discovery and communications
 
 2. **Financial statement effects:**
    - Current year: Adjust for misappropriated amounts
    - Prior year: Consider restatement if comparative statements
-   - Expense vs. asset: Likely expensed when stolen
+   - The theft loss is recognized in the period it occurred; any insurance or restitution asset needs its own support
 
 3. **Prior period responsibilities:**
    - Consider effect on previously issued statements
@@ -187,12 +190,14 @@ During your review of VWX Services, you discover that the bookkeeper has been em
 4. **Current year review:**
    - Obtain explanation of how fraud occurred
    - Consider completeness of fraud amount
-   - Evaluate internal control deficiencies
+   - Consider telling management about control weaknesses you noticed (a review does not require you to evaluate internal control)
    - Consider disclosure requirements
 
 5. **Reporting considerations:**
-   - May need emphasis of matter paragraph
-   - Consider whether qualified conclusion needed
+   - May add an emphasis-of-matter paragraph
+   - Qualified or adverse conclusion if the statements are materially misstated and not corrected
+   - Withdraw if you cannot obtain enough evidence about the extent of the fraud
+   - Obtain representations covering the fraud
    - Ensure adequate disclosure
    - Consider consultation with legal counsel
 
@@ -233,7 +238,7 @@ The owner insists they'll "turn it around" and doesn't want any "going concern s
 - Management resists going concern disclosure
 
 **Standards Application:**
-- AR-C 90.26(j): Inquire about going concern
+- AR-C 90: Inquire about going concern
 - Management must evaluate per ASC 205-40
 - Substantial doubt must be disclosed
 - Management's plans must be evaluated
@@ -267,15 +272,16 @@ The owner insists they'll "turn it around" and doesn't want any "going concern s
 5. **Report options:**
 
    **If properly disclosed:**
-   - May add emphasis of matter paragraph (optional)
    - Unmodified conclusion
+   - If substantial doubt remains after management's plans: a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" is **required** (it is not an optional emphasis-of-matter paragraph)
+   - If management's plans alleviate the doubt: an emphasis-of-matter paragraph is optional
 
    **If management refuses disclosure:**
    - Qualified conclusion for departure from GAAP
-   - Describe the conditions and omission
+   - Describe the conditions and omission in a Basis for Qualified Conclusion section placed before the conclusion
 
    **If pervasive and no disclosure:**
-   - Consider adverse conclusion
+   - Adverse conclusion (allowed since SSARS 25)
    - Consider withdrawal
 
 ### Key Takeaway
@@ -302,7 +308,7 @@ You're performing a review of BCD Wholesale, a distributor with $2 million in in
 - Material inventory ($2M, 40% of assets)
 - Review started after year-end
 - No documentation of count procedures
-- Unable to verify existence or valuation
+- No support beyond management's word for existence or valuation
 
 **Standards Application:**
 - AR-C 90: Reviews consist of inquiry and analytical procedures
@@ -331,10 +337,11 @@ You're performing a review of BCD Wholesale, a distributor with $2 million in in
    - Issue standard review report
    - Obtain specific representations about inventory
 
-4. **If scope limitation exists:**
-   - Modify report for scope limitation
-   - Qualified conclusion describing limitation
-   - Describe possible effects
+4. **If you still cannot obtain sufficient appropriate review evidence:**
+   - Do **not** issue a review report, qualified or otherwise
+   - Withdraw from the review engagement
+   - Consider with the client, and with legal counsel if needed, whether another service is appropriate and whether there is a reasonable justification for the change
+   - Document the limitation, what you tried and your conclusion
 
 5. **Consider engagement acceptance policies:**
    - For future engagements, discuss timing
@@ -343,7 +350,7 @@ You're performing a review of BCD Wholesale, a distributor with $2 million in in
 
 ### Key Takeaway
 
-While physical observation isn't required in a review, you must obtain sufficient evidence for limited assurance. If you can't, it's a scope limitation requiring report modification.
+While physical observation isn't required in a review, you must obtain sufficient evidence for limited assurance. If you can't, there is no report to modify: you withdraw. Qualified and adverse conclusions are only for departures from the framework.
 
 ---
 
@@ -368,7 +375,7 @@ During your review of EFG Holdings, you discover the company purchased a buildin
 - $300,000 potential overpayment
 
 **Standards Application:**
-- AR-C 90.26(g): Inquire about related party transactions
+- AR-C 90: Inquire about related party transactions, and the nature of significant transactions outside the normal course of business
 - GAAP requires disclosure of related party transactions
 - Material transactions should disclose terms and amounts
 - Consider whether substance is appropriately reflected
@@ -392,11 +399,11 @@ During your review of EFG Holdings, you discover the company purchased a buildin
    - Nature of relationship
    - Description of transaction
    - Terms and amounts
-   - May need to disclose if not arm's length
+   - The note may say the terms were arm's length only if management can substantiate it (ASC 850)
 
 4. **If terms are not arm's length:**
    - Consider if excess is disguised compensation/distribution
-   - Consider if asset should be recorded at fair value
+   - Consider whether the building should be recorded at less than the price paid, with the excess treated as compensation or a distribution
    - Ensure disclosure is adequate
 
 5. **Report considerations:**
@@ -420,7 +427,7 @@ You've been engaged to perform a review for HIJ Corporation, a new client. The p
 
 ### Key Issues
 
-1. What are predecessor communication requirements for reviews?
+1. Is communication with the predecessor required for a review?
 2. What if the predecessor won't communicate?
 3. Should you accept the engagement?
 
@@ -433,9 +440,8 @@ You've been engaged to perform a review for HIJ Corporation, a new client. The p
 - Unknown what issues existed
 
 **Standards Application:**
-- AR-C 90.16-17: Inquire of predecessor about whether to accept
-- Communication is required before acceptance
-- Predecessor may be limited by confidentiality
+- Unlike an audit, SSARSs do not require communication with a predecessor accountant before accepting a review, compilation or preparation engagement ([AICPA staff presentation on SSARS 21](https://www.agacgfm.org/Images/ChapterWebsites/Central-Ohio-Chapter/libraries/files/T10_Update%20on%20Standards%20for%20Attestation%20Engagements%20and%20Reviews%2c%20Compilations%2c%20and%20Financial%20Statement%20Preparation%20Engagements%20Mike%20Glynn.pdf)). It is still good practice, and your firm's acceptance policy may require it
+- The predecessor needs the client's consent to share confidential client information
 - Consider implications of no response
 
 ### Resolution
@@ -473,7 +479,7 @@ You've been engaged to perform a review for HIJ Corporation, a new client. The p
 
 ### Key Takeaway
 
-Predecessor communication is required but lack of response doesn't preclude acceptance. Use alternative procedures to evaluate the client, and document your acceptance decision thoroughly.
+Predecessor communication is good practice, not a SSARS requirement, and a lack of response doesn't preclude acceptance. Use alternative procedures to evaluate the client, and document your acceptance decision thoroughly.
 
 ---
 
@@ -481,7 +487,7 @@ Predecessor communication is required but lack of response doesn't preclude acce
 
 ### Scenario
 
-You're in the middle of a review engagement for KLM Consulting when you discover your firm provided bookkeeping services that impair independence. The bookkeeping was done by another department without your knowledge. The client needs financial statements next week for a bank.
+You're in the middle of a review engagement for KLM Consulting when you discover another department of your firm has been running the client's books, approving payments and making accounting decisions with no client oversight. The client needs financial statements next week for a bank.
 
 ### Key Issues
 
@@ -493,15 +499,15 @@ You're in the middle of a review engagement for KLM Consulting when you discover
 
 **The Facts:**
 - Independence impaired during engagement
-- Bookkeeping services provided by firm
+- Firm assumed management responsibilities along with bookkeeping (bookkeeping alone, with proper client oversight, would not automatically impair independence)
 - Client needs statements urgently
 - Review cannot be completed
 
 **Standards Application:**
-- AR-C 90.18-19: Must be independent for review
+- AR-C 90: Must be independent for review
 - If not independent, cannot issue review report
 - AR-C 80: Compilation doesn't require independence
-- Step-down is permitted
+- A change to a compilation is permitted if there is a reasonable justification
 
 ### Resolution
 
@@ -520,11 +526,13 @@ You're in the middle of a review engagement for KLM Consulting when you discover
    - Obtain new engagement letter for compilation
    - Explain to client the change in service
    - Client must understand difference in assurance
+   - Confirm the bank will accept a compilation
 
 4. **Compilation report requirements:**
    - Disclose lack of independence
    - "We are not independent with respect to KLM Consulting"
-   - Cannot disclose reason for lack of independence
+   - Giving the reason is optional; if any reason is given, all reasons must be included
+   - Do not mention the original review engagement or the review procedures already performed
 
 5. **Documentation:**
    - Document discovery of impairment
@@ -548,11 +556,11 @@ When independence is impaired, you MUST stop the review. Stepping down to compil
 1. **Analytical procedures must be pursued** - Unexpected results require explanation
 2. **Representation letter is mandatory** - No letter = no report
 3. **Fraud requires action** - Communicate, evaluate, consider effects
-4. **Going concern is your responsibility** - Ensure proper evaluation and disclosure
-5. **Scope limitations affect the report** - Modify when evidence is insufficient
+4. **Going concern needs action** - Management evaluates and discloses; you inquire, consider and report, with a required section if doubt remains
+5. **Scope limitations mean no report** - Withdraw when evidence is insufficient
 6. **Related parties need scrutiny** - Inquire about substance and terms
-7. **Predecessor communication is required** - But absence doesn't preclude acceptance
-8. **Independence is non-negotiable** - Step down if impaired
+7. **Predecessor communication is good practice** - Not required by SSARSs
+8. **Independence is non-negotiable** - No review report if impaired
 
 ---
 

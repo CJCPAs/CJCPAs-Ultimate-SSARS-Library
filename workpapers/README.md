@@ -1,8 +1,10 @@
 # SSARS Workpaper Examples
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-This section provides comprehensive example workpapers demonstrating proper documentation for SSARS engagements. These examples illustrate the level of documentation expected by peer reviewers and show how to document procedures, findings, and conclusions.
+This section provides example workpapers for SSARS engagements. They show one way to document procedures, findings, and conclusions. Entities, people, and amounts are fictional. Using these forms does not by itself satisfy the standards or guarantee a peer review result.
 
 Each workpaper includes:
 - Pre-filled example entries showing proper documentation
@@ -33,15 +35,15 @@ Each workpaper includes:
 
 | Workpaper | Description |
 |-----------|-------------|
-| [Review Inquiries](review-inquiries-wp.md) | AR-C 90.26 management inquiry documentation |
+| [Review Inquiries](review-inquiries-wp.md) | AR-C 90 management inquiry documentation |
 | [Review Analytical Procedures](review-analytical-procedures-wp.md) | Complete analytical procedures documentation |
 
 ### Special Considerations
 
 | Workpaper | Description | Reference |
 |-----------|-------------|-----------|
-| [Going Concern Evaluation](going-concern-evaluation-wp.md) | Going concern assessment per ASC 205-40 | AR-C 90.26(j) |
-| [Subsequent Events](subsequent-events-wp.md) | Subsequent events evaluation per ASC 855 | AR-C 90.26(l) |
+| [Going Concern Evaluation](going-concern-evaluation-wp.md) | Going concern assessment per ASC 205-40 | AR-C 90, going concern |
+| [Subsequent Events](subsequent-events-wp.md) | Subsequent events evaluation per ASC 855 | AR-C 90, subsequent events |
 
 ### Engagement Completion
 
@@ -61,6 +63,8 @@ Each workpaper includes:
 ## Documentation Standards
 
 ### What Makes Good Documentation?
+
+This is the AR-C 90 standard for **reviews**. Preparation and compilation engagements require less: at minimum the signed engagement letter and a copy of the financial statements, plus the report for a compilation. Many of these workpapers go beyond those minimums as good practice.
 
 Documentation should be sufficient to enable an **experienced accountant**, having no previous connection with the engagement, to understand:
 - The **procedures performed**
@@ -99,4 +103,4 @@ Before using these templates:
 - Ensure compliance with your firm's QM policies
 - Consult with your firm's technical resources for complex situations
 
-This is an open source, community-driven project. If you find errors or have suggestions for improvement, please [open an issue](../../issues) or submit a pull request.
+This is an open source, community-driven project. If you find errors or have suggestions for improvement, please [open an issue](../../../issues) or submit a pull request.

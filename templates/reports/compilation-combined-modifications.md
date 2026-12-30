@@ -9,6 +9,10 @@ Use this report when multiple modifications are needed, such as:
 
 ---
 
+> **Compare before you use it.** This template follows the form in common use under AR-C 80. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
+
+---
+
 ## Template 1: Disclosures Omitted + Not Independent
 
 ```
@@ -31,7 +35,7 @@ and Review Services promulgated by the Accounting and Review Services Committee
 of the AICPA. I (We) did not audit or review the financial statements nor was
 (were) I (we) required to perform any procedures to verify the accuracy or
 completeness of the information provided by management. I (We) do not express an
-opinion, a conclusion, nor provide any form of assurance on these financial
+opinion, a conclusion, nor provide any assurance on these financial
 statements.
 
 Management has elected to omit substantially all the disclosures and the statement
@@ -77,15 +81,16 @@ promulgated by the Accounting and Review Services Committee of the AICPA. I (We)
 did not audit or review the financial statements nor was (were) I (we) required to
 perform any procedures to verify the accuracy or completeness of the information
 provided by management. I (We) do not express an opinion, a conclusion, nor provide
-any form of assurance on these financial statements.
+any assurance on these financial statements.
 
 As disclosed in Note X to the financial statements, accounting principles generally
 accepted in the United States of America require that [describe the departure, such
 as "land be stated at cost" or "inventory be stated at the lower of cost or net
 realizable value"]. Management has informed us that [describe what management has
 done, such as "the land is stated at appraised value" or "the inventory is stated
-at cost, which exceeds net realizable value"]. The effects of this departure on the
-financial statements have not been determined [OR describe the effects if known].
+at cost, which exceeds net realizable value"]. Management has not determined the
+effects of this departure on the financial statements [OR describe the effects if
+management has determined them or you know them].
 
 I am (We are) not independent with respect to [Company Name].
 
@@ -121,7 +126,7 @@ and Review Services promulgated by the Accounting and Review Services Committee
 of the AICPA. I (We) did not audit or review the financial statements nor was
 (were) I (we) required to perform any procedures to verify the accuracy or
 completeness of the information provided by management. I (We) do not express an
-opinion, a conclusion, nor provide any form of assurance on these financial
+opinion, a conclusion, nor provide any assurance on these financial
 statements.
 
 Management has elected to omit substantially all the disclosures and the statement
@@ -134,8 +139,8 @@ informed about such matters.
 
 Accounting principles generally accepted in the United States of America require
 that [describe the departure]. Management has informed us that [describe what was
-done]. The effects of this departure on the financial statements have not been
-determined.
+done]. Management has not determined the effects of this departure on the financial
+statements [OR describe the effects if known].
 
 I am (We are) not independent with respect to [Company Name].
 
@@ -156,7 +161,10 @@ When combining modifications, use this order:
 1. **Standard opening paragraph** (management responsibility, compilation performed, no assurance)
 2. **Disclosure omission paragraph** (if applicable)
 3. **Known departure paragraph(s)** (if applicable)
-4. **Independence disclosure** (if not independent) - ALWAYS LAST
+4. **Special purpose framework and supplementary information paragraphs** (if applicable)
+5. **Independence disclosure** (if not independent) - ALWAYS LAST
+
+AR-C 80 requires the independence disclosure to be the final paragraph. The order of the others is a convention.
 
 ---
 
@@ -164,25 +172,29 @@ When combining modifications, use this order:
 
 ### Multiple Departures
 
-If there are multiple departures from the framework, each should be described in a separate paragraph.
+Describe departures in a paragraph separate from the standard paragraph. Giving each departure its own paragraph is clearest.
+
+**Never say the financial statements are "not in accordance with" the framework.** That would be tantamount to an adverse opinion. If describing the departures cannot adequately convey the problems with the statements as a whole, withdraw.
 
 ### Independence Disclosure
 
 - Always the final paragraph
-- Never disclose the reason for lack of independence
-- Use exact language: "I am (We are) not independent with respect to [Company Name]."
+- Suggested language: "I am (We are) not independent with respect to [Company Name]."
+- Giving the reason is optional; if you give any reason, give all of them
 
 ### Effects of Departures
 
 State either:
-- The effects of the departure (if known and quantifiable)
-- "The effects of this departure on the financial statements have not been determined" (if not known)
+- The effects of the departure (if management has determined them or you know them from your procedures)
+- "Management has not determined the effects of this departure on the financial statements" (otherwise). You are not required to determine them
+
+In Template 2, delete "As disclosed in Note X to the financial statements" if the notes do not disclose the departure.
 
 ---
 
 ## Key Elements Checklist
 
-- [ ] Appropriate addressee
+- [ ] Addressee (optional; AR-C 80 does not require a title or addressee)
 - [ ] Company name
 - [ ] Financial statements identified
 - [ ] Statement date(s) and period(s)
@@ -192,7 +204,7 @@ State either:
 - [ ] Statement that no assurance is provided
 - [ ] Disclosure omission paragraph (if applicable)
 - [ ] Known departure paragraph(s) (if applicable)
-- [ ] Effects of departure stated or indicated as undetermined
+- [ ] Effects of departure stated, or stated as not determined by management
 - [ ] Independence disclosure (if not independent) - LAST
 - [ ] Signature
 - [ ] City and state
@@ -201,3 +213,7 @@ State either:
 ---
 
 **Return to:** [Report Templates Index](README.md) | [AR-C 80 Section](../../sections/AR-C-80-Compilation-Engagements.md)
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

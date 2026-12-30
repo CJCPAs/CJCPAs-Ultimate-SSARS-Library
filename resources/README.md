@@ -1,5 +1,7 @@
 # SSARS Resources
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This directory contains supplemental resources for SSARS practitioners, including links to official AICPA materials and guidance on avoiding common deficiencies.
@@ -12,6 +14,7 @@ This directory contains supplemental resources for SSARS practitioners, includin
 |----------|-------------|
 | [AICPA Resources](aicpa-resources.md) | Official AICPA links and references |
 | [Peer Review Alerts](peer-review-alerts.md) | Common deficiencies and how to avoid them |
+| [Glossary](glossary.md) | SSARS and accounting terms |
 
 ---
 
@@ -19,10 +22,10 @@ This directory contains supplemental resources for SSARS practitioners, includin
 
 | Resource | Purpose |
 |----------|---------|
-| [SSARS Standards](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars) | Full text of SSARS |
-| [Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct) | Ethics and independence |
-| [Peer Review Program](https://www.aicpa.org/resources/article/aicpa-peer-review-program) | Peer review information |
-| [ARSC](https://www.aicpa.org/resources/article/accounting-and-review-services-committee) | Standard-setting body |
+| [SSARSs currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) | Full text of SSARS |
+| [Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct) | Ethics and independence |
+| [Peer Review Program](https://www.aicpa-cima.com/resources/article/aicpa-peer-review-program) | Peer review information |
+| [ARSC](https://www.aicpa-cima.com/resources/article/accounting-and-review-services-committee) | Standard-setting body |
 
 ---
 

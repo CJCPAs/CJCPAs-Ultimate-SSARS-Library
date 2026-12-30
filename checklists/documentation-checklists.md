@@ -1,14 +1,18 @@
 # Documentation Checklists for SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Proper documentation is essential for all SSARS engagements. This comprehensive checklist covers documentation requirements for preparation, compilation, and review engagements.
+Proper documentation is essential for all SSARS engagements. This checklist covers documentation requirements for preparation, compilation, and review engagements.
 
 ---
 
-## General Documentation Requirements (AR-C 60)
+## General Documentation Guidance
 
-### Standard for All SSARS Engagements
+### Documentation Standard
+
+The "experienced accountant" test below is the standard for **reviews** (AR-C 90). For preparations and compilations the required minimum is smaller (the engagement letter, a copy of the financial statements and, for a compilation, a copy of the report), but this test is a sound goal for every file.
 
 Documentation should be sufficient to enable an **experienced accountant**, having no previous connection with the engagement, to understand:
 
@@ -20,13 +24,13 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 
 ### Documentation Timing
 
-- [ ] Documentation assembled within **60 days** of report date
-- [ ] No documentation added after assembly deadline (except administrative changes)
-- [ ] Changes after assembly appropriately documented
+- [ ] Documentation assembled ordinarily not more than **60 days** after the report date (guidance in [SQMS No. 1](https://assets.ctfassets.net/rb9cdnjh59cm/6r2lyevVCQws0ij7ChdAFq/3a96e430f189b08abf4218ffbd3e7e16/sqms1.pdf)), or sooner if law or firm policy requires
+- [ ] Nothing deleted or discarded after assembly until the retention period ends
+- [ ] Any addition or change after assembly documented: what, who, when and why
 
 ### Retention Requirements
 
-- [ ] Minimum **5 years** from report date (check state board requirements)
+- [ ] Retention period set by firm policy and at least as long as your state board or other law requires (five years is a common convention, not an AICPA rule)
 - [ ] Consider firm policy requirements
 - [ ] Consider insurance requirements
 - [ ] Consider client agreements
@@ -38,21 +42,24 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 ### Required Documentation
 
 #### Engagement Agreement
-- [ ] Engagement letter signed by client
+- [ ] Engagement letter signed by **both** the accountant and management
 - [ ] Engagement letter includes:
   - [ ] Objective and scope of engagement
   - [ ] Management's responsibilities
+  - [ ] Management's agreement that each page will state that no assurance is provided (or that a disclaimer will be issued)
   - [ ] Accountant's responsibilities
   - [ ] Limitations of engagement
   - [ ] Financial reporting framework
-  - [ ] Legend requirement
+  - [ ] Whether the statements will contain known departures or omit substantially all disclosures
 
 #### Financial Statements
 - [ ] Copy of prepared financial statements
-- [ ] Legend on each page: "No assurance is provided on these financial statements"
+- [ ] Statement on each page, for example: "No assurance is provided on these financial statements" (if this is not possible: issue a disclaimer, perform a compilation, or withdraw)
+- [ ] Omission of substantially all disclosures disclosed in the statements or an accompanying disclaimer (if applicable)
+- [ ] Known departures disclosed in the statements themselves, on the face or in a note (if applicable)
 - [ ] Financial reporting framework correctly identified
 
-#### Understanding of Framework
+#### Understanding of Framework (required to have; good practice to document)
 - [ ] Documentation of accountant's understanding of:
   - [ ] Applicable financial reporting framework
   - [ ] Significant accounting policies
@@ -82,21 +89,20 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 ### Required Documentation
 
 #### Engagement Agreement
-- [ ] Engagement letter signed by client
+- [ ] Engagement letter signed by **both** the accountant and management
 - [ ] Engagement letter includes:
   - [ ] Objective and scope of engagement
   - [ ] Management's responsibilities
   - [ ] Accountant's responsibilities
   - [ ] Limitations of engagement
   - [ ] Financial reporting framework
-  - [ ] Expected form and content of report
+  - [ ] Expected form and content of report, and that the report may differ if circumstances change
+  - [ ] Known departures, omitted disclosures, or lack of independence, if expected
 
-#### Understanding of Entity
-- [ ] Nature of entity and its business
-- [ ] Industry considerations
-- [ ] Organizational structure
-- [ ] Significant accounting policies
-- [ ] Sufficient to identify where misstatements may arise
+#### Understanding of Framework and Policies
+- [ ] Applicable financial reporting framework (required)
+- [ ] Significant accounting policies (required)
+- [ ] Nature of entity, industry, and organizational structure (useful background; not an AR-C 80 requirement)
 
 #### Reading the Financial Statements
 - [ ] Evidence that accountant read the financial statements
@@ -112,7 +118,8 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 - [ ] Documentation of independence evaluation
 - [ ] If not independent:
   - [ ] Documentation of lack of independence
-  - [ ] Report modified to disclose
+  - [ ] Report states the lack of independence
+  - [ ] If any reason is given, all reasons are included
 
 #### Significant Matters
 - [ ] Any departures from framework identified
@@ -121,7 +128,7 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 - [ ] Report modifications for departures
 
 #### Optional but Recommended
-- [ ] Management representation letter (not required but recommended)
+- [ ] Management representation letter (not required)
 - [ ] Summary of significant accounting policies
 - [ ] Working trial balance
 - [ ] Adjusting entries
@@ -165,14 +172,14 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 ### Required Documentation
 
 #### Engagement Agreement
-- [ ] Engagement letter signed by client
+- [ ] Engagement letter signed by **both** the accountant and management
 - [ ] Engagement letter includes:
   - [ ] Objective and scope of engagement
   - [ ] Management's responsibilities
   - [ ] Accountant's responsibilities
   - [ ] Limitations of engagement
   - [ ] Financial reporting framework
-  - [ ] Expected form of report
+  - [ ] Expected form of report, and that the report may differ if circumstances change
   - [ ] Management representation letter requirement
 
 #### Independence
@@ -180,12 +187,17 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 - [ ] Independence assessed and confirmed
 - [ ] No threats identified OR safeguards applied
 
+#### Materiality
+- [ ] Materiality determined for the financial statements as a whole and applied in designing procedures and evaluating results (AR-C 90, SSARS 25)
+- [ ] Benchmark, percentage and reasoning recorded (good practice; no form is prescribed)
+- [ ] Revised if new information would have changed it
+
 #### Understanding of Entity and Environment
 - [ ] Industry factors
 - [ ] Entity operations and activities
 - [ ] Ownership and governance structure
 - [ ] Accounting policies and practices
-- [ ] Understanding of internal control (general)
+- [ ] General awareness of the accounting system and records (a review does not require testing or evaluating internal control)
 - [ ] Areas of higher risk identified
 
 #### Analytical Procedures
@@ -203,7 +215,13 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 - [ ] Inquiries made of management documented
 - [ ] Required inquiry topics covered:
   - [ ] Financial statement preparation
+  - [ ] Unusual or complex situations
+  - [ ] Significant transactions, especially near period end or outside the normal course of business
   - [ ] Changes in business activities
+  - [ ] Status of uncorrected misstatements from earlier engagements
+  - [ ] Questions that came up while applying review procedures
+  - [ ] Actions at owner and board meetings
+  - [ ] Commitments and contingencies
   - [ ] Subsequent events
   - [ ] Fraud or suspected fraud
   - [ ] Noncompliance with laws
@@ -216,20 +234,23 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 #### Management Representation Letter
 - [ ] Signed representation letter obtained
 - [ ] Dated same date as review report
-- [ ] Includes all required representations
+- [ ] Includes all required representations, including management's belief that the effects of uncorrected misstatements are immaterial, with a summary included or attached
+- [ ] Covers **every period** covered by the report, not only the current year
+- [ ] In hand, signed, before the report is released
 - [ ] Signed by appropriate management
 
 #### Financial Statements and Report
 - [ ] Copy of reviewed financial statements
 - [ ] Complete notes to financial statements
 - [ ] Review report
-- [ ] Appropriate conclusion (unmodified, qualified, adverse)
+- [ ] Appropriate conclusion (unmodified, or qualified/adverse for framework departures; if evidence is insufficient, withdraw)
 
 #### Significant Matters
 - [ ] All significant matters documented
 - [ ] Communications with management documented
 - [ ] Departures identified and addressed
 - [ ] Emphasis of matter considerations
+- [ ] Separate going concern section included if substantial doubt remains
 
 ### Review Engagement File Contents Checklist
 
@@ -243,7 +264,8 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 | **Understanding** | | | |
 | Understanding of entity documented | [ ] | [ ] | |
 | Industry knowledge documentation | [ ] | [ ] | |
-| Internal control understanding | [ ] | [ ] | |
+| Materiality determination | [ ] | [ ] | |
+| Awareness of accounting system and records | [ ] | [ ] | |
 | Risk areas identified | [ ] | [ ] | |
 | Accounting policies documented | [ ] | [ ] | |
 | **Analytical Procedures** | | | |
@@ -271,6 +293,7 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 | Appropriate conclusion | [ ] | [ ] | |
 | Independence statement included | [ ] | [ ] | |
 | Departure disclosed (if applicable) | [ ] | [ ] | |
+| Going concern section (required if substantial doubt remains) | [ ] | [ ] | |
 | Emphasis paragraph (if applicable) | [ ] | [ ] | |
 | **Other** | | | |
 | Subsequent events evaluation | [ ] | [ ] | |
@@ -292,7 +315,7 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 2. No evidence of reading financial statements
 3. Missing independence assessment
 4. Independence disclosure omitted when not independent
-5. Inadequate understanding of entity documented
+5. Framework and significant accounting policies not understood
 
 ### Review Engagements
 1. No engagement letter
@@ -303,6 +326,8 @@ Documentation should be sufficient to enable an **experienced accountant**, havi
 6. Representation letter dated incorrectly
 7. Inquiries not documented
 8. No follow-up on differences documented
+9. Materiality not determined
+10. Representation letter covers only the current year of comparative statements
 
 ---
 

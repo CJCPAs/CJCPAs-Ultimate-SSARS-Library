@@ -9,6 +9,10 @@ Use this report when:
 
 ---
 
+> **Compare before you use it.** This template follows the form in common use under AR-C 80. It is an educational template, not AICPA text. Check it against the report illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) and tailor it to the engagement.
+
+---
+
 ## Report Template
 
 ```
@@ -32,7 +36,7 @@ promulgated by the Accounting and Review Services Committee of the AICPA. I (We)
 did not audit or review the financial statements nor was (were) I (we) required to
 perform any procedures to verify the accuracy or completeness of the information
 provided by management. I (We) do not express an opinion, a conclusion, nor provide
-any form of assurance on these financial statements.
+any assurance on these financial statements.
 
 I am (We are) not independent with respect to [Company Name].
 
@@ -55,21 +59,28 @@ The final paragraph **must** include:
 I am (We are) not independent with respect to [Company Name].
 ```
 
-### What NOT to Include
+### Giving the Reason Is Optional
 
-**Do NOT disclose the reason for lack of independence.** Per AR-C 80.21:
+AR-C 80 lets you describe why independence is impaired. It does not require it. **If you give any reason, you must give all of them.** Leaving one out makes the disclosure incomplete.
 
-INCORRECT examples (do not use):
-- "I am not independent because I own stock in the company."
-- "We are not independent due to bookkeeping services provided."
-- "We are not independent because my spouse is employed by the company."
+Either of these is acceptable:
 
-CORRECT:
-- "I am (We are) not independent with respect to [Company Name]." (Full stop)
+```
+I am (We are) not independent with respect to [Company Name].
+```
+
+```
+I am (We are) not independent with respect to [Company Name] as of and for the
+year ended December 31, 20XX, because [a member of the engagement team had a
+direct financial interest in [Company Name]] [and because (describe each
+additional reason)].
+```
+
+Decide as a firm which form you use, and apply it consistently.
 
 ### Title Consideration
 
-Note: When not independent, some practitioners omit "Independent" from the title:
+A title is not required. If you use one when you are not independent, do not include the word "Independent":
 - "ACCOUNTANT'S COMPILATION REPORT" (not independent)
 - "INDEPENDENT ACCOUNTANT'S COMPILATION REPORT" (independent)
 
@@ -77,7 +88,7 @@ Note: When not independent, some practitioners omit "Independent" from the title
 
 ## Key Elements Checklist
 
-- [ ] Appropriate addressee
+- [ ] Addressee (optional; AR-C 80 does not require a title or addressee)
 - [ ] Company name
 - [ ] Financial statements identified
 - [ ] Statement date(s) and period(s)
@@ -85,8 +96,8 @@ Note: When not independent, some practitioners omit "Independent" from the title
 - [ ] Reference to SSARS
 - [ ] Statement that no audit or review was performed
 - [ ] Statement that no assurance is provided
-- [ ] **Independence disclosure (required)**
-- [ ] **No reason for lack of independence (required)**
+- [ ] **Independence disclosure as the final paragraph (required)**
+- [ ] **If any reason is given, all reasons are given**
 - [ ] Signature
 - [ ] City and state
 - [ ] Report date
@@ -95,17 +106,22 @@ Note: When not independent, some practitioners omit "Independent" from the title
 
 ## Common Reasons for Lack of Independence
 
-(For your reference only - do NOT disclose in report)
+Whether a situation impairs independence depends on who is involved, when, and how much. Check the AICPA Code of Professional Conduct before concluding.
 
-- Financial interest in client
-- Immediate family member employed by client
-- Providing bookkeeping/write-up services
-- Loan to or from client
-- Acting as management
-- Significant business relationship
-- Former employee of client
-- Fee arrangements
+- Direct financial interest in client (or material indirect interest) held by a covered member
+- Immediate family member of a covered member employed by client in a key position
+- Performing management functions for the client
+- Nonattest services (including bookkeeping) performed **without** meeting the ET 1.295 requirements. Bookkeeping by itself does not automatically impair independence
+- Certain loans to or from client
+- Certain joint closely held investments or business relationships with client
+- Recent employment with client in a key position during the period covered
+- Contingent fee arrangements with an attest client that the Code prohibits
+- Threatened or actual litigation between firm and client
 
 ---
 
 **Return to:** [Report Templates Index](README.md) | [AR-C 80 Section](../../sections/AR-C-80-Compilation-Engagements.md)
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

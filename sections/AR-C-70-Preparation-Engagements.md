@@ -1,24 +1,30 @@
 # AR-C Section 70: Preparation of Financial Statements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 70 provides guidance for engagements to prepare financial statements for an entity. A preparation engagement is the most basic SSARS service level – the accountant assists management in presenting financial information in the form of financial statements without undertaking to provide any assurance on those financial statements.
 
 ---
 
-## 📜 Official AICPA Language
+## 📜 What the Standard Says (Paraphrased)
+
+This is our summary, not AICPA text. Paragraph numbers are left out because they changed when later SSARSs were codified. Check the [current AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective).
 
 ### Objective
 
-> "The objective of the accountant in a preparation engagement is to prepare financial statements in accordance with an applicable financial reporting framework based upon information provided by management. These standards do not require the accountant to verify the accuracy or completeness of the information provided by management or otherwise gather evidence to express an opinion or a conclusion on the financial statements." (AR-C 70.02)
+Prepare financial statements under a stated framework from information management provides. You are not required to verify that information or gather evidence.
 
 ### Scope
 
-> "This section applies when an accountant in public practice is engaged to prepare financial statements for an entity." (AR-C 70.01)
+AR-C 70 applies when an accountant in public practice is **engaged to prepare financial statements**. It generally does not apply when you are engaged to audit, review or compile those statements, when statements are prepared only for submission to taxing authorities or for inclusion in a personal financial plan, or when you only help with bookkeeping.
+
+**New exception (SSARS 27):** for statements for periods ending on or after December 15, 2026 (early application allowed), AR-C 70 is not required when the statements are prepared as part of a CS section 100 consulting engagement and preparing them is **not the primary objective**. That is a judgment you make and should document. Your firm's policy, insurer or state board may still expect AR-C 70. See [SSARS 27](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-27) and our [SSARS 27 guide](SSARS-27-Consulting-Services-Exemption.md).
 
 ### Definition of Preparation
 
-> "Preparation of financial statements is providing a nonattest service to an entity consisting of presenting to management or those charged with governance financial information that the entity has provided and formatted in the form of financial statements, without undertaking to provide any assurance that there are no material modifications that should be made to the financial statements in order for the statements to be in accordance with the applicable financial reporting framework." (AR-C 70.A1)
+A preparation engagement is a nonattest service: you put the entity's financial information into the form of financial statements, with no assurance and no report.
 
 ---
 
@@ -36,17 +42,13 @@ A preparation engagement is exactly what it sounds like – you're preparing fin
 
 **When to Use Preparation:**
 - Client needs internal financial statements
-- No third parties require assurance
-- Most cost-effective CPA service
+- No third party requires a CPA report or assurance (the client may still share the statements)
+- Usually the least expensive of the three SSARS services
 - Client wants professional presentation without review or compilation
 
 ---
 
 ## 🎯 Independence Requirements
-
-### Official Language
-
-> "When performing preparation engagements, the accountant is not required to be independent of the entity for which the accountant is preparing financial statements." (AR-C 70.05)
 
 ### Plain English
 
@@ -57,7 +59,7 @@ This means you can:
 - Have family relationships with client personnel
 - Have other relationships that would impair independence
 
-No disclosure of independence impairment is required in a preparation engagement.
+No disclosure of independence impairment is required in a preparation engagement. Integrity and objectivity still apply, and conflicts of interest may still need to be disclosed to the client.
 
 ---
 
@@ -65,19 +67,19 @@ No disclosure of independence impairment is required in a preparation engagement
 
 ### 1. Engagement Letter (Required)
 
-**Official Language:**
-> "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate, and document such agreed-upon terms in an engagement letter or other suitable written agreement." (AR-C 70.06)
+Agree on the terms with management (or those charged with governance) in a written engagement letter or other suitable written agreement. It must be signed by **both** the accountant (or firm) and management.
 
 **Required Contents:**
 
 | Element | Description |
 |---------|-------------|
 | **Objective and scope** | Prepare financial statements per specified framework |
-| **Management responsibilities** | Accuracy and completeness of information provided |
+| **Management responsibilities** | Choosing the framework; preparing and fairly presenting the statements; internal control; preventing and detecting fraud; compliance with laws; accuracy and completeness of information provided |
 | **Accountant responsibilities** | Prepare statements based on information provided |
 | **Limitations of engagement** | No assurance provided |
-| **Financial reporting framework** | GAAP, OCBOA, or other specified framework |
-| **Legend requirement** | Each page will include "no assurance" legend |
+| **Financial reporting framework** | GAAP or a special purpose framework (cash, tax, or other) |
+| **Legend requirement** | Management agrees each page will state that no assurance is provided, or that the accountant will issue a disclaimer |
+| **Departures and omissions** | Whether the statements will contain known departures or omit substantially all disclosures |
 
 ### 2. Understanding with Client
 
@@ -90,8 +92,7 @@ Before beginning, establish understanding of:
 
 ### 3. Performance Requirements
 
-**Official Language:**
-> "The accountant should possess an understanding of the applicable financial reporting framework and the significant accounting policies intended to be used in the preparation of the financial statements in order to prepare financial statements in accordance with the applicable financial reporting framework." (AR-C 70.07)
+**In short:** Understand the framework and the significant accounting policies well enough to prepare the statements. If information from management looks incorrect, incomplete or otherwise unsatisfactory, tell management and ask for better information.
 
 **Plain English:**
 You need to know:
@@ -103,8 +104,7 @@ You need to know:
 
 **This is Critical:**
 
-**Official Language:**
-> "The accountant should include a legend on each page of the financial statements indicating that 'no assurance is provided' on the financial statements." (AR-C 70.10)
+**In short:** Each page, including the notes, must state at a minimum that **no assurance is provided** on the financial statements. The accountant's name is not required.
 
 **Example Legend Wording:**
 ```
@@ -114,8 +114,25 @@ You need to know:
 Or:
 
 ```
-"These financial statements have not been subjected to an audit, 
-review, or compilation engagement, and no assurance is provided on them."
+"These financial statements have not been subjected to an audit or
+review or compilation engagement, and no assurance is provided on them."
+```
+
+**If you cannot put the statement on each page,** you must do one of these:
+1. Issue a **disclaimer** that makes clear no assurance is provided, or
+2. Perform a **compilation** under AR-C 80 instead, or
+3. **Withdraw** and tell management why
+
+**Illustrative disclaimer** (our wording; compare with AR-C 70). The [disclaimer template](../templates/reports/preparation-disclaimer.md) adds wording for omitted disclosures:
+```
+The accompanying financial statements of XYZ Company as of and for the
+year ended December 31, 20XX, were not subjected to an audit, review, or
+compilation engagement by me (us), and I (we) do not express an opinion,
+a conclusion, nor provide any assurance on them.
+
+[Signature of accounting firm or accountant]
+[City and state]
+[Date]
 ```
 
 **Placement:**
@@ -136,22 +153,24 @@ You may prepare financial statements with full GAAP (or other framework) disclos
 
 ### Without Disclosures (Substantially All Omitted)
 
-**Official Language:**
-> "When the accountant prepares financial statements that omit substantially all disclosures, the accountant is not required to disclose the omission of substantially all disclosures." (AR-C 70.A12)
+**Correction:** earlier versions of this page said the omission need not be disclosed. It must be.
 
 **Plain English:**
-You can prepare statements without any notes:
-- Common for internal use
-- No disclosure about the omission required
-- Legend still required on each page
+You can prepare statements without any notes, but:
+- **Disclose the omission** in the financial statements (on the face or in a selected note) or in an accompanying disclaimer. For example: "Substantially all disclosures required by [framework] are omitted."
+- Do not do it if the omission would make the statements misleading
+- State it in the engagement letter
+- The no-assurance statement is still required on each page
+- For a special purpose framework, the statements must still describe the framework used
 - Statement of cash flows may also be omitted
 
 ### Departure from Framework
 
 If the financial statements contain known departures from the framework:
-- Document your understanding of the departure
-- Consider the effect on the financial statements
-- The legend still applies
+- Discuss the departure with management first and suggest correcting it
+- If it stays, **disclose the material misstatement or departure** **in the financial statements**, on the face or in a note. A separate disclaimer or the no-assurance statement is not enough
+- Leaving out one or a few required notes is a departure, not the "substantially all" election
+- If management will not allow the disclosure, or the statements would be misleading, withdraw
 
 ---
 
@@ -159,10 +178,7 @@ If the financial statements contain known departures from the framework:
 
 ### Key Distinction from Compilation
 
-**Official Language:**
-> "The accountant is not required to issue a report on the financial statements when engaged to prepare financial statements." (AR-C 70.A2)
-
-**Plain English:**
+No report is issued, even when the statements will be used by third parties. The only exception is the disclaimer described above.
 
 | Preparation | Compilation |
 |-------------|-------------|
@@ -177,26 +193,23 @@ If the financial statements contain known departures from the framework:
 
 ### What to Document
 
-**Official Language:**
-> "The accountant should prepare documentation in connection with each preparation engagement that provides a sufficient record to document the engagement." (AR-C 70.11)
-
-**Required Documentation:**
+**What a Good File Contains:**
 
 | Element | Description |
 |---------|-------------|
 | **Engagement letter** | Signed agreement with client |
 | **Financial statements prepared** | Copy with legend on each page |
 | **Framework used** | Basis of accounting applied |
-| **Significant matters** | Any issues encountered |
+| **Significant matters** | Any issues encountered, consultations, and the reasons for any significant judgment |
 | **Understanding obtained** | Knowledge of client's business |
 
 ### Minimum Documentation
 
 At minimum, your file should contain:
-1. Engagement letter
-2. Copy of financial statements with legend
-3. Record of procedures performed
-4. Any communications with management
+1. Signed engagement letter
+2. Copy of financial statements with the no-assurance statement (and any disclaimer)
+
+Also keep a record of significant consultations, judgments and communications with management.
 
 ---
 
@@ -208,14 +221,17 @@ At minimum, your file should contain:
 - [ ] Assess competence to perform engagement
 - [ ] Understand financial reporting framework
 - [ ] Prepare and send engagement letter
-- [ ] Obtain signed engagement letter
+- [ ] Obtain signed engagement letter (both parties)
+- [ ] If relying on SSARS 27 instead, document why preparing the statements is not the primary objective
 
 ### During Engagement
 
 - [ ] Obtain information from management
 - [ ] Understand significant accounting policies
 - [ ] Prepare financial statements
-- [ ] Add legend to EACH page
+- [ ] Add legend to EACH page (or issue a disclaimer)
+- [ ] Disclose omission of substantially all disclosures, if applicable
+- [ ] Disclose known departures, if applicable
 - [ ] Review for obvious errors or omissions
 - [ ] Communicate any significant matters to management
 
@@ -230,6 +246,8 @@ At minimum, your file should contain:
 
 ## ⚠️ Common Peer Review Deficiencies
 
+A firm that does only preparation work need not enroll in peer review for AICPA membership, but if it is enrolled, its preparations are in scope ([AICPA Q&A](https://assets.ctfassets.net/rb9cdnjh59cm/76TEZGSn6C9DFvjn4U3RqW/73cf73b2399056a7ba04c390732eb031/questions-and-answers-about-the-aicpa-peer-review-program.pdf)). State boards may be stricter.
+
 ### Legend Issues
 
 1. **Missing legend** - Must be on EACH page
@@ -240,7 +258,7 @@ At minimum, your file should contain:
 
 1. **No engagement letter** - Required for all preparation engagements
 2. **Missing elements** - Must contain all required components
-3. **Not signed** - Should have client acknowledgment
+3. **Not signed** - Both the accountant and management must sign
 
 ### Documentation Issues
 
@@ -258,7 +276,7 @@ At minimum, your file should contain:
 
 **Preparation Approach:**
 - Engage under AR-C 70
-- One engagement letter covers recurring preparation
+- One engagement letter can cover recurring preparation if it says so and names the periods; renew it regularly
 - Add legend to each page monthly
 - Efficient and cost-effective for client
 - No independence requirements
@@ -269,7 +287,7 @@ At minimum, your file should contain:
 
 **Preparation Approach:**
 - Engagement letter for year-end preparation
-- May omit substantially all disclosures
+- May omit substantially all disclosures, if the omission is disclosed
 - Legend on each page required
 - No report issued
 - Lower cost than compilation
@@ -311,28 +329,25 @@ No assurance is provided on these financial statements.
 
 ### Option 2: Extended Format
 ```
-These financial statements have not been subjected to an audit, review, 
+These financial statements have not been subjected to an audit or review
 or compilation engagement, and no assurance is provided on them.
 ```
 
 ### Option 3: Watermark Style
 ```
 [WATERMARK ACROSS PAGE]
-NO ASSURANCE PROVIDED
+NO ASSURANCE IS PROVIDED ON THESE FINANCIAL STATEMENTS
 ```
 
-### Option 4: Footer Format
-```
-See Accountant's Legend – No Assurance Provided
-```
+Do not use a cross-reference such as "See Accountant's Legend." The statement itself must be on each page.
 
 ---
 
 ## 📖 AICPA Resources
 
-- [SSARS No. 21 Original Text](https://www.aicpa.org/resources/download/aicpa-professional-standards)
-- [AR-C 70 Interpretations](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars)
-- [Preparation Engagement Practice Aid](https://www.aicpa.org/resources/toolkit/compilation-and-review-toolkit)
+- [AR-C sections currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
+- [SSARS No. 27](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-standards-for-accounting-and-review-services-no-27)
+- [CPEA report on SSARS 27 and AR-C 70 (May 2025)](https://assets.ctfassets.net/rb9cdnjh59cm/5z1YopQhODrTdPaejwtFqF/d0190e229010206fa75d742866c8251a/CPEA_Report_-_May_2025_-_Preparation_of_Financial_Statements_-_Clarification_to_the_Applicability_of_AR-C_70.pdf)
 
 ---
 
@@ -340,7 +355,7 @@ See Accountant's Legend – No Assurance Provided
 
 ### Can I issue a report on a preparation engagement?
 
-No, AR-C 70 does not provide for the issuance of a report. If a report is needed, consider a compilation engagement under AR-C 80.
+No, AR-C 70 does not provide for the issuance of a report. The only document you may issue is a disclaimer, used when the no-assurance statement cannot go on each page. If a report is needed, consider a compilation engagement under AR-C 80.
 
 ### Does the client sign the financial statements?
 
@@ -352,11 +367,11 @@ Yes, independence is not required for preparation engagements. However, consider
 
 ### What if the client gives the financial statements to a third party?
 
-The legend still applies. However, if the third party requires assurance, the client may need compilation or review services.
+That is allowed, and the legend still applies. If the third party wants a CPA report, the client may need a compilation (no assurance). If it wants assurance, the client needs a review (limited) or an audit (reasonable).
 
 ### Can I assist with bookkeeping and then prepare financial statements?
 
-Yes, you can provide bookkeeping services and then prepare financial statements under AR-C 70.
+Yes, you can provide bookkeeping services and then prepare financial statements under AR-C 70. If you only do bookkeeping and were not engaged to prepare financial statements, AR-C 70 does not apply; make the engagement letter clear about which it is.
 
 ---
 

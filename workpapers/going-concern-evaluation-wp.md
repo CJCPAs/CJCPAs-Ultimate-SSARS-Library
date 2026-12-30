@@ -20,13 +20,13 @@
 
 ## Instructions
 
-**Evaluation Period:** One year from the date the financial statements are issued (or available to be issued).
+**Evaluation Period (GAAP):** Within one year **after the date the financial statements are issued** (or available to be issued), not one year from the balance sheet date.
 
-**Management's Responsibility:** Evaluate going concern at each reporting date.
+**Management's Responsibility (GAAP):** Evaluate going concern for each annual and interim reporting period. Other frameworks, such as the cash or tax basis, may have no such requirement. In a review, the accountant still inquires when conditions raise doubt.
 
 **Accountant's Responsibility:**
-- **Compilation:** Address known going concern issues
-- **Review:** Inquire about going concern; evaluate management's assessment
+- **Compilation:** No going concern procedures are required. If you become aware of an undisclosed uncertainty that makes the statements misleading, propose disclosure. If substantially all disclosures are omitted, disclosure of the uncertainty is not required, but do not report on statements you know are meant to mislead
+- **Review:** Inquire about the basis for management's assessment and about conditions that cast doubt; consider management's evaluation, plans, and disclosure
 
 ---
 
@@ -44,7 +44,7 @@
 | **Debt-related** | | |
 | Loan default or covenant violation | ☐ Yes ☐ No | |
 | Denial of usual trade credit | ☐ Yes ☐ No | |
-| Arrearages in dividends | ☐ Yes ☐ No | |
+| Arrearages in preferred dividends | ☐ Yes ☐ No | |
 | Restructuring of debt | ☐ Yes ☐ No | |
 | Need to seek new financing sources | ☐ Yes ☐ No | |
 | **Liquidity** | | |
@@ -106,13 +106,14 @@
 | Item | Amount | Notes |
 |------|--------|-------|
 | **Cash at period end** | $ | |
-| **Projected needs (12 months):** | | |
+| **Projected cash receipts (through one year after issuance)** | $ | |
+| **Projected needs (same period):** | | |
 | Operating expenses | $ | |
 | Debt service | $ | |
 | Capital expenditures | $ | |
 | Other commitments | $ | |
 | **Total projected needs** | $ | |
-| **Shortfall / (Surplus)** | $ | |
+| **Shortfall / (Surplus)** (needs less cash and receipts) | $ | |
 
 ### 2.3 Debt Maturity Schedule
 
@@ -129,16 +130,17 @@
 
 ### 3.1 Substantial Doubt Threshold
 
-**Question:** Is it probable that the entity will be unable to meet its obligations as they become due within one year after the financial statement issuance date?
+**Question:** Considering all conditions and events in the aggregate, and **before** considering management's plans that are not fully implemented, is it **probable** (likely to occur) that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued or available to be issued?
 
 ```
 ☐ NO - Not probable
   Basis: _______________________________________________
 
-☐ YES - Probable (or close to probable)
-  Proceed to evaluate management's plans
+☐ YES - Probable (likely)
+  Substantial doubt is raised. Evaluate management's plans (Part 4)
 
-☐ UNCERTAIN - Need to evaluate management's plans
+☐ Not yet determined - obtain more information:
+  _______________________________________________
 ```
 
 ---
@@ -156,6 +158,10 @@
 
 ### 4.2 Plan Evaluation - Feasibility
 
+**ASC 205-40 lets plans count only if BOTH are true:**
+1. It is probable the plan will be **effectively implemented** within the one-year period. Generally the plan must have been approved (by management or others with authority) before the statements are issued or available to be issued
+2. It is probable the plan, when implemented, will **mitigate** the conditions within that period
+
 **For each plan, evaluate:**
 
 #### Plan 1: _______________________________________________
@@ -166,7 +172,9 @@
 | **Can it be implemented in time?** | ☐ Yes ☐ No |
 | **Is it within management's control?** | ☐ Yes ☐ No ☐ Partially |
 | **Is there evidence of commitment?** | ☐ Yes ☐ No |
-| **What is the likelihood of success?** | ☐ Probable ☐ Possible ☐ Remote |
+| **Approved by those with authority?** | ☐ Yes, date: ___ ☐ No |
+| **Probable it will be effectively implemented?** | ☐ Yes ☐ No |
+| **Probable it will mitigate the conditions?** | ☐ Yes ☐ No |
 
 Supporting evidence:
 ```
@@ -182,7 +190,9 @@ _______________________________________________
 | **Can it be implemented in time?** | ☐ Yes ☐ No |
 | **Is it within management's control?** | ☐ Yes ☐ No ☐ Partially |
 | **Is there evidence of commitment?** | ☐ Yes ☐ No |
-| **What is the likelihood of success?** | ☐ Probable ☐ Possible ☐ Remote |
+| **Approved by those with authority?** | ☐ Yes, date: ___ ☐ No |
+| **Probable it will be effectively implemented?** | ☐ Yes ☐ No |
+| **Probable it will mitigate the conditions?** | ☐ Yes ☐ No |
 
 Supporting evidence:
 ```
@@ -198,7 +208,9 @@ _______________________________________________
 | **Can it be implemented in time?** | ☐ Yes ☐ No |
 | **Is it within management's control?** | ☐ Yes ☐ No ☐ Partially |
 | **Is there evidence of commitment?** | ☐ Yes ☐ No |
-| **What is the likelihood of success?** | ☐ Probable ☐ Possible ☐ Remote |
+| **Approved by those with authority?** | ☐ Yes, date: ___ ☐ No |
+| **Probable it will be effectively implemented?** | ☐ Yes ☐ No |
+| **Probable it will mitigate the conditions?** | ☐ Yes ☐ No |
 
 Supporting evidence:
 ```
@@ -221,6 +233,8 @@ Timing of impact: _______________
   Substantial doubt remains after considering plans
 
 ☐ Unable to conclude on effect of plans
+  If not probable on both tests, plans do not alleviate the doubt.
+  Review: if evidence is insufficient and cannot be obtained, withdraw.
 ```
 
 ---
@@ -229,24 +243,27 @@ Timing of impact: _______________
 
 ### 5.1 Required Disclosures
 
-**If substantial doubt existed (even if alleviated):**
+**If substantial doubt was raised but is ALLEVIATED by management's plans (ASC 205-40-50-12):**
 
 | Required Disclosure | Included? | Location |
 |--------------------|-----------|----------|
-| Principal conditions/events raising doubt | ☐ Yes ☐ No | Note ___ |
-| Management's evaluation of significance | ☐ Yes ☐ No | Note ___ |
-| Management's plans to mitigate | ☐ Yes ☐ No | Note ___ |
+| Principal conditions/events that raised doubt (before plans) | ☐ Yes ☐ No | Note ___ |
+| Management's evaluation of their significance | ☐ Yes ☐ No | Note ___ |
+| Management's plans that alleviated the doubt | ☐ Yes ☐ No | Note ___ |
 
-**If substantial doubt exists and is NOT alleviated:**
+**If substantial doubt is NOT alleviated (ASC 205-40-50-13):**
 
-| Additional Required Disclosure | Included? | Location |
+| Required Disclosure | Included? | Location |
 |-------------------------------|-----------|----------|
-| Statement that substantial doubt exists | ☐ Yes ☐ No | Note ___ |
+| **Statement that there is substantial doubt** about the entity's ability to continue as a going concern within one year after the issuance (or available-to-be-issued) date | ☐ Yes ☐ No | Note ___ |
+| Principal conditions/events raising doubt | ☐ Yes ☐ No | Note ___ |
+| Management's evaluation of their significance | ☐ Yes ☐ No | Note ___ |
+| Management's plans intended to mitigate them | ☐ Yes ☐ No | Note ___ |
 
 ### 5.2 Disclosure Adequacy Assessment
 
 ```
-☐ No going concern disclosure required (no conditions identified)
+☐ No going concern disclosure required (no substantial doubt was raised)
 
 ☐ Disclosure required and adequate
 
@@ -267,10 +284,12 @@ Timing of impact: _______________
 ☐ No going concern issue - Standard report
 
 ☐ Going concern properly disclosed - Standard report
-  ☐ Adding emphasis paragraph (optional)
+
+☐ Substantially all disclosures omitted - Use omitted-disclosures
+  report (not if known to be intended to mislead users)
 
 ☐ Going concern NOT properly disclosed - Modified report
-  Will describe the departure
+  Will describe the departure, or withdraw if that is not adequate
 ```
 
 **For Review:**
@@ -278,25 +297,40 @@ Timing of impact: _______________
 ```
 ☐ No going concern issue - Unmodified conclusion
 
-☐ Going concern properly disclosed - Unmodified conclusion
+☐ Substantial doubt REMAINS, properly disclosed - Unmodified conclusion
+  ☐ Separate going concern section added (REQUIRED - see 6.2)
+
+☐ Substantial doubt ALLEVIATED, properly disclosed - Unmodified
   ☐ Adding emphasis of matter paragraph (optional)
 
-☐ Going concern NOT properly disclosed - Modified conclusion
+☐ Going concern NOT properly disclosed (doubt remains or alleviated)
+  - Modified conclusion
   ☐ Qualified (material departure)
-  ☐ Adverse (pervasive departure)
+  ☐ Adverse (material and pervasive departure)
+
+☐ Management will not perform or extend its evaluation to the period
+  GAAP requires - consider qualified or adverse conclusion
 ```
 
-### 6.2 Emphasis of Matter Paragraph (If Used)
+### 6.2 Going Concern Section (Review, When Substantial Doubt Remains)
 
 ```
-Emphasis of Matter
+Substantial Doubt About the Company's Ability to Continue as a
+Going Concern
 
-As discussed in Note ___ to the financial statements, the Company
-has [describe conditions]. These conditions raise substantial doubt
-about its ability to continue as a going concern. Management's plans
-regarding these matters are also described in Note ___. [My/Our]
-[conclusion/report] is not modified with respect to this matter.
+The accompanying financial statements have been prepared assuming
+that the Company will continue as a going concern. As discussed in
+Note ___ to the financial statements, the Company has [describe
+conditions] and has stated that substantial doubt exists about its
+ability to continue as a going concern. Management's evaluation of
+the events and conditions and management's plans regarding these
+matters are also described in Note ___. The financial statements do
+not include any adjustments that might result from the outcome of
+this uncertainty. [My/Our] conclusion is not modified with respect
+to this matter.
 ```
+
+Do not use conditional language ("if losses continue, there may be substantial doubt"). For the optional emphasis paragraph when doubt is alleviated, see the [emphasis of matter template](../templates/reports/review-emphasis.md).
 
 ---
 
@@ -311,13 +345,14 @@ assessment, and management's plans:
 ☐ NO substantial doubt about going concern exists
   No conditions identified, or conditions do not raise substantial doubt
 
-☐ Substantial doubt EXISTS but is ALLEVIATED by management's plans
+☐ Substantial doubt was RAISED but is ALLEVIATED by management's plans
   Disclosure required and [is/is not] adequate
 
-☐ Substantial doubt EXISTS and is NOT alleviated
+☐ Substantial doubt REMAINS after considering management's plans
   Disclosure required and [is/is not] adequate
 
-☐ Unable to conclude (explain):
+☐ Unable to conclude (explain; review engagements: withdraw if
+  sufficient review evidence cannot be obtained):
   _______________________________________________
 ```
 
@@ -375,3 +410,7 @@ _______________________________________________
 ---
 
 *This evaluation should be completed for all engagements where going concern indicators are present or when specifically inquiring as part of a review engagement.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

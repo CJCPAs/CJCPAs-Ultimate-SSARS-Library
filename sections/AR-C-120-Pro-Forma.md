@@ -1,24 +1,28 @@
 # AR-C Section 120: Compilation of Pro Forma Financial Information
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-AR-C Section 120 provides guidance for engagements to compile pro forma financial information. Pro forma financial information shows what the financial statements "would have looked like" if a particular transaction or event had occurred at an earlier date. This section is specialized and applies specifically to pro forma presentations.
+AR-C Section 120 provides guidance for engagements to compile pro forma financial information. Pro forma financial information shows what the financial statements "would have looked like" if a particular transaction or event had occurred at an earlier date. This section was created by [SSARS No. 22](https://assets.ctfassets.net/rb9cdnjh59cm/2X6EYvWQ595FMSe4T0epdv/cdbc1ea7b4ec3edde4b48d7e2e939763/ssars-22.pdf) and applies to compilation reports on pro forma information dated on or after May 1, 2017.
 
 ---
 
-## 📜 Official AICPA Language
+## 📜 What the Standard Says (Paraphrased)
+
+This is our summary, not AICPA text. Paragraph numbers are left out because they changed when later SSARSs were codified. Check the [current AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective).
 
 ### Objective
 
-> "The objective of the accountant when performing a compilation engagement for pro forma financial information is to assist management in presenting the pro forma financial information in accordance with the applicable financial reporting framework and report in accordance with this section without undertaking to obtain or provide any assurance that there are no material modifications that should be made to the pro forma financial information in order for it to be in accordance with the applicable criteria." (AR-C 120.03)
+Use accounting and reporting expertise to help management present the pro forma information, and issue a report, without obtaining or giving any assurance on it.
 
 ### Scope
 
-> "This section applies when an accountant is engaged to compile pro forma financial information." (AR-C 120.01)
+The section applies when you are engaged to compile pro forma financial information. AR-C 60 applies too.
 
 ### Definition
 
-> "Pro forma financial information—Financial information that shows the significant effects on historical financial information as if a consummated or proposed transaction (or event) had occurred at an earlier date." (AR-C 120.05)
+Pro forma information shows what the significant effects on historical financial information might have been if a completed or proposed transaction (or event) had happened at an earlier date.
 
 ---
 
@@ -72,10 +76,7 @@ Pro forma financials answer the question: "What would our financial statements h
 
 ### 1. Underlying Financial Statements
 
-**Official Language:**
-> "The accountant may compile pro forma financial information only when the accountant has compiled, reviewed, or audited the historical financial statements on which the pro forma financial information is based." (AR-C 120.09)
-
-**Requirements:**
+**In short:** The historical statements behind the pro forma information must have been compiled, reviewed, or audited. In a business combination, that goes for each significant part of the combined entity. As described by practitioner sources, it does **not** have to have been done by *you* ([Weaver](https://weaver.com/resources/aicpa-finalizes-standard-pro-forma-compilations/); [Pease Bell](https://www.peasebell.com/insights/pro-forma-compilations-look-at-how-an-alternative-course-of-action-would-have-affected-financials/)).
 
 | Historical F/S Level | Pro Forma Compilation Permitted? |
 |---------------------|----------------------------------|
@@ -83,12 +84,17 @@ Pro forma financials answer the question: "What would our financial statements h
 | Reviewed | Yes |
 | Compiled | Yes |
 | Prepared (AR-C 70) | No |
-| Not issued by accountant | No |
+| Compiled, reviewed or audited by another accountant | Yes, if the statements and that accountant's report are included or incorporated in the document |
+
+**Management must also agree to:**
+- Take responsibility, in writing, for the pro forma information
+- Include (or make readily available) the historical statements and the related report in any document containing the pro forma information
+- Include a summary of significant assumptions
+- Get your permission before including your report in a document
 
 ### 2. Engagement Letter (Required)
 
-**Official Language:**
-> "The accountant should agree upon the terms of the engagement with management or those charged with governance, as appropriate, and document such agreed-upon terms in an engagement letter or other suitable written agreement." (AR-C 120.06)
+Agree on the terms with management (or those charged with governance) in a written engagement letter or other suitable written agreement.
 
 **Required Contents:**
 
@@ -103,8 +109,7 @@ Pro forma financials answer the question: "What would our financial statements h
 
 ### 3. Understanding the Transaction
 
-**Official Language:**
-> "Prior to the issuance of the report, the accountant should obtain an understanding of the transaction or event, the underlying historical financial statements, and the presentation of the pro forma financial information." (AR-C 120.10)
+Before issuing the report, understand the transaction or event, the underlying historical statements, and how the pro forma information is presented.
 
 **What to Understand:**
 
@@ -116,8 +121,7 @@ Pro forma financials answer the question: "What would our financial statements h
 
 ### 4. Reading and Evaluating Pro Forma Information
 
-**Official Language:**
-> "Prior to the issuance of the report, the accountant should read the pro forma financial information, including the summary of significant assumptions, and consider whether such pro forma financial information appears to be appropriate in form and free from obvious material errors." (AR-C 120.11)
+Before issuing the report, read the pro forma information and the summary of significant assumptions, and consider whether they appear appropriate in form and free from obvious material errors.
 
 **Considerations:**
 
@@ -133,7 +137,7 @@ Pro forma financials answer the question: "What would our financial statements h
 
 ### Standard Pro Forma Compilation Report
 
-**Official Language Provides Report Format:**
+This is an illustration, not AICPA text. Compare it with the illustrations in the current AR-C 120 before you use it.
 
 ```
 Independent Accountant's Compilation Report
@@ -143,14 +147,19 @@ Independent Accountant's Compilation Report
 Management is responsible for the accompanying pro forma financial
 information of XYZ Company as of December 31, 20XX, and for the year
 then ended. The pro forma adjustments are based on management's
-assumptions as described in Note X. I (We) have performed a compilation
-engagement in accordance with Statements on Standards for Accounting
+assumptions as described in Note X. The historical financial
+information is derived from the historical financial statements of XYZ
+Company, which were compiled by me (us), and of ABC Company, which were
+reviewed by another accountant [adapt; state audited, reviewed or
+compiled, and refer to any modification of those reports]. I (We) have
+performed a compilation engagement in accordance with Statements on
+Standards for Accounting
 and Review Services promulgated by the Accounting and Review Services
-Committee of the AICPA. I (We) did not audit or review the pro forma
+Committee of the AICPA. I (We) did not examine or review the pro forma
 financial information nor was (were) I (we) required to perform any
 procedures to verify the accuracy or completeness of the information
 provided by management. Accordingly, I (we) do not express an opinion,
-a conclusion, nor provide any form of assurance on the pro forma
+a conclusion, nor provide any assurance on the pro forma
 financial information.
 
 The objective of pro forma financial information is to show what the
@@ -170,7 +179,7 @@ position that would have been attained had the above-mentioned
 
 ### Modified Report Elements
 
-If the pro forma financial information contains a known departure from the criteria used to compile pro forma financial information, modify the report to describe the departure.
+If the pro forma financial information contains a known departure from the criteria used to compile pro forma financial information, modify the report to describe the departure. If a modified report would not be enough to keep readers from being misled, withdraw.
 
 ---
 
@@ -207,10 +216,6 @@ For each adjustment, document:
 
 ## 🎯 Independence Requirements
 
-### Official Language
-
-> "When performing a compilation engagement for pro forma financial information, the accountant is not required to be independent of the entity." (AR-C 120.14)
-
 ### Plain English
 
 **Independence is NOT required for pro forma compilations.**
@@ -218,7 +223,7 @@ For each adjustment, document:
 However:
 - If not independent, must disclose in report
 - Same rules as regular compilation (AR-C 80)
-- Cannot disclose reason for lack of independence
+- Giving the reason is optional; if you give any reason, include all of them
 
 ### Independence Disclosure
 
@@ -228,16 +233,15 @@ If not independent, add to report:
 I am (We are) not independent with respect to XYZ Company.
 ```
 
+Also drop the word "Independent" from the report title.
+
 ---
 
 ## 📋 Documentation Requirements
 
 ### What to Document
 
-**Official Language:**
-> "The accountant should prepare documentation that provides a sufficient record to document the procedures performed." (AR-C 120.15)
-
-**Required Documentation:**
+**What a Good File Contains:**
 
 | Element | Description |
 |---------|-------------|
@@ -256,7 +260,9 @@ I am (We are) not independent with respect to XYZ Company.
 
 ### Pre-Engagement
 
-- [ ] Verify eligibility (compiled, reviewed, or audited historical F/S)
+- [ ] Verify eligibility (compiled, reviewed, or audited historical F/S, by you or another accountant)
+- [ ] Confirm the historical F/S and related report will be included or incorporated
+- [ ] Obtain management's written acknowledgment of responsibility
 - [ ] Evaluate client acceptance/continuance
 - [ ] Assess competence to perform engagement
 - [ ] Assess independence status
@@ -325,10 +331,10 @@ I am (We are) not independent with respect to XYZ Company.
 **Situation:** Company A acquires Company B on December 1, 20XX. Management wants pro forma financial statements showing combined operations for the full year.
 
 **Pro Forma Approach:**
-1. Start with Company A's historical financial statements (must be compiled, reviewed, or audited)
-2. Add Company B's operations for entire year
+1. Start with Company A's historical financial statements (must be compiled, reviewed, or audited; Company B's too, if significant)
+2. Add Company B's operations for January 1 through November 30 only. Company A's own statements already include B from December 1, so adding the full year would count December twice
 3. Eliminate intercompany transactions
-4. Allocate purchase price
+4. Allocate purchase price, and include the added depreciation and amortization that result
 5. Show combined operations as if acquisition occurred January 1
 6. Compile the pro forma information
 7. Issue pro forma compilation report
@@ -341,7 +347,7 @@ I am (We are) not independent with respect to XYZ Company.
 1. Start with historical financial statements
 2. Remove division's results for entire period
 3. Adjust for any shared costs that will continue
-4. Adjust for gain/loss on disposition
+4. Decide how to treat the one-time gain/loss on disposition, and explain it (it is not part of continuing results)
 5. Show operations as if disposition occurred earlier
 6. Compile the pro forma information
 7. Issue pro forma compilation report
@@ -368,7 +374,7 @@ I am (We are) not independent with respect to XYZ Company.
 | **Base** | Historical financial statements | Future expectations |
 | **Purpose** | Show effect of past/proposed transaction | Predict future results |
 | **Time reference** | "As if" earlier date | Future periods |
-| **SSARS section** | AR-C 120 | Not covered by SSARS |
+| **Which standard** | AR-C 120 | AR-C 70 (preparation) and AR-C 80 (compilation) since SSARS 23; examinations fall under the attestation standards |
 | **Adjustments** | Transaction-specific | Based on assumptions about future |
 
 ---
@@ -400,24 +406,25 @@ Interest Expense               20,000       30,000 (b)         50,000
                             ─────────      ───────────      ─────────
 Income Before Taxes           130,000       20,000            150,000
 
-Income Tax Expense             45,500        7,000 (c)         52,500
+Income Tax Expense             32,500        5,000 (c)         37,500
                             ─────────      ───────────      ─────────
-Net Income                  $  84,500     $ 13,000         $   97,500
+Net Income                  $  97,500     $ 15,000         $  112,500
                             ═════════      ═══════════      ═════════
 
 Notes:
-(a) Represents operations of acquired company for full year
+(a) Represents operations of acquired company for the part of the
+    year before the acquisition
 (b) Interest on debt incurred to finance acquisition
-(c) Tax effect of pro forma adjustments at 35%
+(c) Tax effect of pro forma adjustments at an assumed combined
+    federal and state rate of 25%
 ```
 
 ---
 
 ## 📖 AICPA Resources
 
-- [SSARS No. 21 Full Text](https://www.aicpa.org/resources/download/aicpa-professional-standards)
-- [AR-C 120 Interpretations](https://www.aicpa.org/resources/article/statements-on-standards-for-accounting-and-review-services-ssars)
-- [Pro Forma Financial Information Guide](https://www.aicpa.org/resources/toolkit/compilation-and-review-toolkit)
+- [SSARS No. 22 Full Text](https://assets.ctfassets.net/rb9cdnjh59cm/2X6EYvWQ595FMSe4T0epdv/cdbc1ea7b4ec3edde4b48d7e2e939763/ssars-22.pdf)
+- [AR-C sections currently effective](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective)
 
 ---
 
@@ -425,11 +432,11 @@ Notes:
 
 ### Can I compile pro forma if I only prepared the historical statements?
 
-No. AR-C 120 requires that you have compiled, reviewed, or audited the historical financial statements. Preparation engagements (AR-C 70) do not qualify.
+No. The historical financial statements must have been compiled, reviewed, or audited. Preparation engagements (AR-C 70) do not qualify.
 
 ### Can another CPA compile the pro forma if we audited the historical statements?
 
-The standard requires that the accountant compiling the pro forma financial information be the one who compiled, reviewed, or audited the historical statements. However, the other CPA could use the audited statements as a basis if appropriate arrangements are made.
+Yes. The sources cited above describe no requirement that the same accountant do both. The other CPA must confirm that the audited statements and your report are included or incorporated in the document, and must refer to any modification of your report.
 
 ### What is the difference between pro forma and forecasts?
 
@@ -451,7 +458,7 @@ Consider whether the historical statements are still relevant for the pro forma 
 
 ## 📝 Key Takeaways
 
-1. **Must have compiled, reviewed, or audited historical F/S** - Preparation not sufficient
+1. **Historical F/S must be compiled, reviewed, or audited** - By any accountant; preparation not sufficient
 2. **Pro forma shows "as if" effects** - Not a forecast of future
 3. **Independence not required** - Same as regular compilation
 4. **Assumptions must be disclosed** - Clear and complete disclosure
@@ -462,5 +469,5 @@ Consider whether the historical statements are still relevant for the pro forma 
 
 ---
 
-**Previous:** [AR-C Section 90 - Review Engagements](AR-C-90-Review-Engagements.md)
+**Previous:** [Specified Elements, Accounts, or Items (under AR-C 80)](AR-C-110-Specified-Elements.md)
 **Return to:** [Main Library](../README.md)

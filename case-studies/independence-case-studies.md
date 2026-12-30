@@ -1,8 +1,10 @@
 # Independence Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Independence is fundamental to review engagements and affects compilation report disclosures. These case studies explore common independence challenges and how to navigate them.
+Independence is fundamental to review engagements and affects compilation report disclosures. These hypothetical case studies explore common independence challenges and how to navigate them.
 
 ---
 
@@ -20,7 +22,7 @@ Independence is fundamental to review engagements and affects compilation report
 │  COMPILATION (AR-C 80)                                       │
 │  • Independence NOT required                                 │
 │  • If NOT independent, MUST disclose in report               │
-│  • Cannot disclose REASON for lack of independence           │
+│  • Reason is OPTIONAL; if any is given, give ALL of them     │
 │                                                              │
 │  REVIEW (AR-C 90)                                            │
 │  • Independence IS REQUIRED                                  │
@@ -40,9 +42,9 @@ Your firm provides monthly bookkeeping services to ABC Company. They now need re
 - Recording journal entries
 - Reconciling bank accounts
 - Preparing monthly trial balances
-- Making routine accounting decisions (classifying expenses, etc.)
+- Making all accounting decisions, including account classifications, accruals and estimates, without asking the owner
 
-The owner reviews and approves monthly financial reports but doesn't understand accounting details.
+The owner signs off on the monthly reports without reading them, says "that's your department," and has assigned nobody to oversee the work.
 
 ### Key Issues
 
@@ -61,11 +63,12 @@ The owner reviews and approves monthly financial reports but doesn't understand 
 | Self-Interest | Possible | Fee dependence |
 
 **Key Factors:**
-- Performing management functions (recording entries, making decisions)
+- Bookkeeping by itself is a permitted nonattest service. The AICPA Code's general requirements must be met: the client takes management responsibility, designates someone with suitable skill, knowledge or experience to oversee the service, evaluates its adequacy, and accepts responsibility for the results; and the understanding is documented in writing
+- Here you make the decisions, so you have assumed a management responsibility
 - Client doesn't exercise meaningful oversight
-- Client cannot take responsibility for accounting decisions
+- Nobody at the client takes responsibility for accounting decisions
 
-**Conclusion:** Independence is impaired.
+**Conclusion:** Independence is impaired. It might not be if an owner with a basic grasp of the business approved your proposed entries and classifications. The overseer does not have to be able to perform the bookkeeping.
 
 ### Resolution
 
@@ -75,14 +78,14 @@ The owner reviews and approves monthly financial reports but doesn't understand 
 - "We are not independent with respect to ABC Company."
 
 **Option 2: Change Relationship for Future**
-To achieve independence for future reviews:
+To achieve independence for future reviews (independence must cover the period of the financial statements *and* the period of the engagement):
 - Client must make accounting decisions
 - Client must review and understand entries
 - Client must exercise meaningful oversight
 - Bookkeeper provides data; client decides treatment
 - Document client's understanding and involvement
 
-**Key Takeaway:** Bookkeeping typically impairs independence for reviews when the client cannot oversee and take responsibility for accounting decisions.
+**Key Takeaway:** Bookkeeping does not automatically impair independence. It does when the client does not oversee and take responsibility for accounting decisions.
 
 ---
 
@@ -109,9 +112,10 @@ Under AICPA Code of Professional Conduct:
 
 | Relationship | To Whom | Independence Effect |
 |--------------|---------|-------------------|
-| Spouse, dependent | Any position | Impaired |
-| Close relative | Key position | Evaluate threat |
-| Extended family | Any position | Evaluate significance |
+| Immediate family (spouse, spousal equivalent, dependent) of a covered member | Key position | Impaired |
+| Immediate family | Position that is not a key position | Generally not impaired; evaluate threats |
+| Close relative (parent, sibling, nondependent child) of someone on the engagement team or able to influence it | Key position | Impaired |
+| Other relatives and friends | Any position | Evaluate using the conceptual framework |
 
 **Brother-in-law Analysis:**
 - Brother-in-law is NOT a "close relative" per AICPA definition
@@ -138,15 +142,16 @@ Under AICPA Code of Professional Conduct:
    - Is the relationship close?
    - Would you be reluctant to challenge the CFO?
 
-3. **Apply safeguards if threat is other than clearly insignificant:**
+3. **Apply safeguards if threats are not at an acceptable level:**
    - Second partner review
-   - Remove from engagement
+   - Take yourself off the engagement and have someone else lead it
    - Document threat and safeguards
 
 4. **Likely conclusion:**
    - If relationship is not particularly close, independence may be maintained with safeguards
    - If relationship is very close, consider declining
    - Document the evaluation
+   - Ask your spouse's position too: if your *spouse* held a key position or a financial interest, the answer would change
 
 **Key Takeaway:** Not all family relationships impair independence automatically. Evaluate the specific relationship against AICPA definitions and apply the threats/safeguards approach.
 
@@ -172,14 +177,14 @@ The fees have been outstanding for 14 months. You've been asked to perform this 
 
 **Independence Framework:**
 
-Under AICPA Code of Professional Conduct, unpaid fees are treated similar to loans:
+The AICPA's Unpaid Fees interpretation (ET 1.230.010) was revised in 2022. It replaced the old bright-line "over one year = impaired" rule with a threats-and-safeguards approach. It covers billed and unbilled fees and notes receivable for past services. Sources: [AICPA release](https://www.aicpa-cima.com/news/download/unpaid-fees-revised-ethics-interpretation), [Journal of Accountancy, June 2022](https://www.journalofaccountancy.com/issues/2022/jun/code-of-conduct-changes-address-noclar-unpaid-fees-loans-assisting-clients-standards/).
 
-| Condition | Independence Status |
+| Condition | What to do |
 |-----------|-------------------|
 | Fees current | No issue |
-| Fees overdue, not material | Evaluate threat |
-| Fees overdue > 1 year (prior to current engagement) | Generally impaired |
-| Overdue fees similar to loan | May impair independence |
+| Unpaid fees clearly insignificant and for services under one year before the report date | Threats at an acceptable level |
+| Unpaid fees significant and for services more than one year before the date of the current report | Evaluate threats; apply safeguards or do not issue the report |
+| Unpaid fees so large or old that they work like a loan | Safeguards may not be enough |
 
 **Self-Interest Threat:**
 - Significant overdue fees = essentially a loan
@@ -196,10 +201,11 @@ Under AICPA Code of Professional Conduct, unpaid fees are treated similar to loa
    - Is there a payment plan?
    - What is collection likelihood?
 
-2. **For fees overdue > 1 year:**
-   - Generally, cannot begin current engagement
-   - Must collect prior fees first
-   - Document the issue
+2. **For significant fees more than one year old at the report date (as here):**
+   - Threats must be evaluated; do not assume independence
+   - The cleanest fix is to collect the prior fees before issuing the current report
+   - Possible safeguards: partial payment that leaves an insignificant balance, a written payment plan before work starts, review by someone who did not work on the engagement
+   - Document the threats, the safeguards and the conclusion
 
 3. **Options:**
    - Collect fees before starting engagement
@@ -212,7 +218,7 @@ Under AICPA Code of Professional Conduct, unpaid fees are treated similar to loa
    - Document independence evaluation
    - Document any safeguards applied
 
-**Key Takeaway:** Significantly overdue fees (especially > 1 year) can impair independence. Collect before starting the next engagement or don't perform the review.
+**Key Takeaway:** Significant old fees threaten independence. There is no automatic one-year cutoff any more, but you must evaluate, apply safeguards and document. Collecting before you issue the report is the safest course.
 
 ---
 
@@ -236,13 +242,14 @@ Your firm's partner pension plan holds diversified mutual funds. During the annu
 |------------------------|-------------------|
 | Direct ownership of client stock | Impaired (any amount) |
 | Direct investment in client | Impaired (any amount) |
-| Indirect through diversified fund | Usually not impaired |
-| Indirect through managed fund | Evaluate control |
+| Indirect through diversified fund, small stake in the fund | Usually not impaired |
+| Indirect, material to the covered member | Impaired |
+| Fund or account where you control the investment choices | Treated as direct; impaired |
 
 **Diversified Fund Exception:**
 
 The AICPA Code provides relief when:
-- Investment is in a diversified mutual fund
+- Investment is in a diversified mutual fund, and the covered member owns 5% or less of the fund's shares
 - No control over investment decisions
 - Investment is not material to net worth
 - No position on fund's board
@@ -300,8 +307,9 @@ A new entrepreneur asks you to help start their business. They want you to:
 
 | Service | Management Function? | Independence Impact |
 |---------|---------------------|-------------------|
-| Form LLC | Administrative | Not impaired |
-| Set up system | Design function | Evaluate |
+| Form LLC | Administrative | Generally not impaired, but drafting legal documents may be the practice of law in your state; refer to an attorney |
+| Install and configure off-the-shelf software | Implementation | Generally OK with oversight |
+| Design or develop a financial information system | Design function | Impairs |
 | Design chart of accounts | Accounting expertise | Generally OK with oversight |
 | Recommend software | Advisory | Generally OK |
 | Train on bookkeeping | Education | Generally OK |
@@ -369,8 +377,8 @@ Your review client MNO Industries is being audited by the IRS. They ask you to:
 |----------|---------------|--------|
 | Preparing tax returns | Low | Generally OK |
 | Responding to IRS inquiries | Moderate | Evaluate |
-| Representing in audit | Higher | Evaluate significance |
-| Advocacy in tax court | Highest | May impair |
+| Representing in an IRS examination or appeal | Higher | Generally OK if the general requirements for nonattest services are met |
+| Representing the client in court on a tax dispute | Highest | Impairs |
 
 **Tax Services Generally Permitted:**
 
@@ -378,6 +386,8 @@ The AICPA Code recognizes that tax services are different:
 - Tax positions require advocacy
 - This is expected and accepted
 - Client is counterparty to IRS, not third party relying on statements
+
+**Rule change ahead:** PEEC approved revised tax services independence guidance (ET 1.295.160) in May 2026. The Journal of Accountancy gives the effective date as January 15, 2027, with early application allowed ([July 2026 article](https://www.journalofaccountancy.com/news/2026/jul/peec-finalizes-revisions-to-tax-services-independence-guidance/)); at least one other source gives December 31, 2026. Read the new text before taking on a representation.
 
 **BUT Consider:**
 - Are positions taken on the return consistent with financial statements?
@@ -404,11 +414,12 @@ The AICPA Code recognizes that tax services are different:
    - Document the evaluation
 
 4. **Red flags that would change analysis:**
-   - Dispute directly affects financial statement amounts
+   - The dispute goes to court
+   - Dispute has a material effect on financial statement amounts
    - Client asks for clearly improper positions
    - You lose objectivity on client matters
 
-**Key Takeaway:** Tax representation generally doesn't impair independence for SSARS engagements. The AICPA recognizes the different nature of tax services. But evaluate if specific circumstances create threats.
+**Key Takeaway:** Tax representation short of court generally doesn't impair independence for SSARS engagements. The AICPA recognizes the different nature of tax services. But evaluate if specific circumstances create threats.
 
 ---
 
@@ -431,12 +442,12 @@ PQR Company, your review client, approaches you about investing in a new busines
 | Interest Type | Independence Effect |
 |--------------|-------------------|
 | Direct investment in client | Impaired |
-| Investment in subsidiary consolidated | Impaired (derivative) |
-| Material indirect investment | Evaluate threat |
-| Business relationship as investor | Evaluate significance |
+| Direct investment in a consolidated subsidiary | Impaired |
+| Material indirect investment | Impaired |
+| Material joint closely held investment with the client or its owners | Impaired |
 
 **This Situation:**
-- 10% investment = material direct interest
+- 10% investment = direct interest (materiality does not matter)
 - In consolidated subsidiary = related to client
 - Would have financial interest in client's success
 - Clear impairment
@@ -448,12 +459,12 @@ PQR Company, your review client, approaches you about investing in a new busines
 1. **If investment made:**
    - Cannot perform review
    - Independence is impaired
-   - Financial interest is direct and material
+   - Financial interest is direct
+   - The commitment to buy counts too, not only the closing
 
 2. **Alternative considerations:**
    - Could you provide compilation with disclosure?
-   - Only if other firm doesn't need your independence
-   - Still must evaluate relationship
+   - Only if the lender or other users will accept a compilation instead of a review
 
 3. **Declining the investment:**
    - If you want to continue as review accountant
@@ -461,7 +472,7 @@ PQR Company, your review client, approaches you about investing in a new busines
    - Document the evaluation
 
 4. **If already invested:**
-   - Must either divest or stop performing review
+   - Independence was impaired while you held the interest, so selling now does not rescue a review of a period you were invested in
    - Cannot have it both ways
    - Disclose in compilation if stepping down
 
@@ -481,7 +492,7 @@ STU Company's controller is leaving and wants to join your accounting firm. Your
 ### Key Issues
 
 1. Does hiring a former client employee affect independence?
-2. What cooling-off periods apply?
+2. Who can work on the engagement?
 3. Can you continue as review accountant?
 
 ### Analysis
@@ -493,12 +504,15 @@ STU Company's controller is leaving and wants to join your accounting firm. Your
 | Former employee in significant position | Evaluate relationship |
 | Knowledge of client systems | Consider self-review |
 | Continuing influence at client | Evaluate |
-| Cooling off period | Consider for objectivity |
+| Periods the person worked at the client | Cannot take part in a review of financial statements covering any of them |
 
 **AICPA Guidance:**
 
 When hiring former client personnel:
-- No specific prohibition
+- The firm may hire the person
+- Under the Code's former-employment rule (ET 1.277), a person who was an officer, employee or director of the client must cut the remaining ties (employment, benefit plan participation, financial interests, amounts owed) before becoming a covered member
+- That person may not take part in, or be able to influence, the engagement for any period that includes the time they worked at the client
+- Working for both at once is barred: ET 1.275.005, effective September 15, 2026 ([AICPA](https://www.aicpa-cima.com/resources/download/simultaneous-employment))
 - Evaluate self-review threat
 - Consider if former employee would review own work
 - Consider appearance to third parties
@@ -512,7 +526,8 @@ When hiring former client personnel:
    - But must evaluate threats
 
 2. **Safeguards to implement:**
-   - New employee should NOT work on STU engagement
+   - New employee must NOT work on, supervise or influence any STU engagement covering a period they were employed there (this is a requirement, not an optional safeguard)
+   - Settle ties to STU first: benefit plans, ownership, loans, unpaid compensation
    - Different engagement personnel
    - No self-review of prior work
    - Document the safeguards
@@ -540,25 +555,30 @@ INDEPENDENCE EVALUATION PROCESS:
 Step 1: IDENTIFY the relationship, interest, or circumstance
 
 Step 2: CATEGORIZE the threat type:
-        - Self-review
-        - Self-interest
+        - Adverse interest
         - Advocacy
         - Familiarity
+        - Management participation
+        - Self-interest
+        - Self-review
         - Undue influence
 
 Step 3: EVALUATE significance of threat:
-        - Clearly insignificant? → No further action
-        - Other than clearly insignificant? → Proceed to Step 4
+        - Does a specific rule already say independence is impaired?
+          → Stop. Safeguards cannot cure it.
+        - Threats at an acceptable level? → No further action
+        - Not at an acceptable level? → Proceed to Step 4
 
 Step 4: IDENTIFY available safeguards:
-        - Firm-level safeguards
-        - Engagement-level safeguards
-        - Client-level safeguards
+        - Created by the profession, law or regulation
+        - Put in place by the client
+        - Put in place by the firm
 
 Step 5: DETERMINE if safeguards eliminate or reduce threat
         to acceptable level:
         - Yes → Document and proceed
-        - No → Cannot perform engagement
+        - No → Cannot perform a review (a compilation is possible
+          with the lack of independence disclosed)
 
 Step 6: DOCUMENT the evaluation and conclusion
 ```
@@ -569,17 +589,17 @@ Step 6: DOCUMENT the evaluation and conclusion
 
 1. **Reviews require independence** - No exceptions
 2. **Compilations don't require, but must disclose** - State if not independent
-3. **Evaluate all threats** - Five threat categories
-4. **Apply safeguards when possible** - Reduce to acceptable level
+3. **Evaluate all threats** - Seven threat categories
+4. **Apply safeguards when possible** - Reduce to an acceptable level; safeguards cannot cure a specific prohibition
 5. **Document everything** - Your evaluation and conclusions
 6. **When in doubt, consult** - Ethics hotline, firm leadership
-7. **Financial interests generally impair** - Direct interests are problematic
+7. **Financial interests generally impair** - Any direct interest, or a material indirect one
 8. **Services matter** - Evaluate impact on independence
 
 ---
 
 **Related Resources:**
-- [AICPA Code of Professional Conduct](https://www.aicpa.org/resources/download/aicpa-code-of-professional-conduct)
-- [Ethics and Independence Guidance](../resources/ethics-independence-guide.md)
+- [AICPA Code of Professional Conduct](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct)
+- [Ethics and Independence Guidance](../advanced-topics/ethics-independence-guide.md)
 - [AR-C 80 - Independence in Compilations](../sections/AR-C-80-Compilation-Engagements.md)
 - [AR-C 90 - Independence in Reviews](../sections/AR-C-90-Review-Engagements.md)

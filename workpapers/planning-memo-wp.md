@@ -2,6 +2,8 @@
 
 ## SSARS Engagement Planning and Risk Assessment
 
+SSARSs do not require a planning memo. For reviews, this form gathers items AR-C 90 does require (materiality, knowledge of the entity and industry, and areas of increased risk) with others that are good practice. For compilations and preparations, complete only what is useful.
+
 ---
 
 ## Engagement Information
@@ -143,6 +145,8 @@ _______________________________________________
 
 ### 5.1 Materiality Determination
 
+**Required for reviews:** determine materiality for the financial statements as a whole, use it to design procedures and evaluate results, and revise it if new information calls for a different amount. SSARSs do not prescribe a benchmark or percentage; common percentages are practice conventions.
+
 | Item | Amount/Calculation |
 |------|-------------------|
 | **Benchmark selected** | ☐ Pre-tax income ☐ Revenue ☐ Assets ☐ Other: |
@@ -152,7 +156,9 @@ _______________________________________________
 | **Qualitative adjustments** | |
 | **Final materiality** | $ |
 
-### 5.2 Performance Materiality
+### 5.2 Performance Materiality (Optional)
+
+Performance materiality is an auditing concept. AR-C 90 does not require it, but some firms use it to set investigation thresholds.
 
 | Item | Amount |
 |------|--------|
@@ -160,7 +166,7 @@ _______________________________________________
 | **Basis (% of overall)** | % |
 | **Trivial threshold** | $ |
 
-### 5.3 Materiality Rationale
+### 5.3 Materiality Rationale and Revisions
 
 ```
 Materiality was determined based on:
@@ -187,7 +193,9 @@ _______________________________________________
 | Estimates | ☐ H ☐ M ☐ L | | |
 | Going Concern | ☐ H ☐ M ☐ L | | |
 
-### 6.2 Fraud Risk Considerations
+### 6.2 Fraud Risk Considerations (Optional)
+
+A review does not contemplate assessing fraud risk. AR-C 90 does require inquiry about actual, suspected, or alleged fraud and noncompliance, and follow-up on any indication of it. Record here what you already know that affects your inquiries.
 
 | Factor | Present? | Response |
 |--------|----------|----------|
@@ -294,11 +302,13 @@ _______________________________________________
 | Prepare/review adjusting entries | ☐ |
 | Prepare financial statements | ☐ |
 | Read financial statements for obvious errors | ☐ |
-| Obtain management representations (recommended) | ☐ |
+| Obtain management representations (optional) | ☐ |
 | Prepare compilation report | ☐ |
 | Document the engagement | ☐ |
 
-### 10.2 Review Procedures (In Addition to Compilation)
+### 10.2 Review Procedures
+
+Preparing the statements or a trial balance is a nonattest service, separate from the review. Evaluate it under ET 1.295.
 
 | Procedure | Planned |
 |-----------|---------|
@@ -306,6 +316,11 @@ _______________________________________________
 | Perform analytical procedures | ☐ |
 | Make inquiries of management | ☐ |
 | Address unusual items/fluctuations | ☐ |
+| Read the financial statements | ☐ |
+| Reconcile the financial statements to the accounting records | ☐ |
+| Consider going concern | ☐ |
+| Accumulate misstatements and evaluate against materiality | ☐ |
+| Conclude whether review evidence is sufficient (withdraw if it cannot be obtained) | ☐ |
 | Obtain management representation letter | ☐ |
 | Evaluate overall financial statements | ☐ |
 | Prepare review report | ☐ |
@@ -425,3 +440,7 @@ Name: ___________________
 ---
 
 *This planning memorandum should be prepared at the beginning of the engagement and updated as circumstances change.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

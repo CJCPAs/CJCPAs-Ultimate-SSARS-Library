@@ -1,5 +1,7 @@
 # SSARS Service Comparison Quick Reference Card
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## At-a-Glance Comparison
 
 ```
@@ -30,8 +32,8 @@
 │        ▼                                                                     │
 │   ┌─────────────────────────────────────────────────────────────────────┐   │
 │   │  PREPARATION (AR-C 70)                                               │   │
-│   │  • NO assurance (Legend only - no report)                            │   │
-│   │  • Independence NOT required                                         │   │
+│   │  • NO assurance (statement on each page - no report)                 │   │
+│   │  • Independence NOT required; no disclosure                          │   │
 │   │  • Lowest service level                                              │   │
 │   │  • Most cost-effective                                               │   │
 │   └─────────────────────────────────────────────────────────────────────┘   │
@@ -48,24 +50,29 @@
 | **AR-C Section** | 70 | 80 | 90 |
 | **Independence Required** | No | No* | **Yes** |
 | **Report Issued** | No | Yes | Yes |
-| **Legend Required** | Yes | No | No |
+| **"No Assurance" Statement on Each Page** | Yes*** | No | No |
 | **Assurance Level** | None | None | Limited |
+| **Materiality Determined** | No | No | **Yes** |
 | **Analytical Procedures** | No | No | **Yes** |
 | **Inquiries Required** | No | No | **Yes** |
 | **Management Rep Letter** | No | No** | **Yes** |
+| **Peer Review** | In scope if the firm is enrolled | Yes | Yes |
 | **Full Disclosures Required** | No | No | Yes |
-| **Can Omit Disclosures** | Yes | Yes | No |
+| **Can Omit Substantially All Disclosures** | Yes, if disclosed and not misleading | Yes, if stated in the report and not misleading | No |
 
-*Must disclose lack of independence in report
-**Recommended but not required
+\*Must disclose lack of independence in report
+
+\*\*Optional
+
+\*\*\*If it cannot go on each page: issue a disclaimer, perform a compilation, or withdraw
 
 ---
 
 ## When to Use Each Service
 
 ### Preparation (AR-C 70)
-- Internal use only
-- No third-party reliance needed
+- Mainly management use. The statements may be given to third parties, but there is no report, only the statement that no assurance is provided
+- The bank or other user does not need a CPA report
 - Most cost-effective option
 - You provide bookkeeping services
 
@@ -94,7 +101,8 @@ START: What service is requested?
 ├── COMPILATION → Independence NOT required
 │   │              BUT if not independent:
 │   │              MUST disclose in report
-│   │              CANNOT disclose reason
+│   │              Reason is OPTIONAL; if any is
+│   │              given, give ALL reasons
 │   │
 │   └── Are you independent?
 │       ├── YES → Standard report
@@ -106,7 +114,8 @@ START: What service is requested?
     └── Are you independent?
         ├── YES → Proceed with review
         └── NO  → CANNOT perform review
-                  Consider stepping down to compilation
+                  Consider a compilation, if the user
+                  will accept one
 ```
 
 ---
@@ -114,33 +123,39 @@ START: What service is requested?
 ## Key Requirements Summary
 
 ### All SSARS Engagements
-- Engagement letter (signed)
+- Engagement letter (signed by accountant and management)
 - Documentation
 - Professional judgment
 - Ethical requirements
 
 ### Preparation Only
-- Legend on EACH page: "No assurance is provided"
+- Statement on EACH page: "No assurance is provided"
+- Omitted disclosures disclosed; known departures disclosed in the statements themselves
+
+SSARS 27 (periods ending on or after December 15, 2026): AR-C 70 is not required for statements prepared as part of a CS section 100 consulting engagement when preparing them is not the primary objective. See the [SSARS 27 guide](../sections/SSARS-27-Consulting-Services-Exemption.md).
 
 ### Compilation Only
 - Report required
 - Read financial statements
-- Understand the entity
+- Understand the framework and significant accounting policies
 - Independence disclosure if not independent
 
 ### Review Only
 - Independence (mandatory)
+- Materiality
 - Analytical procedures
 - Inquiries of management
 - Management representation letter
 - Limited assurance conclusion
+- Separate going concern section if substantial doubt remains
+- Withdrawal, not a report, if evidence is insufficient
 
 ---
 
 ## Report Language Quick Reference
 
 ### Compilation - Key Phrase
-> "I (We) do not express an opinion, a conclusion, nor provide any form of assurance on these financial statements."
+> "I (We) do not express an opinion, a conclusion, nor provide any assurance on these financial statements."
 
 ### Review - Key Phrase
 > "Based on my (our) review, I am (we are) not aware of any material modifications that should be made to the accompanying financial statements..."
@@ -153,8 +168,9 @@ START: What service is requested?
 |---------|---------------|------------|
 | Preparation | Missing legend | Add to EACH page |
 | Compilation | No independence disclosure | Add when not independent |
-| Compilation | Disclosing reason for lack of independence | Remove reason - just state "not independent" |
-| Review | Performing when not independent | Cannot issue - step down to compilation |
+| Compilation | Giving only some of the reasons for lack of independence | Give all of them, or none |
+| Review | Performing when not independent | Cannot issue. A compilation may be possible |
+| Review | "Qualifying" for a scope limitation | Not allowed. Withdraw if evidence cannot be obtained |
 | Review | Missing rep letter | Required - cannot issue without it |
 | All | No engagement letter | Always get signed letter first |
 

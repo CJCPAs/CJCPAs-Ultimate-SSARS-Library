@@ -3,7 +3,7 @@
 ## Purpose
 This workpaper documents the firm's evaluation of client acceptance (new clients) or continuance (existing clients) in accordance with SQMS No. 1 quality management requirements.
 
-**Reference:** SQMS No. 1, Component 4 - Acceptance and Continuance
+**Reference:** SQMS No. 1, acceptance and continuance component; AR-C 60, acceptance and continuance requirements
 
 ---
 
@@ -55,7 +55,7 @@ N/A - No concerns identified.
 |--------|------------|----------|
 | Provides information timely | ☑ Yes ☐ No ☐ Unknown | Historically responsive |
 | Accepts responsibility for F/S | ☑ Yes ☐ No ☐ Unknown | |
-| Willing to sign rep letter | ☑ Yes ☐ No ☐ Unknown | |
+| Willing to sign rep letter | ☑ Yes ☐ No ☐ Unknown | Optional for a compilation; required for a review |
 | Open communication | ☑ Yes ☐ No ☐ Unknown | |
 | Reasonable expectations | ☑ Yes ☐ No ☐ Unknown | |
 
@@ -102,17 +102,19 @@ N/A - No concerns identified.
 |----------|----------|
 | What service is proposed? | ☑ Compilation ☐ Review ☐ Preparation |
 | Is a report being issued? | ☑ Yes ☐ No |
-| Is independence required? | ☑ Yes ☐ No |
+| Is independence required? | ☐ Yes ☑ No - a compilation requires us to **determine** independence and disclose any lack of it in the report. (Review: Yes. Preparation: No.) |
 
 ### C.2 Threat Assessment
 
 | Threat Category | Threat Identified? | Description | Safeguard |
 |-----------------|-------------------|-------------|-----------|
 | **Self-interest** | ☐ Yes ☑ No | | |
-| **Self-review** | ☐ Yes ☑ No | | |
+| **Self-review** | ☑ Yes ☐ No | Firm provides bookkeeping and tax services (C.4) and compiles statements from those records | Client designates a skilled individual who oversees, reviews, and accepts responsibility; written understanding of nonattest services on file (ET 1.295) |
 | **Advocacy** | ☐ Yes ☑ No | | |
 | **Familiarity** | ☑ Yes ☐ No | 5-year relationship | Rotate senior staff periodically |
 | **Undue influence** | ☐ Yes ☑ No | | |
+| **Management participation** | ☐ Yes ☑ No | Client approves all entries and makes all decisions | |
+| **Adverse interest** | ☐ Yes ☑ No | No litigation with client | |
 
 ### C.3 Financial Relationships
 
@@ -132,7 +134,7 @@ N/A - No concerns identified.
 | Tax preparation | ☑ Yes ☐ No | Acceptable | ☑ Yes - client reviews and signs |
 | Consulting | ☐ Yes ☑ No | N/A | N/A |
 
-**Independence Conclusion:** ☑ Independent ☐ Not Independent ☐ Impaired (compilation w/o independence)
+**Independence Conclusion:** ☑ Independent ☐ Not Independent (compilation permitted; disclose in report)
 
 ---
 
@@ -155,7 +157,7 @@ N/A - No concerns identified.
 |----------|----------|----------|
 | Are fees appropriate for work required? | ☑ Yes ☐ No | Based on prior year + 3% |
 | Any fee collection concerns? | ☐ Yes ☑ No | Always pays timely |
-| Contingent fee arrangements? | ☐ Yes ☑ No | Prohibited |
+| Contingent fee arrangements? | ☐ Yes ☑ No | Prohibited for audit and review clients, and for compilation clients when third parties may use the statements and the report does not disclose a lack of independence (ET 1.510) |
 | Fee pressure affecting quality? | ☐ Yes ☑ No | |
 
 ### D.3 Engagement Letter Requirements
@@ -167,8 +169,10 @@ N/A - No concerns identified.
 | Accountant responsibilities | ☑ |
 | Limitations of engagement | ☑ |
 | Financial reporting framework | ☑ |
-| Expected form of report | ☑ |
-| Fee arrangements | ☑ |
+| Expected form and content of report, and that it may differ | ☑ |
+| Client will include report in documents saying statements were compiled | ☑ |
+| Signed by both firm and client | ☐ Pending |
+| Fee arrangements (not required by SSARS) | ☑ |
 
 ---
 
@@ -283,3 +287,7 @@ Date: _______________________
 ---
 
 *This workpaper template addresses SQMS No. 1 acceptance and continuance requirements. Adapt to your firm's specific policies and engagement circumstances.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

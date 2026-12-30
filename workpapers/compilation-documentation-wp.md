@@ -75,7 +75,7 @@ Decision made by: ___________________ Date: _______________
 
 ### B.1 Independence Assessment
 
-**AR-C 80.14 requires independence disclosure if not independent.**
+**AR-C 80 requires us to determine whether we are independent, and to disclose in the report if we are not.**
 
 | Threat Category | Potential Threats Identified | Safeguards Applied |
 |-----------------|------------------------------|-------------------|
@@ -93,6 +93,10 @@ Decision made by: ___________________ Date: _______________
 | Long association with client? | ☐ Yes ☐ No | |
 | **Undue Influence** | | |
 | Pressure from client? | ☐ Yes ☐ No | |
+| **Management Participation** | | |
+| Making decisions or performing duties of management? | ☐ Yes ☐ No | |
+| **Adverse Interest** | | |
+| Actual or threatened litigation with client? | ☐ Yes ☐ No | |
 
 ### B.2 Nonattest Services Provided
 
@@ -106,9 +110,12 @@ Decision made by: ___________________ Date: _______________
 
 **If nonattest services provided, did management:**
 - ☐ Make all management decisions?
-- ☐ Designate competent employee to oversee?
+- ☐ Designate an individual with suitable skill, knowledge, or experience to oversee?
 - ☐ Evaluate adequacy of services?
 - ☐ Accept responsibility for results?
+- ☐ Agree in writing to the services, objectives, and responsibilities (ET 1.295.050)?
+
+Bookkeeping does not automatically impair independence when these conditions are met.
 
 ### B.3 Independence Conclusion
 
@@ -122,6 +129,7 @@ Decision made by: ___________________ Date: _______________
 
   Report will include independence disclosure:
   "I am (We are) not independent with respect to [Client Name]."
+  Reasons in report: ☐ None given ☐ All reasons given (never only some)
 
 Evaluated by: ___________________ Date: _______________
 ```
@@ -132,20 +140,28 @@ Evaluated by: ___________________ Date: _______________
 
 ### C.1 Engagement Letter Checklist
 
-| Required Element (AR-C 80.07) | Included | W/P Ref |
-|-------------------------------|----------|---------|
-| Objective of engagement | ☐ Yes ☐ No | |
+| Element | Included | W/P Ref |
+|---------|----------|---------|
+| **Required by AR-C 80** | | |
+| Objectives of engagement | ☐ Yes ☐ No | |
 | Management's responsibilities | ☐ Yes ☐ No | |
 | Accountant's responsibilities | ☐ Yes ☐ No | |
 | Limitations of engagement | ☐ Yes ☐ No | |
 | Identification of financial reporting framework | ☐ Yes ☐ No | |
 | Expected form and content of report | ☐ Yes ☐ No | |
+| Statement that report may differ from expected form and content | ☐ Yes ☐ No | |
+| Client will include report in documents that indicate we compiled the statements | ☐ Yes ☐ No | |
+| Signed by accountant or firm | ☐ Yes ☐ No | |
+| Signed by management or those charged with governance | ☐ Yes ☐ No | |
+| **Recommended** | | |
 | Statement that engagement cannot be relied upon to disclose fraud/errors | ☐ Yes ☐ No | |
+| Whether disclosures will be omitted; known departures; fees | ☐ Yes ☐ No | |
 
 ### C.2 Engagement Letter Status
 
 ```
 Engagement letter dated: _______________
+Signed by firm: ☐ Yes ☐ No
 Signed by client: ☐ Yes ☐ No
 Client signatory name/title: _______________
 Date signed: _______________
@@ -157,6 +173,8 @@ W/P Reference: _______________
 ---
 
 ## Section D: Understanding of the Entity
+
+AR-C 80 requires an understanding of the **financial reporting framework** and the **significant accounting policies** (D.3). The other parts of this section are useful background, not requirements.
 
 ### D.1 Entity Information
 
@@ -185,8 +203,10 @@ W/P Reference: _______________
 ```
 Framework used: ☐ GAAP ☐ Cash Basis ☐ Tax Basis ☐ Other: _______
 
-If OCBOA/Special Purpose Framework:
+If Special Purpose Framework (formerly called OCBOA):
   Describe basis: _______________________________________________
+  Described in the statements or notes? ☐ Yes ☐ No
+  Report paragraph on basis of accounting included? ☐ Yes ☐ No
 
 Significant accounting policies:
   Revenue recognition: __________________________________________
@@ -228,9 +248,9 @@ Documented by: ___________________ Date: _______________
 | Statement of Cash Flows | ☐ Yes ☐ No ☐ Omitted | ☐ Yes ☐ No | |
 | Notes to Financial Statements | ☐ Yes ☐ No ☐ Omitted | | |
 
-### E.2 Reading the Financial Statements (AR-C 80.11)
+### E.2 Reading the Financial Statements
 
-**"The accountant should read the financial statements and consider whether such financial statements appear to be appropriate in form and free from obvious material errors."**
+Read the statements in light of your understanding of the framework and accounting policies, and consider whether they appear appropriate in form and free from obvious material misstatement. No inquiry or verification is required, but follow up when information appears incorrect, incomplete, or unsatisfactory.
 
 | Area | Considered | Issues Noted |
 |------|------------|--------------|
@@ -260,11 +280,12 @@ Documented by: ___________________ Date: _______________
   Notes appear complete and appropriate
 
 ☐ Substantially all disclosures OMITTED
-  Report modified per AR-C 80.17-18
+  Report modified as AR-C 80 requires for omitted disclosures
   Modification language included in report
 
 If disclosures omitted:
-  ☐ Omission is not intended to mislead users
+  ☐ We are not aware that the omission is intended to mislead users
+    (if it is, do NOT issue a report)
   ☐ Report includes required language
 ```
 
@@ -301,9 +322,18 @@ If disclosures omitted:
   _________________________________________________________________
   _________________________________________________________________
 
-  Effect on financial statements (if determinable):
-  _________________________________________________________________
+  Effect on financial statements:
+  ☐ Determined by management / known to us: ____________________
+  ☐ Not determined by management (state this in the report)
+
+  ☐ Modification is adequate to disclose the departure(s)
+
+☐ WITHDRAW - modification is not adequate, or management did not
+  provide requested information, or departures will be neither
+  corrected nor disclosed. Management informed of reasons: ________
 ```
+
+The report must not state that the financial statements are not in accordance with the framework.
 
 ---
 
@@ -331,8 +361,8 @@ If disclosures omitted:
 
 | Element | Included |
 |---------|----------|
-| Proper title | ☐ Yes |
-| Appropriate addressee | ☐ Yes |
+| Title (optional; no "Independent" if not independent) | ☐ Yes ☐ N/A |
+| Addressee (optional) | ☐ Yes ☐ N/A |
 | Identification of financial statements | ☐ Yes |
 | Identification of framework | ☐ Yes |
 | Management's responsibility statement | ☐ Yes |
@@ -341,6 +371,8 @@ If disclosures omitted:
 | Independence disclosure (if applicable) | ☐ Yes ☐ N/A |
 | Disclosure omission language (if applicable) | ☐ Yes ☐ N/A |
 | Departure disclosure (if applicable) | ☐ Yes ☐ N/A |
+| Special purpose framework paragraph (if applicable) | ☐ Yes ☐ N/A |
+| Supplementary information paragraph (if applicable) | ☐ Yes ☐ N/A |
 | Signature | ☐ Yes |
 | City and state | ☐ Yes |
 | Date | ☐ Yes |
@@ -350,8 +382,8 @@ If disclosures omitted:
 ```
 Report dated: _______________
 
-Date is the date the accountant completed procedures sufficient
-to issue the report.
+Date is the date the accountant completed the procedures AR-C 80
+requires.
 ```
 
 ---
@@ -366,8 +398,11 @@ to issue the report.
 ☐ Supplementary information included:
   Description: ________________________________________________
   Compiled: ☐ Yes ☐ No
-  If compiled, report modified to address supplementary information
+  Whether or not compiled, our responsibility for it is stated in the
+  report (or in a separate report): ☐ Yes
 ```
+
+The next three items are not required compilation procedures. Use them to record matters that came to your attention.
 
 ### H.2 Related Party Transactions
 
@@ -396,8 +431,10 @@ to issue the report.
 
 ☐ Going concern conditions exist:
   Description: ________________________________________________
-  Properly disclosed: ☐ Yes ☐ No
-  Report modified: ☐ Yes ☐ No
+  Properly disclosed: ☐ Yes ☐ No ☐ N/A - substantially all
+  disclosures omitted
+  If not disclosed when required: ☐ Departure paragraph added
+  ☐ Withdrew
 ```
 
 ---
@@ -421,7 +458,8 @@ to issue the report.
 
 ```
 Date of report: _______________
-Documentation assembly deadline (60 days): _______________
+Documentation assembly deadline (firm policy; SQMS No. 1 guidance
+is ordinarily within 60 days of the report date): _______________
 Date file assembled: _______________
 
 Assembled by: ___________________ Date: _______________
@@ -430,7 +468,8 @@ Assembled by: ___________________ Date: _______________
 ### I.3 Retention
 
 ```
-Minimum retention period: 5 years from report date
+Retention period: per firm policy, state board rules, and law
+(five years is a common firm policy, not an AR-C 80 rule): ______
 Retention date: _______________
 Location: _______________
 ```
@@ -482,19 +521,21 @@ Name: ___________________
 ```
 Entity: ABC Plumbing, LLC
 Industry: Residential plumbing services
-Structure: Single-member LLC, tax basis reporting
+Structure: Single-member LLC
+Framework: Income tax basis of accounting (owner files on the cash method)
 Employees: 5 (owner plus 4 plumbers)
 Accounting: QuickBooks Online, maintained by owner's spouse
-Revenue recognition: Cash basis - recorded when payment received
+Revenue recognition: Recorded when payment received
 Significant policies: No inventory (supplies expensed when purchased),
-vehicles depreciated straight-line over 5 years
+vehicles depreciated using the methods and lives in the tax return
+(MACRS)
 
 Understanding is sufficient to compile financial statements.
 ```
 
 **POOR DOCUMENTATION:**
 ```
-Small plumbing company. Cash basis.
+Small plumbing company. Tax basis.
 ```
 
 ### Example: Reading Procedures (Section E.2)
@@ -503,16 +544,17 @@ Small plumbing company. Cash basis.
 ```
 Read financial statements on 2/15/XX. Noted the following:
 
-1. Accounts receivable of $45,000 - Unusual for cash basis entity.
-   INQUIRY: Per owner, these are credit card payments in transit
-   at year-end. Determined appropriate for cash basis as
-   economically received. No adjustment needed.
+1. Accounts receivable of $45,000 - Inconsistent with the cash method.
+   INQUIRY: Per owner, these are unpaid customer invoices entered in
+   QuickBooks. Proposed entry to remove $45,000 from receivables and
+   revenue. Owner approved and posted. CORRECTED.
 
-2. Vehicle loan shows $0 current portion.
-   INQUIRY: Loan is interest-only with balloon in 20X5.
-   Reclassified $35,000 to long-term. CORRECTED.
+2. Vehicle loan of $35,000 shown entirely as long-term.
+   INQUIRY: Per the loan statement, $9,000 of principal is due within
+   12 months. Proposed reclassifying $9,000 to current, leaving
+   $26,000 long-term. Owner approved and posted. CORRECTED.
 
-3. No obvious material errors noted after corrections above.
+3. No obvious material misstatements noted after corrections above.
    Financial statements appear appropriate in form.
 ```
 
@@ -524,3 +566,7 @@ Read financial statements. No issues.
 ---
 
 *This workpaper template is for guidance. Adapt to your firm's standards and specific engagement needs.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

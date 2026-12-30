@@ -1,5 +1,7 @@
 # Materiality in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Materiality is a fundamental concept in financial reporting and affects how accountants approach compilation and review engagements. This guide provides practical guidance on materiality determination and application.
@@ -8,7 +10,9 @@ Materiality is a fundamental concept in financial reporting and affects how acco
 
 ## GAAP Definition
 
-> "The omission or misstatement of an item in a financial report is material if, in light of surrounding circumstances, the magnitude of the item is such that it is probable that the judgment of a reasonable person relying upon the report would have been changed or influenced by the inclusion or correction of the item." - FASB Concepts Statement No. 8
+> "The omission or misstatement of an item in a financial report is material if, in light of surrounding circumstances, the magnitude of the item is such that it is probable that the judgment of a reasonable person relying upon the report would have been changed or influenced by the inclusion or correction of the item." - FASB Concepts Statement No. 8, Chapter 3 (as amended 2018)
+
+AR-C 90 uses a similar idea: a misstatement or omission is material if there is a substantial likelihood that, alone or combined with others, it would influence the judgment of a reasonable user of the financial statements.
 
 ---
 
@@ -20,18 +24,19 @@ Materiality is a fundamental concept in financial reporting and affects how acco
 |---------------------|-------------|
 | Reading for obvious errors | Material obvious errors must be addressed |
 | Known departures | Material departures require report modification |
-| Disclosure omission | "Substantially all" = generally material disclosures |
+| Disclosure omission | Leaving out one or a few material notes is a departure from the framework. It is not the "substantially all disclosures omitted" election |
 
 ### Review Engagements (SSARS 25 Changes)
 
-SSARS 25 introduced explicit materiality requirements:
+SSARS 25 (periods ending on or after December 15, 2021) introduced explicit materiality requirements ([SSARS 25](https://assets.ctfassets.net/rb9cdnjh59cm/5BMOcgkNedJtTs90b7cnrs/b6d98fb77d96db625e9154050be92e2e/92317096_ssars-25.pdf)):
 
 | Requirement | Description |
 |-------------|-------------|
 | Determine materiality | For financial statements as a whole |
 | Apply to procedures | Design analytics and inquiries accordingly |
 | Evaluate misstatements | Consider identified misstatements |
-| Document | Document materiality determined |
+| Revise | Change materiality if new information would have led to a different amount |
+| Document (good practice) | No form is prescribed; record the amount, benchmark, percentage and reasoning so the file shows it was done |
 
 ---
 
@@ -67,6 +72,8 @@ SSARS 25 introduced explicit materiality requirements:
 
 ### Step 2: Apply Appropriate Percentage
 
+**These percentages are practice conventions, not SSARS or AICPA requirements.** AR-C 90 sets no benchmark or percentage; use judgment and your firm's policy.
+
 | Benchmark | Typical Range | Common Starting Point |
 |-----------|---------------|----------------------|
 | Pre-tax income | 3% - 10% | 5% |
@@ -81,9 +88,9 @@ SSARS 25 introduced explicit materiality requirements:
 | Factor | Effect on Materiality |
 |--------|----------------------|
 | User reliance | Higher reliance → Lower threshold |
-| Industry volatility | More volatile → Higher threshold |
+| Volatile earnings | Consider a steadier benchmark (revenue, assets) or a multi-year average |
 | Debt covenants | Near threshold → Lower threshold |
-| Management integrity | Concerns → Lower threshold |
+| Management integrity | Serious doubts are an acceptance or withdrawal question. A lower threshold does not fix them |
 | Regulatory environment | High regulation → Lower threshold |
 | Size of entity | Smaller → May need higher % |
 
@@ -175,15 +182,15 @@ While not as formally defined as in audits, consider:
 |-------|--------|---------|
 | Overall materiality | $25,000 | Financial statements as a whole |
 | Performance materiality | $15,000 | Threshold for investigation |
-| Posting threshold | $5,000 | Items below this typically ignored |
+| Clearly trivial threshold | $1,250 (5% of overall) | Items below this are not accumulated |
 
 ---
 
 ## Qualitative Materiality
 
-### Always Material Items
+### Items That Can Be Material Even When Small
 
-Certain items are material regardless of amount:
+The nature of these items can make them material at amounts below the numeric threshold:
 
 | Item | Why Material |
 |------|-------------|
@@ -235,29 +242,33 @@ Certain items are material regardless of amount:
 
 | Category | Description |
 |----------|-------------|
-| Known | Specifically identified misstatements |
-| Likely | Projected from specific identification |
-| Estimated | Estimates where actual may differ |
+| Factual | Specifically identified; no doubt about the error |
+| Judgmental | Arises from an estimate or policy choice the accountant considers unreasonable |
+| Projected | Extrapolated from a sample; uncommon in a review, because sampling is not a normal review procedure |
 
 ### Compare to Materiality
 
 ```
 MISSTATEMENT EVALUATION:
 
-Known misstatements:
+Factual misstatements:
   - Uncorrected depreciation error          $ 3,000
-  - Classification error (immaterial)             0
 
-Likely misstatements:
-  - Projected A/R understatement           $ 8,000
+Judgmental misstatements:
+  - Allowance for credit losses understated $ 8,000
 
 Total uncorrected misstatements:           $11,000
+(both overstate pre-tax income)
 
 Materiality:                               $25,000
 
 Conclusion: Uncorrected misstatements ($11,000) are
-           less than materiality ($25,000). No
-           modification to conclusion required.
+           less than materiality ($25,000), and no
+           qualitative factor makes them material. No
+           modification to conclusion required. Attach
+           the summary to the representation letter:
+           management must represent that it believes
+           the uncorrected effects are immaterial.
 ```
 
 ---
@@ -308,7 +319,7 @@ Prepared by: ________________ Date: ________________
 
 ## Key Takeaways
 
-1. **Materiality is required for reviews (SSARS 25)** - Must determine and document
+1. **Materiality is required for reviews (SSARS 25)** - Must determine and apply it; document it as evidence that you did
 2. **Compilation uses materiality concept** - For obvious errors and departures
 3. **Use appropriate benchmarks** - Select based on entity type and circumstances
 4. **Consider qualitative factors** - Amount alone isn't enough
@@ -320,7 +331,7 @@ Prepared by: ________________ Date: ________________
 
 ## Related Resources
 
-- SSARS 25 - Materiality in Review Engagements
+- SSARS 25 - Materiality in a Review of Financial Statements and Adverse Conclusions
 - [AR-C 90 - Review Engagements](../sections/AR-C-90-Review-Engagements.md)
 - [Analytical Procedures](../checklists/analytical-procedures.md)
 - FASB Concepts Statement No. 8

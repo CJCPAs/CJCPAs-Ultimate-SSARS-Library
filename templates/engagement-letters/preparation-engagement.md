@@ -28,7 +28,7 @@ We will prepare the financial statements in accordance with **[accounting princi
 
 ### Our Responsibilities
 
-We will conduct our engagement in accordance with Statements on Standards for Accounting and Review Services (SSARS) promulgated by the Accounting and Review Services Committee of the AICPA. We will prepare the financial statements based on information you provide.
+The objective of our engagement is to prepare financial statements in accordance with **[applicable framework]** based on information you provide. We will conduct our engagement in accordance with Statements on Standards for Accounting and Review Services (SSARS) promulgated by the Accounting and Review Services Committee of the AICPA, and comply with the AICPA Code of Professional Conduct.
 
 **Please be aware that we will not:**
 - Audit or review the financial statements
@@ -36,20 +36,28 @@ We will conduct our engagement in accordance with Statements on Standards for Ac
 - Verify the accuracy or completeness of the information you provide
 - Gather evidence for the purpose of expressing an opinion or a conclusion
 
-### Legend Requirement
+Our engagement cannot be relied upon to identify or disclose any financial statement misstatements, including those caused by fraud or error, or to identify or disclose any wrongdoing within the company or noncompliance with laws and regulations.
 
-Each page of the financial statements will include a legend stating: **"No assurance is provided on these financial statements."** This legend is required by professional standards.
+### No-Assurance Statement
+
+**[Choose appropriate option:]**
+
+**Option A - Legend:**
+The financial statements will not be accompanied by a report. You agree that each page of the financial statements will include a statement that no assurance is provided, such as: **"No assurance is provided on these financial statements."**
+
+**Option B - Disclaimer** (if the statement cannot be placed on each page):
+We will issue a disclaimer stating that the financial statements were not subjected to an audit, review, or compilation engagement by us and that we do not express an opinion or a conclusion, nor provide any assurance on them.
 
 ### Your Responsibilities
 
 You are responsible for:
 
-1. **Preparation and fair presentation** of the financial statements in accordance with **[applicable framework]**
+1. **Selecting [applicable framework]** as the financial reporting framework, and for the financial statements, which remain your representations even though we prepare them
 2. **Designing, implementing, and maintaining internal control** relevant to the preparation and fair presentation of the financial statements
 3. **Preventing and detecting fraud**
 4. **Ensuring compliance** with the laws and regulations applicable to its activities
-5. **Providing accurate and complete information** necessary for the preparation of the financial statements
-6. **Making all management decisions and performing all management functions**
+5. **The accuracy and completeness** of the records, documents, explanations, and other information, including significant judgments, you provide to us
+6. **Making all management decisions and performing all management functions**, including accepting responsibility for significant judgments we help you make
 
 You are also responsible for providing us with:
 - Access to all information of which you are aware that is relevant to the preparation of the financial statements
@@ -64,7 +72,17 @@ You are also responsible for providing us with:
 The financial statements will include all disclosures required by **[applicable framework]**.
 
 **Option B - Substantially All Disclosures Omitted:**
-You have informed us that the financial statements are for **[management's use only / internal use only / other: specify]** and that you do not intend to provide them to third parties. Accordingly, you have requested that we prepare financial statements that **omit substantially all disclosures required by [applicable framework]**. We understand that the financial statements may not be suitable for another purpose.
+You have requested that we prepare financial statements that **omit substantially all disclosures [and the statement of cash flows] required by [applicable framework]**. The omission will be disclosed in the financial statements **[or in our disclaimer]**. You represent that the omission is not intended to mislead anyone who may use the financial statements. **[Optional: You have informed us that the financial statements are for management's use only.]**
+
+### Known Departures
+
+**[Choose appropriate option:]**
+
+**Option A:** We are not aware of any departures from **[applicable framework]** that the financial statements will contain **[other than the omitted disclosures described above]**.
+
+**Option B:** The financial statements will contain the following known departure(s) from **[applicable framework]**: **[describe]**. The departure(s) will be disclosed in the financial statements.
+
+If we become aware of other departures, we will ask you to correct them. If they are not corrected or disclosed, we may withdraw from the engagement.
 
 ### Independence
 
@@ -82,7 +100,7 @@ Our fee for these services will be **[$XXX / based on our standard hourly rates 
 ### Other Terms
 
 **[Include any additional terms such as:]**
-- Limitation of liability provisions
+- Limitation of liability provisions (some regulators restrict or prohibit these; obtain legal advice)
 - Dispute resolution procedures
 - Record retention policies
 - Use of third-party service providers
@@ -121,25 +139,38 @@ Add the following paragraph after "Services to Be Performed":
 
 > This engagement letter will be effective for all preparation engagements performed for **[Company Name]** until it is terminated, amended, or superseded. We will prepare **[monthly/quarterly/annual]** financial statements under this engagement.
 
+SSARSs do not set a renewal period. Renewing the letter at least annually is good practice.
+
 ### For Specific Purpose Statements
 
 Add:
 
 > The financial statements are intended solely for **[specify purpose]** and should not be used for any other purpose.
 
+AR-C 70 does not itself limit prepared statements to internal use. Clients may give them to third parties with the no-assurance statement in place.
+
 ### Required Elements Checklist
 
 Ensure your engagement letter includes:
 
-- [ ] Objective and scope of the engagement
+**Required by AR-C 70:**
+- [ ] Objective of the engagement
 - [ ] Management's responsibilities
+- [ ] Management's agreement that each page will state that no assurance is provided, or that the accountant will issue a disclaimer
 - [ ] Accountant's responsibilities
 - [ ] Limitations of the engagement (no assurance)
 - [ ] Financial reporting framework to be used
-- [ ] Legend requirement disclosure
+- [ ] Whether the statements will contain known departures or omit substantially all disclosures
+- [ ] Signature of the accountant or firm
+- [ ] Signature of management or those charged with governance
+
+**Recommended:**
 - [ ] Fee arrangement
-- [ ] Client signature/acknowledgment
 
 ---
 
 **Return to:** [Engagement Letters Index](README.md) | [AR-C 70 Section](../../sections/AR-C-70-Preparation-Engagements.md)
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

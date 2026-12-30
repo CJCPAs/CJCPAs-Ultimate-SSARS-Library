@@ -1,8 +1,10 @@
 # Engagement Letter Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-This directory contains comprehensive engagement letter templates for all SSARS service types. Each template includes required elements per professional standards and practical variations for common situations.
+This directory contains engagement letter templates for preparation, compilation, and review engagements. Each template is written to cover the elements the relevant AR-C section requires, plus common variations. These are original educational templates, not AICPA text. The AICPA's own illustrative letters are in the exhibits to AR-C 70, 80, and 90. Have your attorney and professional liability insurer review a letter before you use it.
 
 ---
 
@@ -10,7 +12,7 @@ This directory contains comprehensive engagement letter templates for all SSARS 
 
 | Template | AR-C Section | Independence | Report |
 |----------|--------------|--------------|--------|
-| [Preparation Engagement](preparation-engagement.md) | AR-C 70 | Not Required | No (Legend only) |
+| [Preparation Engagement](preparation-engagement.md) | AR-C 70 | Not Required | No (Legend, or disclaimer) |
 | [Compilation Engagement](compilation-engagement.md) | AR-C 80 | Not Required* | Yes |
 | [Review Engagement](review-engagement.md) | AR-C 90 | Required | Yes |
 
@@ -22,24 +24,28 @@ This directory contains comprehensive engagement letter templates for all SSARS 
 
 ### All Engagement Letters Must Include:
 
-1. **Objective and scope** of the engagement
+1. **Objectives** of the engagement
 2. **Management's responsibilities**
 3. **Accountant's responsibilities**
 4. **Limitations** of the engagement
 5. **Financial reporting framework** to be used
-6. **Fee arrangement**
-7. **Client acknowledgment/signature**
+6. **Both signatures:** the accountant (or firm) and management (or those charged with governance)
+
+Fees are not a required element under SSARSs, but a fee section is standard practice and is included in the templates.
 
 ### Additional Elements by Type:
 
 | Element | Preparation | Compilation | Review |
 |---------|-------------|-------------|--------|
-| Legend requirement | Yes | No | No |
-| Report description | No | Yes | Yes |
-| Independence statement | No | If not independent | Yes (required) |
-| Management rep letter | No | No | Yes |
-| Analytical procedures | No | No | Yes |
-| Inquiry procedures | No | No | Yes |
+| Management agrees each page will say no assurance is provided, or accountant will issue a disclaimer | **Required** | No | No |
+| Whether statements will contain known departures or omit substantially all disclosures | **Required** | Recommended | Recommended |
+| Expected form and content of report | No | **Required** | **Required** |
+| Statement that the report may differ from its expected form and content | No | **Required** | **Required** |
+| Management will include the report in any document saying the statements were compiled/reviewed | No | **Required** | **Required** |
+| Management will provide a representation letter | No | No | **Required** |
+| Substantially less in scope than an audit; no opinion | No | No | **Required** |
+| Independence statement | No | Recommended | Recommended |
+| Description of analytical and inquiry procedures | No | No | Recommended |
 
 ---
 
@@ -89,7 +95,7 @@ This directory contains comprehensive engagement letter templates for all SSARS 
 - Required responsibilities statements
 - Limitations of the engagement
 - Framework identification
-- Client acknowledgment
+- Accountant and client signatures
 
 ---
 
@@ -99,7 +105,7 @@ This directory contains comprehensive engagement letter templates for all SSARS 
 2. **Missing required elements** - Use checklists
 3. **Wrong independence statement** - Match to actual status
 4. **Inconsistent framework** - Same framework throughout
-5. **No client signature** - Always get written acknowledgment
+5. **Missing signature** - Both the firm and the client must sign
 6. **Vague scope** - Be specific about what's included
 
 ---
@@ -109,10 +115,11 @@ This directory contains comprehensive engagement letter templates for all SSARS 
 | Client Need | Use This Template |
 |-------------|------------------|
 | Internal financial statements only | Preparation |
-| Third parties may see statements | Compilation |
+| Third parties will see statements but do not ask for a report | Preparation or Compilation |
+| Third party asks for a CPA's report without assurance | Compilation |
 | Bank requires assurance | Review |
 | Lower cost option needed | Preparation or Compilation |
-| You provide bookkeeping services | Preparation or Compilation |
+| You provide bookkeeping services | Any, if the ET 1.295 nonattest services requirements are met. If independence is impaired, Preparation or Compilation only |
 | Creditor requires reviewed financials | Review |
 
 ---

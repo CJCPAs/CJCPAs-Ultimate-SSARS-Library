@@ -1,5 +1,7 @@
 # Construction Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Construction companies present unique challenges for SSARS engagements due to long-term contract accounting, percentage-of-completion revenue recognition, job costing, retainage, bonding requirements, and specialized financial statement presentation.
@@ -74,22 +76,41 @@ Less: Revenue Previously Recognized           (600,000)
 Current Period Revenue                    $   300,000
 ```
 
+**Before you trust the percentage:** leave unexpected wasted material and labor out of costs incurred. If large third-party materials were delivered but not yet installed and the conditions in ASC 606-10-55-21(b) are met, take their cost out of the numerator, the denominator *and* the contract price, then add revenue equal to that cost (no margin). Materials the customer does not yet control are inventory.
+
+#### Loss Contracts (ASC 605-35)
+
+When total estimated cost is more than the total contract price, recognize the **whole** expected loss right away. The accrual is only the part not already in income:
+
+```
+Provision = Total expected loss - Loss already recognized to date
+          = Total expected loss x (1 - percent complete)   [cost-to-cost]
+
+Example: price $1,000,000; total estimated cost $1,100,000; 60% complete
+Total expected loss                       $ (100,000)
+Loss already recognized (60%)             $  (60,000)
+Provision to record now                   $   40,000
+```
+
 ### 2. Contract Assets and Liabilities
 
 | Account | Definition | Presentation |
 |---------|------------|--------------|
-| **Contract asset** | Revenue recognized > Billings | Current asset |
-| **Contract liability** | Billings > Revenue recognized | Current liability |
-| **Retainage receivable** | Amounts withheld pending completion | Separate line or disclosure |
+| **Contract asset** | Revenue recognized > Billings, net by contract | Usually current (operating cycle) |
+| **Contract liability** | Billings > Revenue recognized, net by contract | Usually current (operating cycle) |
+| **Retainage - still conditional** | Withheld until further work, completion or acceptance | Part of that contract's *net contract asset or liability*, even though billed |
+| **Retainage - unconditional** | Only the passage of time remains | Receivable |
 | **Retainage payable** | Amounts withheld from subs | Current or long-term liability |
+
+Each contract is shown net as one contract asset or one contract liability. Do not net one contract against another. See the [FASB staff educational paper on retainage](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) (April 2025), which explains existing GAAP and suggests voluntary captions such as "contract assets, including conditional retainage of $X."
 
 ### 3. Costs to Obtain/Fulfill Contracts
 
 | Cost Type | Treatment |
 |-----------|-----------|
 | **Pre-contract costs** | Expense as incurred (unless specific exception) |
-| **Bid costs** | Expense as incurred |
-| **Mobilization costs** | May be capitalizable; amortize over contract |
+| **Bid costs** | Expense as incurred, unless incurred only because the contract was won, or chargeable to the customer win or lose |
+| **Mobilization costs** | Capitalize only if all three ASC 340-40-25-5 conditions are met; amortize over contract |
 | **Direct costs** | Include in job costs |
 | **Indirect costs** | Allocate systematically |
 
@@ -97,11 +118,11 @@ Current Period Revenue                    $   300,000
 
 | Item | Recognition |
 |------|------------|
-| **Approved change orders** | Add to contract price |
-| **Unapproved change orders** | Variable consideration - constrain estimate |
-| **Claims** | Include only to extent highly probable |
+| **Approved change orders** | Modify the contract price (or treat as a separate contract if the added work is distinct and priced at its stand-alone price) |
+| **Unapproved change orders** | If the scope is approved or enforceable but the price is not settled: variable consideration, subject to the constraint |
+| **Claims** | Include only if enforceable, and only to the extent it is **probable** that a significant reversal of cumulative revenue will not occur (ASC 606-10-32-11; "highly probable" is the IFRS 15 wording) |
 | **Incentive payments** | Variable consideration - estimate and constrain |
-| **Penalties** | Reduce transaction price |
+| **Penalties and liquidated damages** | Variable consideration - reduce transaction price |
 
 ---
 
@@ -116,10 +137,12 @@ ASSETS:
   Cash and equivalents
   Contract receivables
     Billed receivables
-    Unbilled receivables (retainage)
+    Retainage (unconditional portion only)
+    Less: allowance for credit losses
   Contracts in progress (cost + profit to date)
   Less: Billings to date
-    = Contract assets (underbillings)
+    = Contract assets (underbillings, including
+      conditional retainage)
   Inventory (materials, work in process)
   Property and equipment (heavy equipment)
   Deposits on equipment
@@ -132,7 +155,7 @@ LIABILITIES:
     = Contract liabilities (overbillings)
   Notes payable - equipment
   Line of credit
-  Surety bond obligations
+  Provision for losses on contracts
   Accrued payroll and taxes
 ```
 
@@ -141,16 +164,20 @@ LIABILITIES:
 ```
 CONSTRUCTION WORKING CAPITAL:
 
-Traditional Current Assets
-Less: Traditional Current Liabilities
+Current Assets (contract assets are ALREADY included)
+Less: Current Liabilities (contract liabilities are ALREADY included)
 = Working Capital
 
-BUT ALSO CONSIDER:
-+ Underbillings (contract assets)
-- Overbillings (contract liabilities)
+SURETIES THEN OFTEN SUBTRACT ITEMS THEY DISCOUNT, FOR EXAMPLE:
+- Prepaid expenses
+- Receivables over 90 days old
+- Related party and owner receivables
+- Some or all underbillings (especially on nearly finished jobs)
+- Slow or obsolete inventory
 = Adjusted Working Capital
 
-Bonding companies focus on adjusted working capital
+Do not add underbillings a second time. Each surety has its own
+formula; ask for it.
 ```
 
 ---
@@ -195,7 +222,8 @@ Bonding companies focus on adjusted working capital
 ### Inquiry Areas for Construction
 
 ```
-Required Construction-Specific Inquiries:
+Suggested Construction-Specific Inquiries (in addition to those
+AR-C 90 requires):
 
 [ ] Status of major contracts - progress, issues, disputes
 [ ] Change orders - approved, pending, disputed
@@ -232,39 +260,43 @@ Job #  Job Name               Amount     Incurred   Profit    Earned     to Date
 1001   City Hall Renovation   1,500,000    900,000   150,000  1,050,000  1,100,000      50,000
 1002   School Addition        2,000,000  1,600,000   200,000  1,800,000  1,700,000    (100,000)
 1003   Office Building        3,500,000  2,100,000   350,000  2,450,000  2,300,000    (150,000)
-1004   Retail Center            800,000    720,000    80,000    800,000    850,000      50,000
+1004   Retail Center          1,000,000    720,000    80,000    800,000    850,000      50,000
        ---------------------- ---------  ---------  --------  ---------  ----------  -----------
-       TOTALS                 7,800,000  5,320,000   780,000  6,100,000  5,950,000    (150,000)
+       TOTALS                 8,000,000  5,320,000   780,000  6,100,000  5,950,000    (150,000)
                               =========  =========  ========  =========  ==========  ===========
 
 Contract assets (underbillings)                                                         250,000
 Contract liabilities (overbillings)                                                    (100,000)
                                                                                       -----------
-Net position                                                                            150,000
+Net position (reconciles to the total above)                                            150,000
                                                                                       ===========
 ```
 
-#### Required Disclosures
+Show the $250,000 and the $100,000 separately on the balance sheet; do not present the $150,000 net. A full schedule also has columns for total estimated cost, percent complete, estimated gross profit, and prior-period and current-period amounts. Billings above the contract price, or margin that differs from the job's estimated margin, are signs of an error.
+
+#### Disclosures
 
 | Disclosure | Content |
 |------------|---------|
 | **Revenue recognition** | Method for measuring progress |
 | **Contract balances** | Assets, liabilities, retainage |
 | **Significant judgments** | Estimates, variable consideration |
-| **Backlog** | Remaining performance obligations |
-| **Contract costs** | Capitalized costs, amortization |
+| **Backlog** | Remaining performance obligations: public companies. **Nonpublic entities may omit this entirely** (ASC 606-10-50-16); many contractors give it voluntarily for sureties |
+| **Contract costs** | Capitalized costs, amortization; nonpublic entities may elect out (ASC 340-40-50-4) |
+| **Credit losses** | Policy for receivables and contract assets (ASC 326), and any election under ASU 2025-05 (annual periods beginning after December 15, 2025; [ASU text](https://storage.fasb.org/ASU%202025-05.pdf)) |
+| **Concentrations** | Major customers, geography, bonding |
 | **Related parties** | Common in construction (affiliated companies) |
 
 ### Common Departures from GAAP (Construction)
 
 | Departure | Issue |
 |-----------|-------|
-| **Completed contract method** | Not GAAP under ASC 606 for most contracts |
+| **Completed contract method** | Not a method under ASC 606. Revenue at a point in time applies only if none of the over-time criteria in 606-10-25-27 is met. (It may appear in income tax basis statements, a special purpose framework) |
+| **No loss provision** | The full expected loss must be recognized once it is evident (ASC 605-35) |
 | **Improper cost-to-complete** | Not updating estimates |
 | **Ignoring variable consideration** | Not including change orders/claims properly |
 | **Missing contract balance disclosures** | Required under ASC 606 |
-| **No backlog disclosure** | Required for remaining performance obligations |
-| **Retainage classification** | Should segregate or disclose |
+| **Retainage classification** | Conditional retainage shown as a receivable instead of in the net contract position |
 
 ---
 
@@ -300,12 +332,15 @@ Common in large construction projects:
 |-------|---------------|
 | **Equity method** | For significant joint ventures |
 | **Consolidation** | If control exists |
-| **Pro-rata method** | Sometimes used in practice |
+| **Proportionate consolidation** | Allowed only in limited cases, such as unincorporated construction ventures |
+| **New JV formed on or after January 1, 2025** | The venture's own statements measure contributed net assets at fair value (ASU 2023-05) |
 | **Related party** | Transactions with JV partners |
 
 ---
 
-## Common Peer Review Deficiencies - Construction
+## Issues to Watch For in Peer Review - Construction
+
+These are practice observations, not a published AICPA list or ranking.
 
 | Deficiency | Prevention |
 |------------|------------|
@@ -314,7 +349,7 @@ Common in large construction projects:
 | Change orders not addressed | Determine status and recognition |
 | Missing contract asset/liability disclosure | Present properly on face or notes |
 | Fade/gain analysis not performed | Compare original to revised estimates |
-| Backlog disclosure missing | Disclose remaining performance obligations |
+| Loss provision missing or miscalculated | Test every job where estimated cost exceeds price |
 | Retainage not properly presented | Classify or disclose appropriately |
 
 ---
@@ -326,7 +361,7 @@ Common in large construction projects:
 ```
 [ ] Engagement letter referencing construction considerations
 [ ] Understanding of revenue recognition method
-[ ] WIP schedule obtained and reviewed
+[ ] WIP schedule obtained and read
 [ ] Job cost system understanding documented
 [ ] Change order status determined
 [ ] Cost-to-complete methodology understood
@@ -364,7 +399,11 @@ Construction-Specific Representations:
   all anticipated costs to complete the contracts.
 
 • All approved and unapproved change orders have been disclosed, and
-  variable consideration has been constrained appropriately.
+  variable consideration has been included only to the extent it is
+  probable that a significant revenue reversal will not occur.
+
+• Provisions have been recorded for the full expected loss on all
+  contracts where estimated total cost exceeds the contract price.
 
 • All known contract disputes, claims, and pending litigation have
   been disclosed.
@@ -376,7 +415,8 @@ Construction-Specific Representations:
   have been properly classified.
 
 • All retainage receivable is expected to be collected within [timeframe],
-  and amounts not collectible have been reserved.
+  and the allowance for credit losses is adequate. Conditional
+  retainage is included in contract assets or liabilities.
 
 • All significant joint ventures and construction-related related party
   transactions have been disclosed.
@@ -397,14 +437,14 @@ Construction-Specific Representations:
 4. **Over/underbillings tell a story** - Extreme positions indicate issues
 5. **Fade analysis is essential** - Compare original to revised estimates
 6. **Bonding matters** - Working capital and WIP accuracy are critical
-7. **ASC 606 changed construction accounting** - Completed contract is generally gone
+7. **ASC 606 changed construction accounting** - The completed contract method is not available under GAAP
 
 ---
 
 ## Resources
 
 - AICPA Audit and Accounting Guide: Construction Contractors
-- ASC 606 Implementation Guidance for Construction
+- [FASB staff educational paper: retainage for construction contractors](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) (April 2025)
 - CFMA (Construction Financial Management Association)
 - AGC (Associated General Contractors)
 - Surety industry publications

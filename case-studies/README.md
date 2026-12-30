@@ -1,8 +1,10 @@
 # SSARS Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-This section provides real-world case studies to help practitioners navigate complex situations in compilation and review engagements. Each case study presents a scenario, analysis, and recommended approach.
+This section provides hypothetical case studies to help practitioners navigate complex situations in compilation and review engagements. Each case study presents a scenario, analysis, and recommended approach.
 
 ---
 
@@ -10,11 +12,12 @@ This section provides real-world case studies to help practitioners navigate com
 
 | Category | Description |
 |----------|-------------|
+| [Complete Review Example](complete-review-example.md) | One review from planning to report, with financial statements that tie |
 | [Compilation Cases](compilation-case-studies.md) | Complex compilation scenarios |
 | [Review Cases](review-case-studies.md) | Review engagement challenges |
 | [Independence Cases](independence-case-studies.md) | Independence threat scenarios |
-| [Reporting Cases](reporting-case-studies.md) | Report modification decisions |
-| [Ethical Dilemmas](ethics-case-studies.md) | Professional judgment situations |
+| [Reporting Cases](reporting-case-studies.md) | Nine report modification decisions |
+| [Ethical Dilemmas](ethics-case-studies.md) | Pressure, confidentiality, fees, records, and your own errors |
 
 ---
 
@@ -40,3 +43,7 @@ After studying these cases, practitioners should be able to:
 ---
 
 *These case studies are for educational purposes. Always apply professional judgment to specific situations and consult current standards.*
+
+---
+
+**Return to:** [Main Library](../README.md)

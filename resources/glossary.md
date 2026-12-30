@@ -1,6 +1,10 @@
 # SSARS Glossary of Terms
 
-## Comprehensive Definitions for Compilation and Review Services
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
+## Plain-Language Definitions for Preparation, Compilation and Review Services
+
+These are paraphrases, not AICPA or FASB definitions.
 
 ---
 
@@ -10,7 +14,7 @@
 A practitioner (or the practitioner's firm) conducting a SSARS engagement. The term includes partners and staff.
 
 ### Adverse Conclusion (Review)
-A conclusion that the financial statements are not in accordance with the applicable financial reporting framework due to the pervasiveness of material departures.
+A conclusion that the financial statements are not in accordance with the applicable financial reporting framework because of departures that are both material and pervasive. Allowed in reviews since SSARS 25.
 
 ### Agreed-Upon Terms
 The terms of the engagement agreed between the accountant and the client, documented in an engagement letter.
@@ -22,7 +26,7 @@ Evaluations of financial information through analysis of plausible relationships
 The financial reporting framework adopted by management and, where appropriate, those charged with governance, that is acceptable in view of the nature of the entity and the objective of the financial statements.
 
 ### AR-C Section
-The designation for sections in the AICPA Professional Standards covering Accounting and Review Services.
+The designation for the clarified sections of the AICPA Professional Standards covering Accounting and Review Services: 60, 70, 80, 90, 100 and 120.
 
 ### Assembly (of Documentation)
 The process of organizing the engagement file and completing the administrative process of assembling the final engagement file after the report date.
@@ -54,13 +58,13 @@ An engagement to apply accounting and financial reporting expertise to assist ma
 In a review engagement, the accountant's expression of limited assurance (e.g., "not aware of any material modifications").
 
 ### Conditional Contribution
-A contribution that depends on the occurrence of a specified future and uncertain event (applies to nonprofit accounting).
+A contribution with both a barrier the recipient must overcome and a right of return or release for the donor (nonprofit accounting, ASC 958).
 
 ### Continuation Agreement
-A document used in lieu of a new engagement letter when terms remain unchanged.
+An informal term for a short document confirming that prior terms continue. It must still be a written agreement with the required elements, signed by the accountant and management; many firms simply get a new engagement letter each year.
 
 ### Contractual Adjustments
-In healthcare, the difference between gross charges and amounts expected to be received from third-party payers.
+In healthcare, the difference between gross charges and the contracted or government rates of third-party payers.
 
 ### Covered Member
 Under AICPA independence rules, an individual in a position to influence an attest engagement.
@@ -79,14 +83,14 @@ A financial interest directly owned or under the individual's control.
 The record of procedures performed, evidence obtained, and conclusions reached. Also called workpapers or working papers.
 
 ### Documentation Completion Date
-The date by which assembly of the final engagement file should be completed (generally 60 days after report date).
+The date by which assembly of the final engagement file should be completed (ordinarily not more than 60 days after the report date, per guidance in SQMS No. 1).
 
 ---
 
 ## E
 
 ### Emphasis of Matter Paragraph
-An optional paragraph in the accountant's report that refers to a matter appropriately presented or disclosed in the financial statements that is of such importance that it is fundamental to users' understanding.
+A paragraph in the accountant's report, usually optional but required by AR-C 90 in some cases (for example, special purpose framework statements), that refers to a matter appropriately presented or disclosed in the financial statements that is of such importance that it is fundamental to users' understanding.
 
 ### Engagement Letter
 The written agreement between the accountant and client specifying the terms of the engagement.
@@ -99,9 +103,6 @@ Knowledge of the entity's business, operations, industry, accounting policies, a
 
 ### Ethical Requirements
 Requirements related to professional ethics, including independence when applicable.
-
-### Explicit Waiver
-A waiver by a user from the accountant's legal liability.
 
 ---
 
@@ -123,7 +124,7 @@ A structured representation of historical financial information, including relat
 See Financial Reporting Framework.
 
 ### Fraud
-An intentional act by one or more individuals resulting in a misrepresentation of financial statements.
+An intentional act by one or more individuals that results in a misstatement in the financial statements, through fraudulent reporting or theft of assets.
 
 ---
 
@@ -136,7 +137,7 @@ The standard framework of guidelines for financial accounting in a particular ju
 Financial statements prepared in accordance with a general purpose framework intended for a wide range of users.
 
 ### Going Concern
-The assumption that an entity will continue in operation for the foreseeable future. Substantial doubt about this must be evaluated and disclosed.
+The assumption that an entity will continue in operation for the foreseeable future. Under ASC 205-40, management evaluates whether there is substantial doubt for one year after the statements are issued or available to be issued.
 
 ### Gross Profit Margin
 The percentage of revenue remaining after deducting cost of goods sold.
@@ -214,7 +215,7 @@ The ability to meet short-term obligations.
 Those with executive responsibility for the conduct of the entity's operations.
 
 ### Management Representation Letter
-A written statement by management confirming certain representations made during the engagement. Required in reviews; recommended in compilations.
+A written statement by management confirming certain representations made during the engagement. Required in reviews, dated as of the report date; optional in compilations.
 
 ### Material Misstatement
 A misstatement that is of sufficient magnitude to affect users' decisions.
@@ -223,7 +224,7 @@ A misstatement that is of sufficient magnitude to affect users' decisions.
 The magnitude of an omission or misstatement that would influence users' decisions.
 
 ### Modified Report/Conclusion
-A report that deviates from the standard form due to departures, scope limitations, or other factors.
+In a review, a qualified or adverse conclusion because of a departure from the framework. A scope limitation does not lead to a modified review report; if evidence cannot be obtained, the accountant withdraws.
 
 ---
 
@@ -233,7 +234,7 @@ A report that deviates from the standard form due to departures, scope limitatio
 In nonprofit accounting, the categorization of net assets as either "with donor restrictions" or "without donor restrictions."
 
 ### Nonattest Service
-A service that does not provide assurance, such as tax preparation, consulting, or bookkeeping.
+A service other than an attest engagement, such as tax preparation, consulting, or bookkeeping. May affect independence.
 
 ### Noncompliance
 Failure to comply with laws, regulations, or contractual requirements.
@@ -243,7 +244,7 @@ Failure to comply with laws, regulations, or contractual requirements.
 ## O
 
 ### OCBOA (Other Comprehensive Basis of Accounting)
-Now called Special Purpose Frameworks - accounting bases other than GAAP.
+Older term. Now called Special Purpose Frameworks - accounting bases other than GAAP.
 
 ### Obvious Material Error
 An error that is apparent to the accountant reading the financial statements.
@@ -252,17 +253,17 @@ An error that is apparent to the accountant reading the financial statements.
 The expression of the auditor's conclusion on financial statements - not used in SSARS engagements.
 
 ### Other-Matter Paragraph
-A paragraph referring to a matter other than those presented in the financial statements that is relevant to users' understanding.
+A paragraph referring to a matter other than those presented in the financial statements that is relevant to users' understanding, such as supplementary information.
 
 ---
 
 ## P
 
 ### Percentage of Completion
-A method of recognizing revenue on long-term contracts based on the proportion of work completed.
+Older name for recognizing revenue over time as work progresses. ASC 606 calls this measuring progress; cost-to-cost is the most common input method.
 
 ### Performance Materiality
-A lower threshold than overall materiality, used to reduce the risk that aggregate misstatements exceed overall materiality.
+A lower threshold than overall materiality, used to reduce the risk that aggregate misstatements exceed overall materiality. An auditing term; some firms use a similar threshold in reviews.
 
 ### Pervasive
 A term describing effects or potential effects of misstatements that are widespread in the financial statements.
@@ -274,7 +275,7 @@ The process of developing an overall strategy and approach for the engagement.
 The accountant who previously reported on or was engaged to report on the client's financial statements.
 
 ### Preparation Engagement
-An engagement to prepare financial statements in accordance with an applicable framework, with a legend but no report.
+An engagement to prepare financial statements in accordance with an applicable framework, with a statement on each page that no assurance is provided, but no report.
 
 ### Prior Period Adjustment
 An adjustment to the opening balance of retained earnings for the correction of an error in prior period financial statements.
@@ -293,10 +294,10 @@ An attitude that includes a questioning mind and critical assessment of evidence
 ## Q
 
 ### Qualified Conclusion
-In a review, a conclusion modified due to a departure from the framework or scope limitation that is material but not pervasive.
+In a review, a conclusion modified because of a departure from the framework that is material but not pervasive. Not used for scope limitations.
 
 ### Quality Management System
-A system of policies, procedures, and practices designed to ensure quality in professional services (addressed in SSARS 26).
+A firm's system of objectives, risks and responses for quality (SQMS No. 1). SSARS 26 covers quality on the individual engagement.
 
 ---
 
@@ -321,13 +322,13 @@ See Management Representation Letter.
 Revision of previously issued financial statements to correct errors.
 
 ### Retention Period
-The length of time engagement documentation must be retained (typically minimum 5 years).
+The length of time engagement documentation must be retained (set by law, state board and firm policy; five years is a common convention).
 
 ### Retainage
-In construction, amounts withheld from contractor payments pending satisfactory completion.
+In construction, amounts withheld from contractor payments, usually until completion. If the right to payment is still conditional, it is part of the net contract asset or liability; if only time must pass, it is a receivable.
 
 ### Revenue Recognition
-The process of recording revenue when it is earned and realizable.
+The process of recording revenue when (or as) promised goods or services transfer to the customer, at the amount the entity expects to receive (ASC 606).
 
 ### Review Engagement
 An engagement to obtain limited assurance through inquiry and analytical procedures.
@@ -340,7 +341,7 @@ An engagement to obtain limited assurance through inquiry and analytical procedu
 Actions or other measures that may eliminate a threat to independence or reduce it to an acceptable level.
 
 ### Scope Limitation
-A restriction on the accountant's ability to perform necessary procedures.
+A restriction on the accountant's ability to perform necessary procedures. In a review, if sufficient appropriate review evidence cannot be obtained, no report is issued and the accountant withdraws.
 
 ### Self-Review Threat
 The threat that the accountant will not appropriately evaluate work previously performed.
@@ -355,16 +356,16 @@ Financial statements prepared in accordance with a special purpose framework.
 A financial reporting framework other than GAAP (e.g., cash basis, tax basis, regulatory basis, contractual basis).
 
 ### SSARS (Statements on Standards for Accounting and Review Services)
-The authoritative standards for compilation and review engagements, issued by ARSC.
+The authoritative standards for preparation, compilation and review engagements for nonissuers, issued by ARSC.
 
 ### Subsequent Events
-Events occurring between the financial statement date and the report date.
+Events after the balance sheet date but before the financial statements are issued or available to be issued (ASC 855).
 
 ### Substantial Doubt
-The level of concern about going concern that triggers disclosure requirements.
+Exists when it is probable that the entity will be unable to meet its obligations as they come due within one year after the statements are issued or available to be issued (ASC 205-40).
 
-### Substantively All Disclosures
-The term used when most but not all required disclosures are present (typically "substantially all" means nearly complete).
+### Substantially All Disclosures Omitted
+A management election, allowed in preparations and compilations but not reviews, to leave out nearly all of the notes. It must be disclosed and must not make the statements misleading. Leaving out only one or a few notes is a departure, not this election.
 
 ### Successor Accountant
 An accountant who is being considered or has been engaged to perform a current engagement.
@@ -389,11 +390,11 @@ Analytical procedure comparing current period amounts to prior periods.
 
 ## U
 
-### Undue Influence
-Threats or pressure that affects the accountant's objectivity.
+### Undue Influence Threat
+The threat that the accountant will give in to pressure from the client or others.
 
 ### Unmodified Conclusion
-A review conclusion that is not modified by any departures or limitations.
+A review conclusion with no qualification or adverse finding: the accountant is not aware of any material modifications that should be made.
 
 ### Unrestricted Net Assets
 In nonprofit accounting, now called "net assets without donor restrictions."
@@ -453,6 +454,7 @@ See Bookkeeping.
 | OCBOA | Other Comprehensive Basis of Accounting |
 | QC | Quality Control |
 | QM | Quality Management |
+| SQMS | Statements on Quality Management Standards |
 | SSARS | Statements on Standards for Accounting and Review Services |
 | WIP | Work in Progress |
 

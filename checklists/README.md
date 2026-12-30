@@ -1,8 +1,10 @@
 # SSARS Engagement Checklists
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-This directory contains comprehensive checklists for SSARS engagements. These checklists help ensure compliance with professional standards and consistent quality across engagements.
+This directory contains checklists for SSARS engagements. They support compliance with professional standards and consistent quality across engagements.
 
 ---
 
@@ -22,7 +24,8 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 | Item | Required |
 |------|----------|
 | Engagement letter | **Yes** |
-| Legend on each page | **Yes** |
+| "No assurance is provided" statement on each page | **Yes** (if not possible: issue a disclaimer, perform a compilation, or withdraw) |
+| Disclosure of omitted notes and known departures | **Yes**, if applicable |
 | Report | No |
 | Independence | No |
 | Analytical procedures | No |
@@ -34,11 +37,11 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 |------|----------|
 | Engagement letter | **Yes** |
 | Report | **Yes** |
-| Understanding of entity | **Yes** |
+| Understanding of the framework and significant accounting policies | **Yes** |
 | Reading financial statements | **Yes** |
-| Independence | No (disclose if not) |
+| Independence | No (evaluate; disclose in the report if lacking) |
 | Analytical procedures | No |
-| Management rep letter | No (recommended) |
+| Management rep letter | No (optional) |
 
 ### Review Engagements (AR-C 90)
 
@@ -47,9 +50,10 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 | Engagement letter | **Yes** |
 | Report | **Yes** |
 | Independence | **Yes** |
+| Materiality determined | **Yes** |
 | Analytical procedures | **Yes** |
-| Inquiries | **Yes** |
-| Management rep letter | **Yes** |
+| Inquiries, including going concern | **Yes** |
+| Management rep letter, dated as of the report date | **Yes** |
 | Understanding of entity | **Yes** |
 
 ---
@@ -58,19 +62,21 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 
 | Item | Deadline |
 |------|----------|
-| Documentation assembly | 60 days after report date |
-| Documentation retention | 5 years minimum |
+| Documentation assembly | Ordinarily not more than 60 days after the report date (SQMS No. 1 guidance), unless law or your firm's policy is shorter |
+| Documentation retention | Set by law, your state board and firm policy; five years is a common convention, not an AICPA rule |
 
 ---
 
 ## Common Deficiencies Reference
 
-### Top Peer Review Findings
+### Commonly Reported Peer Review Findings
+
+Listed in no particular order; not based on a published ranking.
 
 1. **Engagement letter issues**
    - Missing engagement letter
    - Missing required elements
-   - Not signed by client
+   - Not signed by both the accountant and management
 
 2. **Independence documentation**
    - No assessment documented
@@ -85,7 +91,8 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 4. **Management representation letter (review)**
    - Missing letter
    - Wrong date
-   - Missing required representations
+   - Missing required representations (including uncorrected misstatements)
+   - Covering only the current year in a comparative engagement
 
 5. **Report language**
    - Old or incorrect language
@@ -104,7 +111,7 @@ This directory contains comprehensive checklists for SSARS engagements. These ch
 4. **Review before issuance** - Have independent review of documentation
 5. **Retain with workpapers** - Completed checklists are documentation
 
-### Quality Control
+### Completion Check
 
 - [ ] Checklist completed during engagement
 - [ ] All items addressed or marked N/A with explanation

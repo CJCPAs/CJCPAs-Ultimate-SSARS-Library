@@ -1,16 +1,20 @@
-# AR-C Section 110: Compilation of Specified Elements, Accounts, or Items of a Financial Statement
+# Compilation of Specified Elements, Accounts, or Items of a Financial Statement (Under AR-C 80)
+
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
+> **Correction:** Earlier versions of this page called this "AR-C Section 110." There is no AR-C 110 in the AICPA codification, which has sections 60, 70, 80, 90, 100 and 120. This work is done under **AR-C 80** together with AR-C 60. (The old standalone standard was SSARS No. 13, issued before the 2014 clarity project.) The file name is unchanged so that existing links keep working. Do not cite "AR-C 110" in a letter, report or workpaper.
 
 ## Overview
 
-AR-C Section 110 provides guidance when an accountant is engaged to compile **specified elements, accounts, or items** of a financial statement rather than complete financial statements. This section addresses situations where only a portion of financial information is needed.
+This page explains how AR-C 80 applies when an accountant is engaged to compile **specified elements, accounts, or items** of a financial statement rather than complete financial statements. AR-C 80 can be applied to other historical financial information, and gives schedules of rentals, royalties, profit participation and income tax provisions as examples ([AR-C sections, AICPA](https://assets.ctfassets.net/rb9cdnjh59cm/30H0g7T5e1Rbd00RW9YJxE/c03739770e726f86bc2c88ad0599258d/ps-ar-c-sections.pdf)).
 
 ---
 
 ## Scope and Applicability
 
-### What AR-C 110 Covers
+### What Can Be Compiled
 
-This section applies to compilations of:
+AR-C 80 can be applied to compilations of:
 - **Specified elements** - Such as revenue, gross profit, or net income
 - **Specified accounts** - Such as accounts receivable, inventory, or fixed assets
 - **Specified items** - Such as rentals, royalties, or profit participation
@@ -19,7 +23,7 @@ This section applies to compilations of:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│           COMMON AR-C 110 ENGAGEMENT SCENARIOS               │
+│           COMMON SPECIFIED ELEMENT ENGAGEMENTS               │
 ├─────────────────────────────────────────────────────────────┤
 │  ROYALTY CALCULATIONS                                        │
 │  • Author/artist royalties                                   │
@@ -76,24 +80,38 @@ for the [period/date] in accordance with accounting principles generally
 accepted in the United States of America [or other specified framework].
 
 Our compilation will be performed in accordance with Statements on Standards
-for Accounting and Review Services (SSARS) issued by the American Institute
-of Certified Public Accountants. A compilation is limited to presenting
-information that is the representation of management in the form of
-[element/account/item]. We will not audit or review the [element/account/item]
-or the financial statements from which it is derived, and accordingly, we
-will not express an opinion or any other form of assurance on it.
+for Accounting and Review Services (SSARSs) promulgated by the Accounting and
+Review Services Committee of the AICPA. In a compilation, we apply accounting
+and financial reporting expertise to help management present the
+[element/account/item]. We are not required to verify the accuracy or
+completeness of the information management gives us. We will not audit or
+review the [element/account/item] or the financial statements from which it is derived, and accordingly, we
+will not express an opinion, a conclusion, or any assurance on it.
 
 Management is responsible for:
 • Preparing and presenting the [element/account/item] in accordance with
   [applicable framework]
 • Providing accurate and complete information
 • The selection and application of accounting principles
-• Ensuring the [element/account/item] is free from material misstatement
+• Designing, implementing and maintaining internal control relevant to the
+  [element/account/item], and preventing and detecting fraud
+• Complying with applicable laws and regulations
+• Including our report whenever the [element/account/item] is given to others
+  with an indication that we compiled it
 
 Our responsibility is to compile the [element/account/item] in accordance
-with SSARS. Our report will not express any assurance on the
-[element/account/item].
+with SSARSs. We will issue a written report that will not express any
+assurance on the [element/account/item]. The report may need to be changed
+if circumstances require it [describe any expected change, such as a
+departure or our lack of independence].
+
+[Signature of accountant and date]
+
+Acknowledged and agreed on behalf of [Entity Name]:
+[Signature, title and date]
 ```
+
+These are sample provisions. Compare them with the current AR-C 80 list of required terms.
 
 ### 2. Understanding Requirements
 
@@ -123,7 +141,7 @@ The accountant should obtain an understanding of:
 
 ### Important Consideration
 
-AR-C 110 compilations may be performed:
+Specified element compilations may be performed:
 - **In conjunction with** a compilation of complete financial statements
 - **Independent of** any engagement on complete financial statements
 
@@ -149,16 +167,16 @@ You may compile specified elements even if you:
 
 The compilation report on specified elements should include:
 
-1. **Title** - Including "Independent" if independent
-2. **Addressee** - Appropriate recipients
-3. **Identification** - Specify what was compiled
-4. **Period/Date** - Time frame covered
-5. **Management's responsibility** - For the specified element
-6. **Accountant's responsibility** - Compilation per SSARS
-7. **Statement of no assurance** - No opinion or assurance
-8. **Framework identification** - How element is measured
-9. **Signature** - Firm or individual
-10. **Date** - Date of report
+1. **Management's responsibility** - For the specified element
+2. **Identification** - What was compiled, the entity, and the basis of measurement
+3. **Period/Date** - Time frame covered
+4. **SSARS statement** - Compilation performed in accordance with SSARSs promulgated by the ARSC of the AICPA
+5. **Statement of no assurance** - Did not audit or review; not required to verify the information; no opinion, conclusion or any assurance
+6. **Signature** - Firm or accountant (manual or printed)
+7. **City and state**
+8. **Date** - When the compilation procedures were completed
+
+A title and an addressee are customary but not required in a compilation report. Since SSARS 21 the standard report is one short paragraph with no headed responsibility sections.
 
 ### Sample Compilation Report - Specified Elements
 
@@ -167,23 +185,16 @@ Independent Accountant's Compilation Report
 
 To the Management of XYZ Company
 
-We have compiled the accompanying schedule of gross revenues of XYZ Company
-for the year ended December 31, 20XX. We have not audited or reviewed the
-schedule of gross revenues and, accordingly, do not express an opinion or
-provide any assurance about whether the schedule is in accordance with
-accounting principles generally accepted in the United States of America.
-
-Management is responsible for the preparation and fair presentation of the
-schedule of gross revenues in accordance with accounting principles generally
-accepted in the United States of America and for designing, implementing,
-and maintaining internal control relevant to the preparation and fair
-presentation of the schedule.
-
-Our responsibility is to conduct the compilation in accordance with Statements
-on Standards for Accounting and Review Services issued by the American Institute
-of Certified Public Accountants. The objective of a compilation is to assist
-management in presenting the schedule of gross revenues in accordance with
-accounting principles generally accepted in the United States of America.
+Management is responsible for the accompanying schedule of gross revenues of
+XYZ Company for the year ended December 31, 20XX, in accordance with accounting
+principles generally accepted in the United States of America. I (We) have
+performed a compilation engagement in accordance with Statements on Standards
+for Accounting and Review Services promulgated by the Accounting and Review
+Services Committee of the AICPA. I (We) did not audit or review the schedule of
+gross revenues nor was (were) I (we) required to perform any procedures to
+verify the accuracy or completeness of the information provided by management.
+I (We) do not express an opinion, a conclusion, nor provide any form of
+assurance on this schedule of gross revenues.
 
 [Accountant's signature]
 [City, State]
@@ -202,6 +213,8 @@ If the accountant is not independent:
 I am (We are) not independent with respect to XYZ Company.
 ```
 
+Giving the reason is optional. If you give any reason, include all of them. Also drop the word "Independent" from the report title.
+
 #### Known Departure from Framework
 
 If there is a known departure:
@@ -210,9 +223,10 @@ If there is a known departure:
 [Add before the signature:]
 
 Accounting principles generally accepted in the United States of America
-require [describe required treatment]. Management has informed us that
-[describe the departure]. The effects of this departure on the schedule
-of gross revenues have not been determined.
+require [describe required treatment]. Management has informed me (us) that
+[describe the departure]. [State the effects if management has determined
+them or you know them. If not:] Management has not determined the effects of
+this departure on the schedule of gross revenues.
 ```
 
 ---
@@ -228,7 +242,8 @@ When the specified element is compiled pursuant to a contractual arrangement:
 - Ensure element is measured per contract terms
 - Consider if contract basis differs from GAAP
 - Disclose any departures from contract requirements
-- May need to restrict use of report
+- Name the contract basis in the report and say it is not GAAP
+- A contractual basis usually calls for limiting use of the report to the contract parties; check the special purpose framework guidance in AR-C 80
 
 **Example:** Compiling gross revenues for franchise royalty calculation where the franchise agreement defines "gross revenues" differently than GAAP.
 
@@ -249,7 +264,8 @@ When compiling multiple elements in one engagement:
 Report Options:
 
 Option 1: Single report covering all elements
-• "We have compiled the accompanying schedules of [list elements]..."
+• "Management is responsible for the accompanying schedules of
+  [list elements]..."
 
 Option 2: Separate reports for each element
 • Individual reports for each element
@@ -280,10 +296,11 @@ Option 2: Separate reports for each element
 
 ---
 
-## Common Peer Review Deficiencies
+## Issues to Watch For
 
 | Deficiency | Prevention |
 |------------|------------|
+| Citing "AR-C 110" or using pre-SSARS 21 "We have compiled..." wording | Use AR-C 80 and the current one-paragraph report |
 | Missing or inadequate engagement letter | Ensure letter specifies exact elements |
 | Element not clearly identified | Precisely describe what is compiled |
 | Framework not specified | Clearly state the measurement basis |
@@ -318,7 +335,7 @@ Option 2: Separate reports for each element
 
 ### Example 3: Revenue for Covenant Compliance
 
-**Situation:** Bank requires a schedule of revenue for debt covenant calculation.
+**Situation:** Bank requires a schedule of revenue for debt covenant calculation. (If the bank wants assurance on compliance, a compilation will not do; that is a different engagement.)
 
 **Approach:**
 1. Review loan agreement's revenue definition
@@ -340,7 +357,7 @@ Option 2: Separate reports for each element
 
 ## Differences from Full Financial Statement Compilation
 
-| Aspect | Full Financials (AR-C 80) | Specified Elements (AR-C 110) |
+| Aspect | Full Financials (AR-C 80) | Specified Elements (also AR-C 80) |
 |--------|--------------------------|------------------------------|
 | **Scope** | Complete financial statements | Specific elements only |
 | **Engagement letter** | Required | Required |
@@ -385,7 +402,7 @@ Some specified element reports may warrant restriction:
 ### Restricted Use Language
 
 ```
-[Add after the accountant's responsibility paragraph:]
+[Add as a separate paragraph near the end of the report:]
 
 This report is intended solely for the information and use of
 [identify specified parties, e.g., management of XYZ Company and ABC Bank]
