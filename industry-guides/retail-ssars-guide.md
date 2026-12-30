@@ -1,5 +1,7 @@
 # Retail Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Retailers have many small sales, thin margins, and large inventories. The main questions are whether inventory is really there and worth what it cost, and whether sales are recorded gross, net, and in the right month.

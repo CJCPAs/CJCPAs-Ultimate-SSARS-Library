@@ -1,5 +1,7 @@
 # Ethics Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 These hypothetical cases cover pressure, confidentiality, fees, and honesty. Independence has its [own set](independence-case-studies.md). The rules behind them are summarized in the [ethics and independence guide](../advanced-topics/ethics-independence-guide.md) and set out in the [AICPA Code](https://www.aicpa-cima.com/resources/download/aicpa-code-of-professional-conduct). Your state board's rules control your license.

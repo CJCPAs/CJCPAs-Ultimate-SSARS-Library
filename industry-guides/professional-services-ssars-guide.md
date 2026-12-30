@@ -1,5 +1,7 @@
 # Professional Services Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Law firms, engineers, architects, consultants, marketing agencies, and accounting firms sell time and expertise. They have little inventory and few fixed assets. What goes wrong is revenue timing, unbilled work, client money, and owner pay.

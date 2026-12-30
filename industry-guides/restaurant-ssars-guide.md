@@ -1,5 +1,7 @@
 # Restaurant & Hospitality Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Restaurant and hospitality entities present unique challenges for SSARS engagements due to high-volume cash transactions, tip and gratuity accounting, inventory management, franchise arrangements, gift card liabilities, and specialized revenue streams.

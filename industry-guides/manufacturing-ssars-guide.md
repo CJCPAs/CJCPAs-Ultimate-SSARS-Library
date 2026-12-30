@@ -1,5 +1,7 @@
 # Manufacturing Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 In manufacturing, inventory drives everything. An error in ending inventory is an error in income, dollar for dollar before tax. It also reverses next year, so it damages two years. Most of your attention belongs there.

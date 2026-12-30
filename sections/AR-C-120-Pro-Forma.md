@@ -1,5 +1,7 @@
 # AR-C Section 120: Compilation of Pro Forma Financial Information
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 120 provides guidance for engagements to compile pro forma financial information. Pro forma financial information shows what the financial statements "would have looked like" if a particular transaction or event had occurred at an earlier date. This section was created by [SSARS No. 22](https://assets.ctfassets.net/rb9cdnjh59cm/2X6EYvWQ595FMSe4T0epdv/cdbc1ea7b4ec3edde4b48d7e2e939763/ssars-22.pdf) and applies to compilation reports on pro forma information dated on or after May 1, 2017.

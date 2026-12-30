@@ -1,5 +1,7 @@
 # Nonprofit Organizations SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Nonprofit organizations follow specialized accounting standards (ASC 958) that differ significantly from for-profit entities. SSARS engagements for nonprofits require understanding of net asset classifications, contribution accounting, functional expense allocation, and unique disclosure requirements.

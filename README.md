@@ -4,7 +4,7 @@
 
 > ⚠️ **IMPORTANT: Please Read Before Using This Resource**
 >
-> This guide is for **informational and educational purposes only** and does not constitute professional accounting, auditing, or legal advice. The information may not be complete or current, and professional standards change frequently. **Always consult the current AICPA Professional Standards and a qualified CPA** before making decisions about your specific engagement situations. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+> This guide is for **informational and educational purposes only** and does not constitute professional accounting, auditing, or legal advice. The information may not be complete or current, and professional standards change frequently. **Always consult the current AICPA Professional Standards and a qualified CPA** before making decisions about your specific engagement situations. It was written or edited with AI assistance and is provided "as is." See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
 
 ---
 
@@ -490,6 +490,30 @@ The CJCPAs SSARS Library is designed to help accounting professionals understand
 **Open Source Disclaimer:** This is a community-driven, open source project. While we welcome contributions and strive for accuracy, content is provided by various contributors and may contain errors or become outdated. Always verify critical information with the current AICPA Professional Standards.
 
 **Standards Coverage:** Content references SSARS No. 21-27 and related amendments as of the version date. Always verify current effective dates with AICPA resources.
+
+### Additional Terms
+
+These terms add to the ones above.
+
+**AI-Assisted Content:** Parts of this library were written or edited with the help of artificial intelligence (AI). AI can produce statements that sound right and are wrong. Do not assume a licensed professional has checked every statement.
+
+**No Professional Relationship:** Reading, downloading, or using this library, opening an issue, or suggesting a change does not create a CPA-client, attorney-client, or any other professional relationship with the authors, contributors, or any firm associated with them. Replies to issues are general information too. Professional services are provided only under a signed engagement letter. That letter governs those services, and nothing here changes it.
+
+**No Warranty:** This library, including its templates, examples, formulas, and files, is provided **"AS IS" and "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND**, express or implied, including any implied warranty of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+
+**Limitation of Liability:** **TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHORS, CONTRIBUTORS, PUBLISHERS, AND ANY FIRM OR ORGANIZATION ASSOCIATED WITH THEM ARE NOT LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOST PROFITS, LOST DATA, TAXES, PENALTIES, OR INTEREST, ARISING FROM THIS LIBRARY OR ITS USE. THIS APPLIES WHATEVER THE LEGAL THEORY, INCLUDING NEGLIGENCE**, and even if they were told such damages were possible. Some places do not allow some of these limits, so part of this may not apply to you. If one part cannot be enforced, the rest still applies.
+
+**Examples:** Unless a source is cited, the companies, people, and amounts in examples are invented for teaching.
+
+**Not AICPA Text:** This library paraphrases the standards, and its sample letters, reports, and workpapers are starting points. Compare them with the current standards and tailor them before use. Following this library does not show that an engagement complied with professional standards. If it and the standards differ, the standards control.
+
+**Not Affiliated:** This is an independent resource. It is not affiliated with, endorsed by, or sponsored by the AICPA, or any other organization or vendor mentioned in it. Product and organization names belong to their owners and are used only to identify them.
+
+**Do Not Post Confidential Information:** Issues and pull requests can be read by others. Do not include client data, personal information, or login details. Nothing you post here is confidential or privileged.
+
+**Outside Links:** Links are for convenience. We do not control or endorse those sites, and their content can change.
+
+**If you do not agree with this disclaimer, please do not use this library.**
 
 If you need professional assistance with a specific engagement, please consult with a licensed CPA, your firm's technical resources, or the AICPA Technical Hotline.
 

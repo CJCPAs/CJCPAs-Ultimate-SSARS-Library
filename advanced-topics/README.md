@@ -1,5 +1,7 @@
 # Advanced Topics in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This section provides detailed guidance on complex scenarios and advanced topics that practitioners encounter in SSARS engagements. These topics require additional professional judgment and careful documentation.

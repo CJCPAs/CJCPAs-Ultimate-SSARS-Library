@@ -1,5 +1,7 @@
 # Related Party Transactions in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Closely held companies deal with their owners constantly: the owner's LLC owns the building, the owner lends money, a sister company shares payroll. These dealings are legal and normal. They matter because the terms may not be what strangers would agree to, and because readers cannot tell unless the notes say so.

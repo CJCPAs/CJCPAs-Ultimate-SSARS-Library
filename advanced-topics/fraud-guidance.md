@@ -1,5 +1,7 @@
 # Fraud Considerations in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 SSARS engagements are not designed to find fraud. You do still have duties: to ask (in a review), to act on what you see (in every service), and to tell the right people.

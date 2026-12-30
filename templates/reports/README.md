@@ -1,5 +1,7 @@
 # Report Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This directory contains report templates for compilation and review engagements, with guidance on when to use each variation. They are educational templates written to cover the elements AR-C 80 and AR-C 90 require. They are not AICPA text. Compare them with the illustrations in the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) before issuing a report.

@@ -1,5 +1,7 @@
 # Documentation Checklists for SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Proper documentation is essential for all SSARS engagements. This checklist covers documentation requirements for preparation, compilation, and review engagements.

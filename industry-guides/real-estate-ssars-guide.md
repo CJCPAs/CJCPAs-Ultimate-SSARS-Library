@@ -1,5 +1,7 @@
 # Real Estate Industry SSARS Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Real estate entities present unique challenges for SSARS engagements due to diverse business models, complex revenue recognition timing, property valuation considerations, debt structures, and varied legal entity structures.

@@ -1,5 +1,7 @@
 # SSARS Glossary of Terms
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Plain-Language Definitions for Preparation, Compilation and Review Services
 
 These are paraphrases, not AICPA or FASB definitions.

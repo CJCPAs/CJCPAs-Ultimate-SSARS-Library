@@ -47,3 +47,7 @@ If outside users keep asking for something from you on letterhead, a compilation
 **Return to:** [Report Templates Index](README.md) | [AR-C 70 Section](../../sections/AR-C-70-Preparation-Engagements.md)
 
 *Last Updated: December 2026*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

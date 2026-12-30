@@ -1,5 +1,7 @@
 # Quality Management Integration for SSARS Practitioners
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This guide helps SSARS practitioners integrate the Quality Management Standards into their practice. It provides practical guidance for firms of all sizes performing preparation, compilation, and review engagements.

@@ -167,3 +167,7 @@ The representation letter is dated as of the date of the review report.
 ---
 
 **Return to:** [Report Templates Index](README.md) | [AR-C 90 Section](../../sections/AR-C-90-Review-Engagements.md)
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

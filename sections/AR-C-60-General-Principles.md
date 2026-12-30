@@ -1,5 +1,7 @@
 # AR-C Section 60: General Principles for Engagements Performed in Accordance With SSARS
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 60 establishes the general principles applicable to all engagements performed under Statements on Standards for Accounting and Review Services (SSARS). This section serves as the foundation for understanding the accountant's responsibilities across all SSARS services.

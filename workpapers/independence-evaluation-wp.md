@@ -429,3 +429,7 @@ For continuing engagements, confirm independence is evaluated at least annually:
 ---
 
 *This workpaper should be completed at engagement acceptance and updated for any changes. For reviews, independence must be maintained during the period of the professional engagement and the period covered by the financial statements. Before dating the report, the engagement partner determines that independence and other relevant ethical requirements have been fulfilled.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

@@ -1,5 +1,7 @@
 # Analytical Procedures Checklist for Review Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Analytical procedures are **REQUIRED** for review engagements under AR-C 90. Use this checklist to perform and document them. Together with inquiries, they must address all material items in the financial statements, including disclosures, and areas where the accountant believes material misstatement is more likely.

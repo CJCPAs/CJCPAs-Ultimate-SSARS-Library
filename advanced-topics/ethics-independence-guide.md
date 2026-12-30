@@ -1,5 +1,7 @@
 # Ethics and Independence in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This guide helps you decide three things: does independence matter for this job, are you independent, and what do you do if you are not?

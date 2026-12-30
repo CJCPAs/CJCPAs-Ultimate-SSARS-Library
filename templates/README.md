@@ -1,5 +1,7 @@
 # Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 Start with the service you were engaged to perform, then pick the letter and report that match. These are educational templates, not AICPA text. Compare each one with the [currently effective AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective) before use, and have your attorney and liability insurer review the letters.
 
 | Service | Engagement letter | Representation letter | What you issue |

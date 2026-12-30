@@ -1,5 +1,7 @@
 # SSARS Workpaper Examples
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This section provides example workpapers for SSARS engagements. They show one way to document procedures, findings, and conclusions. Entities, people, and amounts are fictional. Using these forms does not by itself satisfy the standards or guarantee a peer review result.

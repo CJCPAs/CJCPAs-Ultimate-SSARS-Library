@@ -1,5 +1,7 @@
 # AR-C Section 100: Special Considerations - International Reporting Issues
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 100 was created by [SSARS No. 24](https://assets.ctfassets.net/rb9cdnjh59cm/60mGldGMH53Tb9BE9WsSDo/103699374b69d54400fb7206928f4eda/ssars-24.pdf). It applies to compilations and reviews of financial statements for periods ending on or after June 15, 2019. It covers two situations only:

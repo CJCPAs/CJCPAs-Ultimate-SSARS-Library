@@ -1,5 +1,7 @@
 # Peer Review Alerts and Common Deficiencies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This guide lists deficiencies that commonly come up in peer reviews of SSARS engagements. It is a practice aid. It is not an official AICPA list, and the order is not a ranking; we have no published frequency data behind it. Understanding these deficiencies helps practitioners avoid them and improve engagement quality.

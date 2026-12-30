@@ -1,5 +1,7 @@
 # SSARS No. 26: Quality Management for SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Effective Date
 
 **SSARS No. 26 is in effect for SSARS engagements for periods beginning on or after December 15, 2025.** For a calendar-year client, the first full-year engagement it covers is the year ended December 31, 2026.

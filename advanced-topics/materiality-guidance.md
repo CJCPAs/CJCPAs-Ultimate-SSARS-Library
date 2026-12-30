@@ -1,5 +1,7 @@
 # Materiality in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Materiality is a fundamental concept in financial reporting and affects how accountants approach compilation and review engagements. This guide provides practical guidance on materiality determination and application.

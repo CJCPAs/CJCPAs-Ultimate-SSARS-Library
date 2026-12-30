@@ -1,5 +1,7 @@
 # Complete Review Example: Planning to Report
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 This page follows one small review from start to finish so you can see how the pieces connect: materiality, analytics, misstatements, the representation letter, the notes, and the report. The company, people, and numbers are fictional. The standards behind each step are in [AR-C 90](../sections/AR-C-90-Review-Engagements.md).
 
 The note disclosures are a teaching example, not a GAAP disclosure checklist. The report and letter wording are educational, not AICPA text.

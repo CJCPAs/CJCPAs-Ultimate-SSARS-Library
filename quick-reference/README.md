@@ -1,5 +1,7 @@
 # Quick Reference Cards
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 These quick reference cards provide at-a-glance summaries of key SSARS concepts. Print them for easy reference during engagements.

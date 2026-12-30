@@ -1,5 +1,7 @@
 # AR-C Section 80: Compilation Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 80 sets the requirements for compilation engagements. In a compilation the accountant uses accounting and financial reporting expertise to help management present financial statements, and reports on them without obtaining or providing any assurance. The statements remain management's responsibility. Unlike a preparation engagement, a compilation requires the accountant to issue a report.

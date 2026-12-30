@@ -1,5 +1,7 @@
 # Compilation Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 These hypothetical case studies present complex scenarios that can arise in compilation engagements. Each case includes the situation, key issues, analysis, and recommended resolution.

@@ -287,3 +287,7 @@ Date: _______________________
 ---
 
 *This workpaper template addresses SQMS No. 1 acceptance and continuance requirements. Adapt to your firm's specific policies and engagement circumstances.*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

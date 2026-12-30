@@ -1,5 +1,7 @@
 # Compilation of Specified Elements, Accounts, or Items of a Financial Statement (Under AR-C 80)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 > **Correction:** Earlier versions of this page called this "AR-C Section 110." There is no AR-C 110 in the AICPA codification, which has sections 60, 70, 80, 90, 100 and 120. This work is done under **AR-C 80** together with AR-C 60. (The old standalone standard was SSARS No. 13, issued before the 2014 clarity project.) The file name is unchanged so that existing links keep working. Do not cite "AR-C 110" in a letter, report or workpaper.
 
 ## Overview

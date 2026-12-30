@@ -1,5 +1,7 @@
 # Going Concern Evaluation in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Going concern is one of the most critical assessments in financial reporting. This guide covers evaluating going concern in compilation and review engagements.

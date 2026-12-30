@@ -1,5 +1,7 @@
 # Reporting Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 These hypothetical cases are about one decision: **what does the report say?** Try to answer each before reading the resolution. Report excerpts are educational, not AICPA text. Compare them with the [current AR-C sections](https://www.aicpa-cima.com/resources/download/aicpa-ssarss-currently-effective).

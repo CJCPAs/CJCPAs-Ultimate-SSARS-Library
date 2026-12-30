@@ -1,5 +1,7 @@
 # Technology Considerations in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 No AR-C section is about technology. The same rules apply whether you work on paper or in the cloud: understand what you need to, get enough evidence, document it, protect client information, and take responsibility for the result. This page covers where technology creates mistakes.

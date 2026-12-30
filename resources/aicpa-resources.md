@@ -1,5 +1,7 @@
 # AICPA Resources for SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This guide provides links and references to official AICPA resources for Statements on Standards for Accounting and Review Services (SSARS).

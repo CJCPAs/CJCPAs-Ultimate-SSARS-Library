@@ -1,5 +1,7 @@
 # AR-C Section 70: Preparation of Financial Statements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 70 provides guidance for engagements to prepare financial statements for an entity. A preparation engagement is the most basic SSARS service level – the accountant assists management in presenting financial information in the form of financial statements without undertaking to provide any assurance on those financial statements.

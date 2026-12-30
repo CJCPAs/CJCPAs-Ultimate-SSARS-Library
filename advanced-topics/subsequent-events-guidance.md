@@ -1,5 +1,7 @@
 # Subsequent Events in SSARS Engagements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 A subsequent event happens after the balance sheet date but before the statements are issued or available to be issued. The accounting question is always the same: **did the condition exist at the balance sheet date?**

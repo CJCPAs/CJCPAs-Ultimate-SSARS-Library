@@ -1,5 +1,7 @@
 # SSARS Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This section provides hypothetical case studies to help practitioners navigate complex situations in compilation and review engagements. Each case study presents a scenario, analysis, and recommended approach.

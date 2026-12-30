@@ -1,5 +1,7 @@
 # Independence Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Independence is fundamental to review engagements and affects compilation report disclosures. These hypothetical case studies explore common independence challenges and how to navigate them.

@@ -1,5 +1,7 @@
 # SSARS Engagement Checklists
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This directory contains checklists for SSARS engagements. They support compliance with professional standards and consistent quality across engagements.

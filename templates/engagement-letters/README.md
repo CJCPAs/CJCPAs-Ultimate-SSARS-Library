@@ -1,5 +1,7 @@
 # Engagement Letter Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This directory contains engagement letter templates for preparation, compilation, and review engagements. Each template is written to cover the elements the relevant AR-C section requires, plus common variations. These are original educational templates, not AICPA text. The AICPA's own illustrative letters are in the exhibits to AR-C 70, 80, and 90. Have your attorney and professional liability insurer review a letter before you use it.

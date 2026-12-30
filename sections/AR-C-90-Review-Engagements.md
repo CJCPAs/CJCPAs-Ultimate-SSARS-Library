@@ -1,5 +1,7 @@
 # AR-C Section 90: Review of Financial Statements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 AR-C Section 90 provides guidance for review engagements. A review engagement provides **limited assurance** on financial statements, which is more than a compilation but less than an audit. The accountant performs analytical procedures and makes inquiries to obtain a reasonable basis for expressing limited assurance that there are no material modifications that should be made to the financial statements.
